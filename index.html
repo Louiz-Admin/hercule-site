@@ -1076,12 +1076,14 @@ html.scene .ha .mob .rond svg{width:18px;height:18px;animation:mbas 2.4s ease-in
 html.scene .ha .mob .lien{padding:12px 0;border:0;background:none;color:#D9D3C5;font:500 14.5px/1.2 Geist,'Helvetica Neue',Arial,sans-serif;text-decoration:underline;text-decoration-color:rgba(226,194,127,.6);text-underline-offset:6px;text-decoration-thickness:1px}
 html.scene .ha .nkey{border:1px solid #F3DDA4;background:radial-gradient(circle at 38% 30%,#FFFCF2 0%,#F0E3C3 55%,#D8C293 100%);color:#7A5A20;box-shadow:inset 0 -2px 4px rgba(122,90,32,.26),0 10px 20px -10px rgba(0,0,0,.7)}
 /* accueil : il est la, vivant */
-.ha .mob .hv{position:absolute;left:0;right:0;top:0;height:82svh;overflow:hidden;animation:mhv 1.6s cubic-bezier(.2,0,0,1) both}
+.ha .mob .hv{position:absolute;left:0;right:0;top:0;height:max(125vw,calc(100svh - 186px));overflow:hidden;animation:mhv 1.6s cubic-bezier(.2,0,0,1) both}
 @keyframes mhv{from{opacity:0;transform:scale(1.05)}to{opacity:1;transform:none}}
 .ha .mob .hv>*,.ha .mob .iv>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0}
+/* le voile suit le texte, depuis le bas de l'écran, quelle que soit la hauteur */
+.ha .mob .vh{position:absolute;z-index:2;left:0;right:0;bottom:0;height:min(400px,62svh);pointer-events:none;background:linear-gradient(0deg,#0C1528 38%,rgba(12,21,40,.88) 49%,rgba(12,21,40,.42) 61%,rgba(12,21,40,.1) 76%,rgba(12,21,40,0) 88%)}
 .ha .mob video{opacity:0;transition:opacity .45s}
 .ha .mob .joue>video{opacity:1}
-.ha .mob .hv::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#0C1528 1%,rgba(12,21,40,.93) 14%,rgba(12,21,40,.62) 28%,rgba(12,21,40,.12) 46%,rgba(12,21,40,0) 56%),linear-gradient(180deg,rgba(10,18,36,.62) 0,rgba(10,18,36,.24) 64px,rgba(10,18,36,0) 130px)}
+.ha .mob .hv::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,18,36,.7) 0,rgba(10,18,36,.34) 60px,rgba(10,18,36,0) 118px)}
 .ha .mob .avant .hv{transform:scale(1.06);transition:transform .9s var(--c)}
 /* douze travaux : les vrais ecrans, devant une photo claire */
 .ha .mob .stv{background:#0C1528}
@@ -1498,7 +1500,7 @@ html.scene.pied .ha .mob .ix h2{opacity:0}
   <div class="mob">
     <section class="track" data-track="accueil" data-n="1">
       <div class="st hst" data-live>
-        <div class="hv" data-live><img src="i/hercule-accueil.webp" alt="{{ t.alt }}"></div>
+        <div class="hv" data-live><img src="i/hercule-bureau.webp" alt="{{ t.alt }}"><video data-v="hercule-accueil" data-boucle="1" data-live muted playsinline preload="none" tabindex="-1" aria-hidden="true"></video></div><div class="vh"></div>
         <div class="hx">
           <h1 class="h1"><span class="v va"><span>{{ t.h1b }}<em class="gtxt">{{ t.ia }}</em>{{ t.h1d }}</span><span>{{ t.h1c }}</span></span><span class="v vb" aria-hidden="true"><span>{{ t.h1b2 }}<em class="gtxt">{{ t.ia }}</em>{{ t.h1d2 }}</span><span>{{ t.h1c2 }}</span></span></h1>
           <p class="nu"><i aria-hidden="true"></i><span class="sr">{{ rot.all }}</span><span aria-hidden="true">{{ t.rotA }}</span><span class="nr" aria-hidden="true"><b style="animation-delay: 0s">{{ rot.p0 }}</b><b style="animation-delay: 3s">{{ rot.p1 }}</b><b style="animation-delay: 6s">{{ rot.p2 }}</b><b style="animation-delay: 9s">{{ rot.p3 }}</b><b style="animation-delay: 12s">{{ rot.p4 }}</b></span></p>
@@ -1556,7 +1558,7 @@ html.scene.pied .ha .mob .ix h2{opacity:0}
     </section>
     <section class="track" data-track="invitation" data-n="2">
       <div class="st ist" data-live>
-        <div class="iv" data-live><img src="i/hercule-accueil.webp" alt="{{ t.pAlt }}"></div>
+        <div class="iv" data-live><img src="i/hercule-invitation.webp" alt="{{ t.pAlt }}"><video data-v="hercule-accueil" data-boucle="1" data-debut="5.4" data-live muted playsinline preload="none" tabindex="-1" aria-hidden="true"></video></div>
         <div class="ix"><h2 class="mt">{{ t.iTitleA }}<br><em class="gtxt">{{ t.iTitleEm }}</em></h2><div class="ia"><button type="button" class="btn gold" onClick="{{ inv.openBtn }}"><span class="bkey" aria-hidden="true"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="7.5" cy="15.5" r="3.5"/><path d="m10 13 8-8"/><path d="m16 7 2 2"/><path d="m14 9 2 2"/></svg></span>{{ t.fSend }}</button><button type="button" class="lien" onClick="{{ inv.openReq }}">{{ t.noCode }}</button></div></div>
       </div>
     </section>
