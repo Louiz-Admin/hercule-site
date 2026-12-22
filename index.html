@@ -786,9 +786,9 @@ a{color:#EFEBE3}a:hover{color:#CFC4AA}
 @media (max-width:560px){.ha .fmname{font-size:28px}.ha .fmlab{font-size:9px;letter-spacing:.12em}.ha .fmpic{border-radius:22px}.ha .fmrow{padding:18px 18px 18px 16px}}
 
 /* ===== mobile (820px et moins) ===== */
-.ha .mburg,.ha .mmenu,.ha .wrail,.ha .fmsubm,.ha .lvtm{display:none}
+.ha .mburg,.ha .mpan,.ha .mmveil,.ha .wrail,.ha .fmsubm,.ha .lvtm{display:none}
 @media (max-width:820px){
-html.mmlock,html.mmlock body{overflow:hidden}
+html.mpopen,html.mpopen body{overflow:hidden}
 .ha{--mx:24px;--gap:88px;background-image:none}
 .ha .hdecor,.ha .hbelt,.ha .spark,.ha .orb{display:none}
 .ha .band{background-image:linear-gradient(180deg,#101A30,#0C1424 50%,#101A30)}
@@ -814,18 +814,6 @@ html.scrolled .ha .nav{background-color:rgba(12,20,37,.82);-webkit-backdrop-filt
 .ha .mbt{font-size:13px;letter-spacing:.04em;color:#C9CDD4}
 /* menu */
 .ha .mmenu{display:flex;position:fixed;inset:0;z-index:90;flex-direction:column;padding:calc(6px + env(safe-area-inset-top)) var(--mx) calc(36px + env(safe-area-inset-bottom));background:radial-gradient(ellipse 120% 60% at 50% 0%,rgba(44,68,122,.55),rgba(14,23,43,0) 70%),#0C1425;overflow-y:auto;opacity:0;visibility:hidden;transition:opacity .4s cubic-bezier(.2,0,0,1),visibility 0s linear .4s}
-.ha .mmenu.open{opacity:1;visibility:visible;transition:opacity .4s cubic-bezier(.2,0,0,1),visibility 0s}
-.ha .mmtop{display:flex;align-items:center;justify-content:space-between;min-height:44px;margin-right:-12px}
-.ha .mmlogo{font-family:'Bodoni Moda',Didot,Georgia,serif;font-size:23px;letter-spacing:.01em}
-.ha .mmclose{width:44px;height:44px;display:grid;place-items:center;border:0;background:transparent;color:#EFEBE3;cursor:pointer}
-.ha .mmlinks{display:flex;flex-direction:column;margin:auto 0;padding:40px 0}
-.ha .mmlinks a{display:flex;align-items:center;min-height:68px;font-family:'Bodoni Moda',Didot,Georgia,serif;font-size:38px;line-height:1.1;letter-spacing:-.015em;color:#F3EEE3;text-decoration:none}
-.ha .mmenu.open .mmlinks a{animation:harise .7s cubic-bezier(.2,0,0,1) both}
-.ha .mmenu.open .mmlinks a:nth-child(2){animation-delay:.06s}.ha .mmenu.open .mmlinks a:nth-child(3){animation-delay:.12s}
-.ha .mmlangs{display:flex;gap:26px;padding-top:12px;border-top:1px solid rgba(239,235,227,.1)}
-.ha .mml{min-height:48px;padding:0;border:0;background:transparent;color:#8A909B;font-family:inherit;font-size:15px;cursor:pointer}
-.ha .mml.on{color:#F2D696}
-.ha .mmcta{margin-top:20px}
 /* accueil : un seul ecran */
 .ha .hero{height:100vh;height:100svh;min-height:540px;max-height:880px;display:flex;flex-direction:column;justify-content:flex-end;padding:0 var(--mx)!important;overflow:hidden;background:radial-gradient(ellipse 78% 44% at 50% 36%,rgba(92,124,196,.42),rgba(14,23,43,0) 72%)}
 .ha .hero::after{content:'';position:absolute;z-index:2;left:0;right:0;bottom:0;height:62%;pointer-events:none;background:linear-gradient(180deg,rgba(14,23,43,0) 0%,rgba(14,23,43,.72) 42%,#0E172B 72%)}
@@ -886,7 +874,7 @@ html.scrolled .ha .nav{background-color:rgba(12,20,37,.82);-webkit-backdrop-filt
 .ha .chap{justify-content:center;padding:0}
 /* mise en route */
 .ha .journey{margin-top:24px}
-.ha .setup .stage>p:last-of-type,.ha .setup .stage>div[aria-hidden]{display:none}
+.ha .setup>p:last-child,.ha .setup>div[aria-hidden]{display:none}
 .ha .jsteps{gap:0}
 .ha .jbtn{display:grid;grid-template-columns:56px minmax(0,1fr) auto;align-items:center;gap:16px;min-height:88px;border-bottom:1px solid rgba(239,235,227,.09)}
 .ha .jstep:last-child .jbtn{border-bottom:0}
@@ -948,9 +936,8 @@ html.scrolled .ha .nav{background-color:rgba(12,20,37,.82);-webkit-backdrop-filt
 .ha .meyebrow{display:none}
 .ha .mcard{background-image:linear-gradient(180deg,#141D35,#0F192F)}
 }
+.ha .nkey{display:none}
 /* ===== mobile : boutons et matieres ===== */
-.ha div.track,.ha .stage{display:contents}
-.ha .snaps,.ha .fil,.ha .wnames,.ha .nkey,.ha .dust{display:none}
 @media (max-width:820px){
 /* bouton d'or : metal brosse, piece d'ivoire et cle gravee */
 .ha .btn.gold,.ha .btn.gold:has(.bkey),.ha .btn.gold.mgo:has(.bkey){--bh:54px;position:relative;min-height:54px;padding:0 26px 0 64px;overflow:hidden;color:#1D160A;font-size:15.5px;letter-spacing:.005em;background:radial-gradient(ellipse 70% 90% at 50% -20%,rgba(255,255,255,.65),rgba(255,255,255,0) 70%),linear-gradient(180deg,#FBEFC9 0%,#EBCF8F 30%,#D3AE63 66%,#BC9249 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.8),inset 0 -1px 0 rgba(96,68,20,.5),0 1px 0 #7A5B25,0 0 0 5px rgba(226,194,127,.1),0 20px 44px -14px rgba(226,194,127,.6);transition:transform .25s cubic-bezier(.2,0,0,1),box-shadow .35s}
@@ -958,8 +945,8 @@ html.scrolled .ha .nav{background-color:rgba(12,20,37,.82);-webkit-backdrop-filt
 .ha .btn.gold .bkey{display:grid!important;left:4px;top:4px;bottom:4px}
 .ha .btn.gold .bkey svg{animation:cletour 7s cubic-bezier(.6,0,.2,1) 2.4s infinite;transition:rotate .5s cubic-bezier(.34,1.56,.64,1)}
 .ha .btn.gold:active .bkey svg{rotate:90deg}
-.ha .btn.gold::after,.ha .btn.gold:has(.bkey)::after{content:''!important;display:block!important;z-index:1;top:-10%;bottom:-10%;left:-45%;width:34%;transform:skewX(-20deg);background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.7),rgba(255,255,255,0));animation:eclat 7s cubic-bezier(.4,0,.2,1) 2.8s infinite}
-@keyframes eclat{0%{left:-45%}20%,100%{left:125%}}
+.ha .btn.gold::after,.ha .btn.gold:has(.bkey)::after{content:''!important;display:block!important;z-index:1;top:-10%;bottom:-10%;left:0;width:34%;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.7),rgba(255,255,255,0));animation:eclat 7s cubic-bezier(.4,0,.2,1) 2.8s infinite}
+@keyframes eclat{0%{transform:translateX(-160%) skewX(-20deg)}20%,100%{transform:translateX(420%) skewX(-20deg)}}
 @keyframes cletour{0%,100%{transform:none}9%{transform:rotate(-38deg)}20%{transform:rotate(-38deg)}30%{transform:none}}
 /* bouton rond : verre et anneau d'or qui tourne */
 .ha .hctas .btn.sec{position:relative;width:54px;min-width:54px;min-height:54px;border:0;background:linear-gradient(160deg,rgba(120,146,208,.28),rgba(20,31,58,.5));box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 14px 30px -14px rgba(0,0,0,.8)}
@@ -977,18 +964,6 @@ html.scrolled .ha .nav{background-color:rgba(12,20,37,.82);-webkit-backdrop-filt
 .ha .nkey{display:grid;place-items:center;width:42px;height:42px;padding:0;border:0;border-radius:50%;color:#5E4312;background:radial-gradient(circle at 36% 26%,#FFF9E6,#EBCF8F 46%,#C49A4E 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.85),inset 0 -2px 4px rgba(96,68,20,.35),0 8px 20px -8px rgba(226,194,127,.8);cursor:pointer;opacity:0;transform:scale(.4) rotate(-90deg);pointer-events:none;transition:opacity .35s,transform .6s cubic-bezier(.34,1.56,.64,1)}
 html.scrolled .ha .nkey{opacity:1;transform:none;pointer-events:auto}
 html.scrolled .ha .nkey:active{transform:scale(.9) rotate(45deg)}
-.ha .mmclose{width:42px;height:42px;margin-right:16px;border-radius:50%;border:1px solid rgba(216,206,184,.22);background:linear-gradient(160deg,rgba(120,146,208,.22),rgba(14,23,43,.45));transition:transform .4s cubic-bezier(.2,0,0,1)}
-.ha .mmclose:active{transform:rotate(90deg)}
-.ha .mmlinks a{position:relative;justify-content:space-between;min-height:84px;transition:color .3s,padding .4s cubic-bezier(.2,0,0,1)}
-.ha .mmlinks a::before{content:'';position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,rgba(242,214,150,.7),rgba(242,214,150,.08));transform-origin:0 50%}
-.ha .mmenu.open .mmlinks a::before{animation:trait 1.1s cubic-bezier(.2,0,0,1) .2s both}
-@keyframes trait{from{transform:scaleX(0)}to{transform:none}}
-.ha .mmlinks a::after{content:'';width:10px;height:10px;margin-right:6px;border:solid #F2D696;border-width:1.5px 1.5px 0 0;transform:rotate(45deg)}
-.ha .mmlinks a:active{color:#F2D696;padding-left:10px}
-.ha .mmlangs{gap:0;padding:4px;border:1px solid rgba(216,206,184,.18);border-radius:999px;background:rgba(10,17,33,.55);align-self:flex-start}
-.ha .mml{min-height:42px;padding:0 18px;border-radius:999px;transition:color .3s,background-color .3s}
-.ha .mml.on{color:#1D160A;font-weight:600;background:linear-gradient(180deg,#F6E6BB,#D9B971)}
-.ha .mmcta{margin-top:26px}
 /* cartes : verre bleu, lisere d'or */
 .ha .sstage .cnode,.ha .fmrow{border:1px solid transparent;border-radius:26px;background:linear-gradient(165deg,#2A3D6E 0%,#17233F 48%,#111B33 100%) padding-box,linear-gradient(150deg,rgba(246,223,166,.85),rgba(216,206,184,.14) 30%,rgba(216,206,184,.08) 62%,rgba(226,194,127,.5)) border-box;box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 34px 60px -30px rgba(0,0,0,.85)}
 .ha .fmrow::before{display:none}
@@ -996,183 +971,274 @@ html.scrolled .ha .nkey:active{transform:scale(.9) rotate(45deg)}
 .ha .sbox svg{color:#F2D696}
 .ha .fmitem svg{color:#F2D696!important}
 }
-/* ===== mobile : defilement scenarise (voir js/defilement.js) ===== */
+/* ===== telephone : page a part, une etape par geste (voir js/defilement.js) ===== */
+.ha .mob,.ha .voile{display:none}
 @media (max-width:820px){
-html.scene{scroll-snap-type:y mandatory;overscroll-behavior-y:none}
-html.scene.mmlock,html.scene.invopen{scroll-snap-type:none}
-html.scene.invopen,html.scene.invopen body{overflow:hidden}
-html.scene .ha .snaps{display:block;position:absolute;left:0;top:0;width:1px;pointer-events:none}
-html.scene .ha .snaps i{display:block;height:var(--pas);scroll-snap-align:start;scroll-snap-stop:always}
-html.scene .ha .snaps.s0 i{height:1px}
-html.scene .ha .cnode,html.scene .ha .fmrow,html.scene .ha .jstep{scroll-snap-align:none!important}
-html.scene .ha .track{--pas:84lvh;display:block;position:relative;height:calc(var(--nb)*var(--pas) + 200lvh);margin:-100lvh 0 0!important;padding:0!important;max-width:none!important}
-html.scene .ha #travaux{margin-top:0!important;padding:0!important}
-html.scene .ha #adhesion{padding:0!important;margin:0!important;max-width:none!important;overflow:visible!important}
-html.scene .ha #invitation,html.scene .ha .track.setup{padding:0!important}
-html.scene .ha .band{margin:0!important;border:0!important;background:none;overflow:visible!important}
-html.scene .ha .band>section{padding:0!important}
-html.scene .ha .band>div[aria-hidden]{display:none}
-html.scene .ha .stage{--h:calc(100lvh - 100svh);--haut:calc(66px + env(safe-area-inset-top));display:block;position:sticky;top:0;height:100lvh;overflow:hidden;overflow:clip;isolation:isolate;background:radial-gradient(ellipse 120% 52% at 50% 34%,#2A4178 0%,rgba(24,38,72,.6) 48%,rgba(14,23,43,0) 78%),linear-gradient(180deg,#121D38,#0C1528);border-radius:calc((1 - var(--e,1))*38px) calc((1 - var(--e,1))*38px) 0 0;transform:scale(calc(1 - var(--x,0)*.07));transform-origin:50% 30%;box-shadow:0 -30px 80px rgba(0,0,0,.55)}
-html.scene .ha .stage[data-vis="0"]{visibility:hidden}
-html.scene .ha .stage[data-vis="0"] *{animation-play-state:paused!important}
-html.scene .ha .stage::before{content:'';position:absolute;z-index:8;top:0;left:10%;right:10%;height:1px;background:linear-gradient(90deg,transparent,#F6DFA6,transparent);opacity:calc(1 - var(--e,1))}
-html.scene .ha .stage::after{content:'';position:absolute;z-index:9;inset:0;background:#070C18;opacity:calc(var(--x,0)*.72);pointer-events:none}
-html.scene .ha .stage>div[aria-hidden]:first-child{display:none}
-html.scene.scrolled .ha .nav{background:none;-webkit-backdrop-filter:none;backdrop-filter:none;border-color:transparent}
-/* titres : la lumiere les balaie a l'arrivee */
-html.scene .ha .stage h2,html.scene .ha .qquote,html.scene .ha .lvtm{-webkit-mask-image:linear-gradient(100deg,#000 calc(var(--e,1)*220% - 120%),rgba(0,0,0,.08) calc(var(--e,1)*220% - 80%));mask-image:linear-gradient(100deg,#000 calc(var(--e,1)*220% - 120%),rgba(0,0,0,.08) calc(var(--e,1)*220% - 80%));padding-bottom:.16em}
-/* fil d'or : ou l'on en est dans la section */
-html.scene .ha .fil{display:block;position:absolute;z-index:7;right:11px;top:calc(50svh - 60px);width:2px;height:120px;border-radius:2px;background:rgba(239,235,227,.13);opacity:calc(var(--e,1)*3 - 2)}
-html.scene .ha .fil i{position:absolute;left:0;top:0;width:100%;height:100%;border-radius:2px;background:linear-gradient(180deg,#B38B45,#F6DFA6);transform-origin:50% 0;transform:scaleY(calc(var(--p,0)/max(1,var(--nb))))}
-html.scene .ha .fil::after{content:'';position:absolute;left:-3px;top:-4px;width:8px;height:8px;background:#F6DFA6;box-shadow:0 0 14px 3px rgba(242,214,150,.6);transform:translateY(calc(var(--p,0)/max(1,var(--nb))*120px)) rotate(45deg)}
+/* menu : petit panneau sous le bouton */
+.ha .mburg{position:relative;z-index:61;transition:transform .2s}
+.ha .mburg:active{transform:scale(.94)}
+.ha .mmveil{display:block;position:fixed;z-index:58;inset:0;border:0;padding:0;background:rgba(5,9,18,.55);opacity:0;pointer-events:none;touch-action:none;transition:opacity .3s}
+.ha .mpan{display:block;position:fixed;z-index:60;top:calc(62px + env(safe-area-inset-top));right:14px;width:272px;padding:8px;border:1px solid transparent;border-radius:24px;background:linear-gradient(170deg,#1D2B50,#121C36) padding-box,linear-gradient(150deg,rgba(246,223,166,.7),rgba(216,206,184,.14) 34%,rgba(216,206,184,.1) 70%,rgba(226,194,127,.4)) border-box;box-shadow:0 30px 70px -20px rgba(0,0,0,.85);transform-origin:calc(100% - 40px) 0;transform:translateY(-10px) scale(.9);opacity:0;visibility:hidden;transition:transform .22s cubic-bezier(.4,0,1,1),opacity .18s,visibility 0s .22s}
+.ha .mpan.open{transform:none;opacity:1;visibility:visible;transition:transform .42s cubic-bezier(.2,1.1,.3,1),opacity .2s}
+html.mpopen .ha .mmveil{opacity:1;pointer-events:auto}
+.ha .mpi{display:flex;align-items:center;gap:13px;width:100%;min-height:46px;padding:0 12px;border:0;border-radius:16px;background:none;color:#EFEBE3;font:500 15.5px/1.2 Geist,'Helvetica Neue',Arial,sans-serif;text-align:left;text-decoration:none;cursor:pointer;transition:background-color .2s}
+.ha .mpi:active{background:rgba(242,214,150,.12)}
+.ha .mpi svg{flex:none;width:19px;height:19px;color:#E2C27F}
+.ha .mpi.or{color:#F2D696}
+.ha .mpl{display:flex;margin:6px 4px 8px;padding:3px;border-radius:14px;background:rgba(7,12,25,.55)}
+.ha .mpl button{flex:1;min-height:38px;border:0;border-radius:11px;background:none;color:#A9AFBA;font:500 13.5px/1 Geist,'Helvetica Neue',Arial,sans-serif;cursor:pointer;transition:color .2s,background-color .2s}
+.ha .mpl button.on{background:rgba(242,214,150,.16);color:#F6E3B4}
+.ha .mps{height:1px;margin:6px 12px;background:rgba(239,235,227,.1)}
+.ha .mbx path{transition:transform .35s cubic-bezier(.2,0,0,1);transform-origin:10px 10px}
+html.mpopen .ha .mbx .b1{transform:rotate(45deg) translateY(2.8px)}
+html.mpopen .ha .mbx .b2{transform:rotate(-45deg) translateY(-2.8px)}
+}
+@media (max-width:820px){
+html.scene,html.scene body{height:100%;overflow:hidden;overscroll-behavior:none;background:#0C1528}
+html.scene .ha>section,html.scene .ha>.band,html.scene .ha>.hbelt,html.scene .ha>.hdecor{display:none!important}
+html.scene .ha .mob{display:block;position:fixed;z-index:1;inset:0;overflow:hidden;background:#0C1528;touch-action:none;-webkit-user-select:none;user-select:none}
+html.scene .ha .mburg{-webkit-backdrop-filter:none;backdrop-filter:none;background:linear-gradient(160deg,#25345B,#141F3B)}
+html.scene .ha .nav,html.scene.scrolled .ha .nav{background:none;-webkit-backdrop-filter:none;backdrop-filter:none;border-color:transparent;box-shadow:none}
+html.scene .ha .voile{display:block;position:fixed;z-index:3;inset:0;background:#0E172B;opacity:0;pointer-events:none;transition:opacity .3s}
+html.scene .ha .voile.on{opacity:1;transition-duration:.2s}
+html.scene .ha .foot{position:fixed!important;z-index:2!important;left:0;right:0;bottom:0;transform:translateY(100%);visibility:hidden;transition:transform .8s cubic-bezier(.22,1,.36,1),visibility 0s .8s}
+html.scene.pied .ha .foot{transform:none;visibility:visible;transition-delay:0s}
+html.scene.pied .ha .mob{transform:translateY(-96px)}
+html.scene .ha .mob{transition:transform .8s cubic-bezier(.22,1,.36,1)}
+html.saut .ha .mob *{transition:none!important}
+.ha .mob .st{--haut:calc(60px + env(safe-area-inset-top));--mx:24px;--c:cubic-bezier(.22,1,.36,1);position:absolute;inset:0;overflow:hidden;contain:strict;border-radius:32px 32px 0 0;background:radial-gradient(ellipse 130% 56% at 50% 40%,#2A4178 0%,rgba(24,38,72,.55) 50%,rgba(17,27,53,0) 80%),linear-gradient(180deg,#111B35 0%,#111B35 30%,#0C1528);visibility:hidden;will-change:transform;transition:transform .95s var(--c),visibility 0s .95s}
+.ha .mob .st.ici,.ha .mob .st.pret{visibility:visible;transition-delay:0s}
+.ha .mob .st.apres{transform:translateY(103%)}
+.ha .mob .st.avant{transform:translateY(-5%) scale(.94)}
+.ha .mob .st:not(.ici) *{animation-play-state:paused!important}
+.ha .mob .st::before{content:'';position:absolute;z-index:8;top:0;left:14%;right:14%;height:1px;background:linear-gradient(90deg,transparent,rgba(246,223,166,.9),transparent)}
+.ha .mob .st::after{content:'';position:absolute;z-index:9;inset:0;background:#070C18;opacity:0;pointer-events:none;transition:opacity .7s}
+.ha .mob .st.avant::after{opacity:.66}
+/* titres */
+.ha .mob .mt{position:absolute;z-index:4;left:var(--mx);right:var(--mx);top:calc(var(--haut) + 16px);margin:0;font-family:'Bodoni Moda',Didot,Georgia,serif;font-weight:400;font-size:clamp(27px,8.2vw,36px)!important;line-height:1.12!important;letter-spacing:-.018em;color:#F6F1E6;text-wrap:balance;opacity:0;transform:translateY(34px);transition:opacity .7s,transform 1s var(--c)}
+.ha .mob .mt em{font-style:italic;padding-right:.06em}
+.ha .mob .vu .mt{opacity:1;transform:none}
+.ha .mob .fil{position:absolute;z-index:7;right:10px;top:calc(50svh - 40px);width:2px;height:100px;border-radius:2px;background:rgba(239,235,227,.14);opacity:0;transition:opacity .5s .3s}
+.ha .mob .vu .fil{opacity:1}
+.ha .mob .fil b{position:absolute;left:-3px;top:-4px;width:8px;height:8px;background:#F6DFA6;box-shadow:0 0 14px 3px rgba(242,214,150,.55);transform:rotate(45deg);transition:transform .7s var(--c)}
 /* accueil */
-html.scene .ha .hero{position:sticky!important;top:0;z-index:0!important;height:100lvh;max-height:none;padding-bottom:calc(100lvh - 100svh)!important}
-html.scene .ha .hero[data-vis="0"]{visibility:hidden}
-html.scene .ha .dust{display:block;position:absolute;z-index:2;inset:0;width:100%;height:100%;pointer-events:none}
-html.scene .ha .hfig{transform:translateX(-50%) translateY(calc(var(--x,0)*-5%)) scale(calc(1 + var(--x,0)*.14));transform-origin:50% 34%}
-html.scene .ha .hfig .portrait{animation:lumiere 2.6s cubic-bezier(.2,0,0,1) both}
-@keyframes lumiere{0%{opacity:0;filter:brightness(.1) saturate(.4);transform:scale(1.07) translateY(14px)}35%{opacity:1}100%{opacity:1;filter:none;transform:none}}
-html.scene .ha .hfig::after{content:'';position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;background:linear-gradient(105deg,rgba(255,226,160,0) 42%,rgba(255,226,160,.5) 50%,rgba(255,226,160,0) 58%) 0 0/300% 100% no-repeat;-webkit-mask:url(i/4756b9aac830c63c6523312575592c8a.webp) 50% 0/contain no-repeat;mask:url(i/4756b9aac830c63c6523312575592c8a.webp) 50% 0/contain no-repeat;animation:reflet 9s cubic-bezier(.45,0,.25,1) 1.8s infinite both}
-@keyframes reflet{0%{background-position:120% 0}30%,100%{background-position:-20% 0}}
-html.scene .ha .htext{transform:translateY(calc(var(--x,0)*-90px));opacity:calc(1 - var(--x,0)*2)}
+.ha .mob .hst{border-radius:0;background:radial-gradient(ellipse 110% 46% at 50% 34%,#2C447E 0%,rgba(24,38,72,.6) 48%,rgba(14,23,43,0) 80%),linear-gradient(180deg,#0F1931,#0C1528)}
+.ha .mob .hst::before{display:none}
+.ha .mob .ho{position:absolute;left:50%;top:30svh;width:130vw;height:130vw;margin:-65vw 0 0 -65vw;border-radius:50%;background:radial-gradient(circle,rgba(246,214,150,.2),rgba(246,214,150,.05) 38%,rgba(246,214,150,0) 64%);animation:mho 9s ease-in-out infinite alternate}
+@keyframes mho{from{transform:translate(-7%,2%) scale(.9)}to{transform:translate(8%,-3%) scale(1.08)}}
+.ha .mob .hpw{position:absolute;left:50%;top:calc(var(--haut) - 14px);width:min(112vw,66svh);aspect-ratio:3/4;transform:translateX(-50%);-webkit-mask:linear-gradient(#000 60%,transparent 92%),linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(#000 60%,transparent 92%) intersect,linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.ha .mob .hpw img{display:block;width:100%;height:100%;object-fit:contain;object-position:50% 100%;transform-origin:50% 40%;animation:mhp 1.8s cubic-bezier(.2,0,0,1) both}
+@keyframes mhp{from{opacity:0;transform:scale(1.06) translateY(18px)}to{opacity:1;transform:none}}
+.ha .mob .g{position:absolute;z-index:1;border-radius:50%;background:radial-gradient(circle,#FFF4D6,rgba(242,214,150,.7) 30%,rgba(242,214,150,0) 70%);animation:mg var(--t) linear var(--d) infinite}
+@keyframes mg{0%{opacity:0;transform:translateY(30px)}20%{opacity:.9}70%{opacity:.7}100%{opacity:0;transform:translateY(-90px)}}
+.ha .mob .hx{position:absolute;z-index:3;left:var(--mx);right:var(--mx);bottom:calc(env(safe-area-inset-bottom) + 30px);transition:transform .7s var(--c),opacity .5s}
+.ha .mob .avant .hx{transform:translateY(-50px);opacity:0}
+.ha .mob .h1{position:relative;margin:0;height:2.24em;font-family:'Bodoni Moda',Didot,Georgia,serif;font-weight:400;font-size:clamp(29px,8.9vw,38px);line-height:1.12;letter-spacing:-.02em;color:#F6F1E6}
+.ha .mob .h1 .v{position:absolute;left:0;right:0;bottom:0;animation:mva 12s cubic-bezier(.4,0,.2,1) infinite both}
+.ha .mob .h1 .vb{animation-name:mvb}
+.ha .mob .h1 .v>span{display:block}
+.ha .mob .h1 .v>span:first-child::first-letter{text-transform:uppercase}
+@keyframes mva{0%,44%{opacity:1;transform:none}46.4%{opacity:0;transform:translateY(-14px)}46.5%,96.4%{opacity:0;transform:translateY(16px)}100%{opacity:1;transform:none}}
+@keyframes mvb{0%,46.2%{opacity:0;transform:translateY(16px)}49%,94%{opacity:1;transform:none}96.4%,100%{opacity:0;transform:translateY(-14px)}}
+.ha .mob .nu{display:flex;align-items:center;gap:6px;margin:14px 0 0;font-size:14.5px;color:#A9AFBA;white-space:nowrap}
+.ha .mob .nu i{width:7px;height:7px;margin-right:5px;border-radius:50%;background:#4FBF8B;box-shadow:0 0 0 4px rgba(79,191,139,.16)}
+.ha .mob .nr{position:relative;flex:1;height:1.4em}
+.ha .mob .nr b{position:absolute;left:0;top:0;font-weight:500;line-height:1.4;color:#EFEBE3;opacity:0;animation:mnr 15s cubic-bezier(.4,0,.2,1) infinite both}
+@keyframes mnr{0%{opacity:0;transform:translateY(9px)}3%,18%{opacity:1;transform:none}21%,100%{opacity:0;transform:translateY(-9px)}}
+.ha .mob .ct{display:flex;align-items:center;gap:14px;margin-top:22px}
 /* douze travaux */
-html.scene .ha .wgrid,html.scene .ha .wphone{display:contents!important}
-html.scene .ha .wrail,html.scene .ha .wphglow{display:none!important}
-html.scene .ha .thead{position:absolute!important;z-index:4;left:var(--mx);right:var(--mx);top:calc(var(--haut) + 3svh);transform:translateY(calc(var(--q,0)*-60px));opacity:calc(1 - var(--q,0)*2.4)}
-html.scene .ha .thead h2{font-size:clamp(42px,12.4vw,56px)!important;line-height:1.02!important}
-html.scene .ha .wnames{display:block;position:absolute;z-index:4;left:0;right:0;top:var(--haut);height:96px;pointer-events:none}
-html.scene .ha .wn{--d:calc(var(--p,0) - 1 - var(--i));--ad:max(var(--d),-1*var(--d));position:absolute;left:20px;right:20px;top:0;text-align:center;opacity:calc(1 - var(--ad)*2.3);transform:translate3d(calc(var(--d)*-62vw),0,0) scale(calc(1 - min(1,var(--ad))*.2))}
-html.scene .ha .wn b{display:block;font-family:'Bodoni Moda',Didot,Georgia,serif;font-style:italic;font-weight:400;font-size:19px;line-height:1.3;color:#E9C987}
-html.scene .ha .wn span{display:block;margin-top:4px;font-family:'Bodoni Moda',Didot,Georgia,serif;font-size:clamp(25px,7.2vw,32px);line-height:1.12;letter-spacing:-.015em;color:#F6F1E6;text-wrap:balance}
-html.scene .ha .wphwrap{position:absolute;z-index:2;left:50%;top:calc(var(--haut) + 88px);transform:translateX(-50%) translateY(calc((1 - var(--q,1))*25svh)) perspective(1100px) translateX(calc(var(--w,0)*-8vw)) rotateX(calc(var(--a,0)*16deg)) rotateY(calc(var(--w,0)*24deg)) scale(calc(1 - var(--a,0)*.2))}
-html.scene .ha .wphwrap::before{content:'';position:absolute;z-index:-1;left:50%;top:44%;width:460px;height:460px;margin:-230px 0 0 -230px;border-radius:50%;background:radial-gradient(circle,rgba(242,214,150,.26),rgba(242,214,150,.05) 42%,rgba(242,214,150,0) 66%)}
-html.scene .ha .wphone .scenePhone{--k:var(--pk,.34)}
-html.scene .ha .sdots{display:none}
-html.scene .ha .smsg{animation-delay:.42s}html.scene .ha .spart{animation-delay:.68s}html.scene .ha .sact{animation-delay:.9s,1.8s}
-html.scene .ha .wcapbox{position:absolute;z-index:3;left:0;right:0;bottom:0;width:auto;max-width:none;min-height:0;height:calc(var(--h) + 172px);padding:78px 34px 0;background:linear-gradient(180deg,rgba(12,21,40,0),#0D172C 42%);opacity:calc(var(--q,1)*4 - 3)}
-html.scene .ha .wcap{max-width:320px;color:#C9CDD4}
-/* securite */
-html.scene .ha .qgrid{position:absolute!important;z-index:3;left:var(--mx);right:var(--mx);top:calc(var(--haut) + 14px);transform:translateY(calc((1 - var(--q,1))*23svh)) scale(calc(1 - var(--q,1)*.2));transform-origin:0 0}
-html.scene .ha .cpanel{position:absolute;z-index:4;left:0;right:0;top:calc(var(--haut) + 104px);bottom:calc(var(--h) + 62px);margin:0!important;transform:translateY(calc((1 - var(--q,1))*58svh))}
-html.scene .ha .cpin,html.scene .ha .sstage{height:100%}
-html.scene .ha .sstage{display:block!important;position:relative;overflow:visible;padding:0!important}
-html.scene .ha .sstage .cnode{--d:calc(var(--p,1) - 1 - var(--i));--u:max(0,var(--d));--v:max(0,-1*var(--d));position:absolute!important;z-index:calc(9 - var(--i));left:var(--mx);right:var(--mx);top:0;bottom:0;width:auto;min-height:0;max-height:440px;margin:auto;transform-origin:50% 100%;transform:translate3d(calc(var(--u)*-122vw),calc(var(--u)*-9svh + min(3,var(--v))*20px),0) rotate(calc(var(--u)*-15deg)) scale(calc(1 - min(3,var(--v))*.055));opacity:calc(3 - var(--v))}
-html.scene .ha .sn1{--i:0}html.scene .ha .sn2{--i:1}html.scene .ha .sn3{--i:2}html.scene .ha .sn4{--i:3}
-html.scene .ha .sstage .cnode>*{opacity:calc(1 - var(--v)*1.5)}
-html.scene .ha .sstage .sn1{display:flex;flex-direction:column}
-html.scene .ha .sn1 .sgrid{flex:1}
-html.scene .ha .sbox{justify-content:space-between;font-size:15px}
-html.scene .ha .scap{font-size:20px}
-html.scene .ha .sn2 .scap{margin-top:auto!important}
-html.scene .ha .sn2 .hring{margin-top:auto!important}
-html.scene .ha .swa,html.scene .ha .swb{animation:none}
-html.scene .ha .swb{opacity:0}
-html.scene .ha .stage[data-k="2"] .swa{animation:partir .5s ease 1.1s both}
-html.scene .ha .stage[data-k="2"] .swb{animation:poser .7s cubic-bezier(.34,1.4,.64,1) 1.35s both}
-html.scene .ha .sn1 .sbox{animation:none}
-html.scene .ha .stage[data-k="1"] .sn1 .sbox{animation:poser .7s cubic-bezier(.34,1.4,.64,1) both}
-html.scene .ha .sn1 .sbox:nth-child(2){animation-delay:.08s!important}html.scene .ha .sn1 .sbox:nth-child(3){animation-delay:.16s!important}html.scene .ha .sn1 .sbox:nth-child(4){animation-delay:.24s!important}
-@keyframes poser{from{opacity:0;transform:translateY(26px) scale(.86)}to{opacity:1;transform:none}}
-html.scene .ha .vnote,html.scene .ha .vbio{animation:none}
-html.scene .ha .vask,html.scene .ha .vdone,html.scene .ha .vtap{animation:none}
-html.scene .ha .stage[data-k="3"] .vtap{animation:toucher .7s ease-out 1s both}
-html.scene .ha .stage[data-k="3"] .vask{animation:partir .35s ease 1.55s both}
-html.scene .ha .stage[data-k="3"] .vdone{animation:poser .6s cubic-bezier(.34,1.4,.64,1) 1.75s both}
-@keyframes toucher{0%{opacity:0;transform:scale(.3)}40%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.9)}}
-@keyframes partir{to{opacity:0;transform:scale(.94)}}
-html.scene .ha .sdone{animation:none}
-html.scene .ha .sdring::after{animation:none}
-html.scene .ha .stage[data-k="4"] .sdone{animation:sceller .9s cubic-bezier(.34,1.5,.64,1) .1s both}
-html.scene .ha .stage[data-k="4"] .sdring::after{animation:onde 1.6s cubic-bezier(.2,0,0,1) .5s 2 both}
-@keyframes sceller{from{opacity:0;transform:scale(.55) rotate(-14deg)}to{opacity:1;transform:none}}
-@keyframes onde{from{opacity:.95;transform:scale(.85)}to{opacity:0;transform:scale(1.7)}}
-/* engagements */
-html.scene .ha .stage.film-s{background:#070D1B}
-html.scene .ha .engage{display:contents}
-html.scene .ha .ehead{position:absolute!important;z-index:6;left:var(--mx);right:var(--mx);top:calc(var(--haut) + 14px)}
-html.scene .ha .film{position:absolute;inset:0;margin:0!important}
-html.scene .ha .fframe{position:absolute;left:0;right:0;top:calc(var(--haut) + 40px);height:calc(66svh - 40px);aspect-ratio:auto;border-radius:0;background:none;box-shadow:none;overflow:visible;transform:scale(calc(1.25 - var(--e,1)*.25))}
-html.scene .ha .cslide{overflow:hidden;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 26%,#000 66%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 26%,#000 66%,transparent 100%)}
-html.scene .ha .cslide.on{animation:iris 1.25s cubic-bezier(.7,0,.15,1) both}
-@keyframes iris{from{clip-path:circle(0% at 64% 46%)}to{clip-path:circle(120% at 64% 46%)}}
-html.scene .ha .fshade{background:linear-gradient(0deg,rgba(7,13,27,.95) 0%,rgba(7,13,27,.3) 36%,rgba(7,13,27,0) 60%)}
-html.scene .ha .chaps{display:none!important}
-html.scene .ha .ctext{left:var(--mx);right:44px;top:calc(56svh - 40px);bottom:auto}
-html.scene .ha .cnum{font-size:clamp(52px,16vw,72px)}
-html.scene .ha .ctitle{margin-top:12px;font-size:clamp(29px,8.2vw,36px)}
-html.scene .ha .cline{font-size:15px}
-/* mise en route : les medaillons glissent sur un arc d'or */
-html.scene .ha .shead{position:absolute!important;z-index:3;left:var(--mx);right:var(--mx);top:calc(var(--haut) + 14px)}
-html.scene .ha .setup .stage>p:last-of-type{display:none}
-html.scene .ha .journey{position:absolute;left:0;right:0;top:calc(var(--haut) + 118px);bottom:0;margin:0}
-html.scene .ha .journey::before{content:'';position:absolute;left:50%;top:min(100px,15svh);width:260vw;height:260vw;margin-left:-130vw;border-radius:50%;border:1.5px solid rgba(226,194,127,.5);-webkit-mask-image:linear-gradient(90deg,transparent 31%,#000 44%,#000 56%,transparent 69%);mask-image:linear-gradient(90deg,transparent 31%,#000 44%,#000 56%,transparent 69%)}
-html.scene .ha .jsteps{display:block;position:static}
-html.scene .ha .jstep{--d:calc(var(--i) - var(--p,0));--ad:max(var(--d),-1*var(--d));position:absolute;left:24px;right:24px;top:0;transform:translate3d(calc(var(--d)*74vw),calc(var(--d)*var(--d)*21vw),0);pointer-events:none}
-html.scene .ha .jbtn{display:flex;flex-direction:column;align-items:center;gap:0;min-height:0;border:0;pointer-events:auto}
-html.scene .ha .jstep .jmed,html.scene .ha .jstep.on .jmed,html.scene .ha .jstep.done .jmed{zoom:1;width:min(200px,30svh);height:min(200px,30svh);opacity:1;filter:none;border-color:rgba(242,214,150,.7);transform:scale(calc(1 - min(1,var(--ad))*.42)) rotate(calc(var(--d)*26deg));box-shadow:0 0 0 8px rgba(16,26,49,.9),0 0 0 9px rgba(226,194,127,.4),0 0 90px -10px rgba(242,214,150,calc(.5 - var(--ad)*.5)),0 40px 60px -30px rgba(0,0,0,.9);transition:none}
-html.scene .ha .jface svg{width:44%;height:44%}
-html.scene .ha .jtx{display:flex;flex-direction:column;align-items:center;margin-top:min(34px,4.6svh);text-align:center;opacity:calc(1 - var(--ad)*2.4);transform:translateY(calc(min(1,var(--ad))*26px))}
-html.scene .ha .jdur{font-size:clamp(46px,14vw,64px);line-height:1;letter-spacing:-.03em;color:#F6DFA6}
-html.scene .ha .jstep.on .jdur{color:#F6DFA6}
-html.scene .ha .jtitle{margin-top:14px;font-size:20px;font-weight:600;text-align:center;color:#F6F1E6}
-html.scene .ha .jline{display:block;margin-top:10px;max-width:290px;font-size:15px;line-height:1.5;color:#B7BCC5;text-wrap:balance}
-/* formules */
-html.scene .ha .fmhead{position:absolute;z-index:3;left:var(--mx);right:var(--mx);top:calc(var(--haut) + 14px)}
-html.scene .ha .fmsubm{margin-top:4px;font-size:15px}
-html.scene .ha .fmstage{position:absolute;left:0;right:0;top:calc(var(--haut) + 158px);bottom:calc(var(--h) + 22px);margin:0;gap:16px}
-html.scene .ha .fmpic{flex:1 1 0;min-height:0;aspect-ratio:auto;width:auto;margin:0 var(--mx);border:0;background:#050A16;-webkit-mask-image:none;box-shadow:0 0 0 1px rgba(226,194,127,.3),0 40px 70px -40px rgba(0,0,0,.9)}
-html.scene .ha .fmpic img{transform:scale(calc(1.34 - var(--p,0)*.12)) rotate(calc(var(--p,0)*-16deg + (1 - var(--e,1))*40deg))}
-html.scene .ha .fmlit{transition-duration:.9s}
-html.scene .ha .fmrows{--cw:min(80vw,330px);flex:none;overflow:visible;scroll-snap-type:none;margin:0;padding:0 var(--mx);transform:translate3d(calc(var(--p,0)*-1*(var(--cw) + 12px)),calc((1 - var(--e,1))*140px),0)}
-html.scene .ha .fmrow{--d:calc(var(--p,0) - var(--i));--ad:max(var(--d),-1*var(--d));flex-basis:var(--cw);padding:20px 22px;transform:scale(calc(1 - min(1,var(--ad))*.08)) rotate(calc(var(--d)*-3deg));opacity:calc(1 - min(1,var(--ad))*.55);transition:none}
-/* cadran */
-html.scene .ha .lvbox{--ds:min(290px,72vw,38svh);display:block;position:absolute;inset:0;margin:0}
-html.scene .ha .lvtm{position:absolute;left:var(--mx);right:var(--mx);top:calc(var(--haut) + 14px)}
-html.scene .ha .dial{position:absolute;left:50%;top:calc(var(--haut) + 104px);width:var(--ds);margin:0 0 0 calc(var(--ds)/-2);transform:scale(calc(.62 + var(--e,1)*.38))}
-html.scene .ha .dface,html.scene .ha .dneedle{rotate:calc((1 - var(--e,1))*-70deg)}
-html.scene .ha .dial::before{content:'';position:absolute;z-index:-1;inset:-34%;border-radius:50%;background:radial-gradient(circle,rgba(242,214,150,.2),rgba(242,214,150,0) 64%)}
-html.scene .ha .lvright::before,html.scene .ha .lvright::after{content:'';position:absolute;top:calc(var(--haut) + 104px + var(--ds) + 26px);border-radius:999px}
-html.scene .ha .lvright::before{left:var(--mx);right:var(--mx);height:52px;border:1px solid rgba(216,206,184,.2);background:rgba(9,16,32,.6);box-shadow:inset 0 2px 8px rgba(0,0,0,.4)}
-html.scene .ha .lvright::after{left:calc(var(--mx) + 4px);width:calc((100vw - 2*var(--mx) - 8px)/3);height:44px;margin-top:4px;background:linear-gradient(180deg,#F6E6BB,#D3AE63);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 10px 24px -10px rgba(226,194,127,.7);transform:translateX(calc(var(--p,0)*100%))}
-html.scene .ha .dlabs{position:absolute;z-index:2;left:calc(var(--mx) + 4px);right:calc(var(--mx) + 4px);top:calc(var(--haut) + 104px + var(--ds) + 30px);display:grid;grid-template-columns:repeat(3,1fr)}
-html.scene .ha .dial .dlab{top:calc(100% + 52px)!important;width:calc((100vw - 2*var(--mx) - 8px)/3);height:44px;padding:0;font-family:inherit;font-size:15px;font-weight:500;color:#B7BCC5;transform:translate(-50%,-50%)}
-html.scene .ha .dial .dlab.l0{left:calc(50% - (100vw - 2*var(--mx) - 8px)/3)!important}
-html.scene .ha .dial .dlab.l1{left:50%!important}
-html.scene .ha .dial .dlab.l2{left:calc(50% + (100vw - 2*var(--mx) - 8px)/3)!important}
-html.scene .ha .dial:not(.g1):not(.g2) .dlab.l0,html.scene .ha .dial.g1 .dlab.l1,html.scene .ha .dial.g2 .dlab.l2{color:#1D160A;font-weight:600}
-html.scene .ha .lvright{position:static}
-html.scene .ha .dial{z-index:3}
-html.scene .ha .lvdetail{position:absolute;left:var(--mx);right:var(--mx);top:calc(var(--haut) + 104px + var(--ds) + 98px);min-height:0}
+.ha .mob .tt{font-size:clamp(33px,9.6vw,44px)!important;line-height:1.08!important;text-align:center}
+.ha .mob .st[data-k]:not([data-k="0"]) .tt{opacity:0;transform:translateY(-46px);transition-duration:.35s,.5s}
+.ha .mob .tn{position:absolute;z-index:4;left:16px;right:16px;top:calc(var(--haut) + 4px);height:54px;pointer-events:none}
+.ha .mob .tn p{position:absolute;inset:0;display:flex;align-items:baseline;justify-content:center;gap:11px;margin:0;font-family:'Bodoni Moda',Didot,Georgia,serif;font-size:clamp(20px,6.1vw,27px);line-height:54px;letter-spacing:-.012em;white-space:nowrap;color:#F6F1E6;opacity:0;transform:translateX(46px);transition:opacity .28s,transform .5s var(--c)}
+.ha .mob .tn p b{font-weight:400;font-style:italic;font-size:.78em;color:#E2C27F}
+.ha .mob .tn p[data-d="-1"]{transform:translateX(-46px)}
+.ha .mob .tn p[data-d="0"]{opacity:1;transform:none;transition:opacity .5s .12s,transform .8s var(--c) .1s}
+.ha .mob .tp{position:absolute;z-index:2;left:50%;top:calc(var(--haut) + 64px);width:calc(758px*var(--k));height:calc(1601px*var(--k));margin-left:calc(-379px*var(--k));transform-origin:50% 100%;transition:transform .95s var(--c)}
+.ha .mob .st[data-k="0"] .tp{transform:scale(.86)}
+.ha .mob .st:not(.vu) .tp{transform:translateY(22%) scale(.8)}
+.ha .mob .tp::before{content:'';position:absolute;left:50%;top:50%;width:180%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(242,214,150,.22),rgba(242,214,150,.05) 40%,rgba(242,214,150,0) 64%)}
+.ha .mob .tq{position:absolute;inset:0;will-change:transform}
+.ha .mob .tz{position:absolute;left:0;top:0;width:758px;height:1601px;transform:scale(var(--k));transform-origin:0 0}
+.ha .mob .tz>img{position:absolute;left:0;top:0;width:758px;height:1601px;pointer-events:none}
+.ha .mob .te{position:absolute;left:0;top:0;width:320px;height:679px;transform-origin:0 0;transform:matrix3d(1.8869038,-.343533077,0,-.000132671594,.0350245861,2.03474771,0,-6.70310268e-05,0,0,1,0,19.8079629,119.893758,0,1);border-radius:41px;overflow:hidden;background:radial-gradient(ellipse 110% 46% at 50% 0%,#33497F,rgba(24,36,68,0) 76%),#111B33;box-shadow:0 0 0 12px #101A30;color:#F3EFE6;font-family:Geist,'Helvetica Neue',Arial,sans-serif}
+.ha .mob .sc{position:absolute;inset:0;visibility:hidden;transition:visibility 0s .4s}
+.ha .mob .sc[data-d="0"]{visibility:visible;transition-delay:0s}
+.ha .mob .sc>*{opacity:0;transform:translateY(34px);transition:opacity .24s,transform .4s var(--c)}
+.ha .mob .sc[data-d="-1"]>*{transform:translateY(-26px)}
+.ha .mob .sc[data-d="0"]>*{opacity:1;transform:none;transition:opacity .45s var(--r,.16s),transform .8s var(--c) var(--r,.16s)}
+.ha .mob .sa{position:absolute;left:24px;right:24px;top:64px;display:flex;align-items:center;gap:11px;font-size:17px;font-weight:600}
+.ha .mob .sa img{width:38px;height:38px;border-radius:50%;object-fit:cover}
+.ha .mob .sa time{margin-left:auto;font-size:15.5px;font-weight:400;color:#9BA5BA}
+.ha .mob .si{--r:.2s;position:absolute;left:24px;top:124px;width:66px;height:66px;border-radius:21px;display:grid;place-items:center;color:#4A340C;background:radial-gradient(circle at 34% 22%,#FFF3D2,#E8CA88 46%,#BE954A);box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 18px 36px -14px rgba(226,194,127,.6)}
+.ha .mob .si svg{width:33px;height:33px}
+.ha .mob .sm{--r:.26s;position:absolute;left:24px;right:20px;top:208px;margin:0;font-size:20.5px;line-height:1.34;letter-spacing:-.012em;color:#F3EFE6}
+.ha .mob .sr2{--r:.32s;position:absolute;left:20px;right:20px;bottom:192px;margin:0;padding:3px 17px;border-radius:20px;border:1px solid rgba(239,235,227,.13);background:linear-gradient(165deg,rgba(150,176,236,.2),rgba(255,255,255,.03));box-shadow:0 18px 34px -22px rgba(0,0,0,.8)}
+.ha .mob .sr2 div{display:flex;justify-content:space-between;align-items:center;gap:12px;height:43px;font-size:16px;white-space:nowrap}
+.ha .mob .sr2 div+div{border-top:1px solid rgba(239,235,227,.1)}
+.ha .mob .sr2 dt{color:#B7BCC5}
+.ha .mob .sr2 dd{margin:0;font-weight:600;color:#F6F1E6;font-variant-numeric:tabular-nums}
+.ha .mob .sp{--r:.38s;position:absolute;left:24px;right:24px;bottom:116px;margin:0;display:flex;flex-direction:column;gap:5px;padding-left:15px;border-left:2px solid #E2C27F;font-size:15px;color:#9BA5BA}
+.ha .mob .sp b{font-family:'Bodoni Moda',Didot,Georgia,serif;font-style:italic;font-weight:400;font-size:23px;line-height:1.15;color:#F6DFA6}
+.ha .mob .sb{--r:.44s;position:absolute;left:24px;right:24px;bottom:36px;height:58px;display:flex;align-items:center;justify-content:center;border-radius:999px;background:linear-gradient(180deg,#FBEFC9,#E3C27C 60%,#C79D53);color:#1D160A;font-size:18.5px;font-weight:600;box-shadow:inset 0 1px 0 rgba(255,255,255,.8)}
+.ha .mob .s0 .sh{position:absolute;left:24px;right:24px;top:128px;margin:0;font-family:'Bodoni Moda',Didot,Georgia,serif;font-size:35px;line-height:1.08;letter-spacing:-.02em}
+.ha .mob .s0 .gr{position:absolute;left:24px;right:24px;top:236px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.ha .mob .s0 .gr span{aspect-ratio:1;border-radius:24px;display:grid;place-items:center;color:#F2D696;background:linear-gradient(160deg,rgba(150,176,236,.22),rgba(255,255,255,.03));border:1px solid rgba(239,235,227,.13)}
+.ha .mob .s0 .gr svg{width:33px;height:33px}
+.ha .mob .vu .s0 .gr span{animation:mpose .7s var(--c) calc(.35s + var(--i)*.045s) both}
+@keyframes mpose{from{opacity:0;transform:translateY(26px) scale(.8)}to{opacity:1;transform:none}}
+/* securite : un paquet de cartes */
+.ha .mob .dk{position:absolute;left:var(--mx);right:var(--mx);top:calc(var(--haut) + 104px);bottom:calc(env(safe-area-inset-bottom) + 58px);max-height:450px;transform:translateY(60px);opacity:0;transition:transform 1s var(--c) .1s,opacity .6s .1s}
+.ha .mob .vu .dk{transform:none;opacity:1}
+.ha .mob .ca{position:absolute;inset:0;display:flex;flex-direction:column;padding:20px;border:1px solid transparent;border-radius:28px;background:linear-gradient(165deg,#2A3D6E 0%,#17233F 48%,#111B33 100%) padding-box,linear-gradient(150deg,rgba(246,223,166,.85),rgba(216,206,184,.14) 30%,rgba(216,206,184,.08) 62%,rgba(226,194,127,.5)) border-box;box-shadow:0 34px 60px -30px rgba(0,0,0,.85);transform-origin:50% 100%;will-change:transform;transition:transform .85s var(--c),opacity .5s}
+.ha .mob .ca:nth-child(1){z-index:4}.ha .mob .ca:nth-child(2){z-index:3}.ha .mob .ca:nth-child(3){z-index:2}
+.ha .mob .ca[data-d="-1"]{transform:translate3d(-116%,-5%,0) rotate(-13deg)}
+.ha .mob .ca[data-d="1"]{transform:translateY(18px) scale(.945)}
+.ha .mob .ca[data-d="2"]{transform:translateY(35px) scale(.89)}
+.ha .mob .ca[data-d="3"]{transform:translateY(50px) scale(.84);opacity:0}
+.ha .mob .ca>*{transition:opacity .45s}
+.ha .mob .ca[data-d="1"]>*,.ha .mob .ca[data-d="2"]>*,.ha .mob .ca[data-d="3"]>*{opacity:0}
+.ha .mob .cl{display:flex;justify-content:space-between;margin:0;font-size:14px;color:#B7BCC5}
+.ha .mob .cc{margin:auto 0 0;padding-top:16px;font-family:'Bodoni Moda',Didot,Georgia,serif;font-size:22px;line-height:1.24;color:#F6F1E6;text-wrap:balance}
+.ha .mob .sg4{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.ha .mob .sg4 span{display:flex;flex-direction:column;justify-content:space-between;padding:14px;border-radius:18px;border:1px solid rgba(239,235,227,.1);background:linear-gradient(160deg,rgba(150,176,236,.16),rgba(255,255,255,.02));font-size:15px;color:#EFEBE3}
+.ha .mob .sg4 svg{width:22px;height:22px;color:#F2D696}
+.ha .mob .vu .ca[data-d="0"] .sg4>span{animation:mpose .7s var(--c) calc(.2s + var(--i)*.07s) both}
+.ha .mob .mil{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;text-align:center}
+.ha .mob .av{position:relative;width:min(168px,24svh);aspect-ratio:1}
+.ha .mob .av img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.ha .mob .av::before{content:'';position:absolute;inset:-9px;border-radius:50%;border:1.5px solid rgba(242,214,150,.28);border-top-color:#F6DFA6;animation:icspin 5s linear infinite}
+.ha .mob .no{position:relative;display:grid;place-items:center;width:100%;height:50px;border-radius:16px;background:rgba(7,12,25,.5);border:1px solid rgba(239,235,227,.08);font-size:16px}
+.ha .mob .no span{grid-area:1/1;transition:opacity .4s,transform .7s var(--c)}
+.ha .mob .no .n2{font-family:'Bodoni Moda',Didot,Georgia,serif;font-style:italic;font-size:19px;color:#F6DFA6;opacity:0;transform:translateY(16px)}
+.ha .mob .ca:is([data-d="0"],[data-d="-1"]) .n1{opacity:0;transform:translateY(-16px);transition-delay:1s}
+.ha .mob .ca:is([data-d="0"],[data-d="-1"]) .n2{opacity:1;transform:none;transition-delay:1.1s}
+.ha .mob .nt{width:100%;padding:16px;border-radius:22px;border:1px solid rgba(239,235,227,.13);background:#24345C;box-shadow:0 22px 40px -20px rgba(0,0,0,.8);text-align:left}
+.ha .mob .nt p{margin:0;font-size:17px;line-height:1.4;color:#F3EFE6}
+.ha .mob .nt .nh{display:flex;align-items:center;gap:9px;margin-bottom:10px;font-size:13px;color:#9BA5BA}
+.ha .mob .nh img{width:26px;height:26px;border-radius:50%}.ha .mob .nh b{font-weight:600;color:#F3EFE6}
+.ha .mob .ou{position:relative;height:44px;margin-top:14px}
+.ha .mob .ou>*{position:absolute;inset:0;display:flex;gap:9px;transition:opacity .35s,transform .6s var(--c)}
+.ha .mob .ou .q span{flex:1;display:grid;place-items:center;border-radius:999px;border:1px solid rgba(239,235,227,.2);font-size:15px;color:#C9CDD4}
+.ha .mob .ou .q span:first-child{border:0;background:linear-gradient(180deg,#FBEFC9,#D3AE63);color:#1D160A;font-weight:600}
+.ha .mob .ou .ok{align-items:center;justify-content:center;border-radius:999px;background:rgba(79,191,139,.16);border:1px solid rgba(79,191,139,.5);color:#A9E6C8;font-size:15px;font-weight:600;opacity:0;transform:scale(.9)}
+.ha .mob .ca:is([data-d="0"],[data-d="-1"]) .q{opacity:0;transition-delay:1.2s}
+.ha .mob .ca:is([data-d="0"],[data-d="-1"]) .ok{opacity:1;transform:none;transition-delay:1.3s}
+.ha .mob .co{display:grid;place-items:center;width:112px;height:112px;border-radius:50%;color:#2B1F07;background:radial-gradient(circle at 34% 24%,#FFF6DC,#EBCF8F 46%,#C49A4E);box-shadow:inset 0 1px 0 rgba(255,255,255,.85),0 0 0 9px rgba(226,194,127,.14),0 24px 60px -16px rgba(226,194,127,.6);transform:scale(.5) rotate(-24deg);transition:transform .9s cubic-bezier(.34,1.5,.5,1) .15s}
+.ha .mob .co svg{width:44px;height:44px}
+.ha .mob .ca:is([data-d="0"],[data-d="-1"]) .co{transform:none}
+.ha .mob .vi{margin:0;text-wrap:balance;font-family:'Bodoni Moda',Didot,Georgia,serif;font-size:24px;line-height:1.15;color:#F6F1E6}
+.ha .mob .vi small{display:block;margin-top:9px;font:400 13.5px/1.3 Geist,'Helvetica Neue',Arial,sans-serif;color:#A9AFBA}
+/* engagements : deux par ecran */
+.ha .mob .pr{position:absolute;left:var(--mx);right:var(--mx);top:calc(var(--haut) + 104px);bottom:calc(env(safe-area-inset-bottom) + 24px);max-height:640px;display:grid;grid-template-rows:1fr 1fr;gap:12px;visibility:hidden;transition:visibility 0s .5s}
+.ha .mob .pr[data-d="0"]{visibility:visible;transition-delay:0s}
+.ha .mob .pl{position:relative;overflow:hidden;border-radius:26px;background:#070D1B;box-shadow:0 0 0 1px rgba(226,194,127,.22);opacity:0;transform:translateY(90px) scale(.96);transition:opacity .3s,transform .5s var(--c)}
+.ha .mob .pr[data-d="-1"] .pl{transform:translateY(-30px) scale(.94)}
+.ha .mob .vu .pr[data-d="0"] .pl{opacity:1;transform:none;transition:opacity .5s .1s,transform .95s var(--c) .08s}
+.ha .mob .vu .pr[data-d="0"] .pl+.pl{transition-delay:.2s,.18s}
+.ha .mob .pl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.14);transition:transform 1.8s var(--c)}
+.ha .mob .vu .pr[data-d="0"] .pl img{transform:none}
+.ha .mob .pl::after{content:'';position:absolute;inset:0;border-radius:inherit;background:linear-gradient(0deg,rgba(6,10,21,.95) 6%,rgba(6,10,21,.66) 36%,rgba(6,10,21,0) 66%)}
+.ha .mob .pl div{position:absolute;z-index:1;left:18px;right:18px;bottom:16px}
+.ha .mob .pl h3{margin:0;font-family:'Bodoni Moda',Didot,Georgia,serif;font-weight:400;font-size:clamp(20px,5.7vw,24px);line-height:1.14;letter-spacing:-.01em;color:#F6F1E6;text-wrap:balance}
+.ha .mob .pl p{margin:6px 0 0;font-size:13.5px;line-height:1.42;color:#C3C8D1;text-wrap:pretty}
+.ha .mob .pl b{position:absolute;z-index:1;left:18px;top:14px;font-family:'Bodoni Moda',Didot,Georgia,serif;font-style:italic;font-weight:400;font-size:21px;color:#F2D696}
+/* mise en route */
+.ha .mob .rt{position:absolute;left:0;right:0;top:calc(var(--haut) + 124px);bottom:0;margin:0;padding:0;list-style:none;opacity:0;transition:opacity .8s .15s}
+.ha .mob .vu .rt{opacity:1}
+.ha .mob .rt::before{content:'';position:absolute;left:50%;top:calc(var(--md)/2);width:260vw;height:260vw;margin-left:-130vw;border-radius:50%;border:1.5px solid rgba(226,194,127,.42)}
+.ha .mob .rt{--md:min(208px,31svh)}
+.ha .mob .rs{position:absolute;left:24px;right:24px;top:0;display:flex;flex-direction:column;align-items:center;text-align:center;transition:transform .9s var(--c)}
+.ha .mob .rs[data-d="-1"]{transform:translate3d(-82vw,24vw,0)}
+.ha .mob .rs[data-d="1"]{transform:translate3d(82vw,24vw,0)}
+.ha .mob .rs[data-d="2"],.ha .mob .rs[data-d="3"]{transform:translate3d(150vw,60vw,0)}
+.ha .mob .me{position:relative;width:var(--md);height:var(--md);border-radius:50%;overflow:hidden;background:radial-gradient(circle at 50% 30%,#2B3E6E,#0B1326);box-shadow:0 0 0 1.5px rgba(242,214,150,.75),0 0 0 9px #14203F,0 0 0 10.5px rgba(226,194,127,.35),0 34px 60px -24px rgba(0,0,0,.9);transition:transform .9s var(--c)}
+.ha .mob .rs:not([data-d="0"]) .me{transform:scale(.6) rotate(26deg)}
+.ha .mob .rs[data-d="-1"] .me{transform:scale(.6) rotate(-26deg)}
+.ha .mob .me img{width:100%;height:100%;object-fit:cover}
+.ha .mob .me svg{position:absolute;left:28%;top:28%;width:44%;height:44%;color:#F6E3B4}
+.ha .mob .me i{position:absolute;left:18%;right:18%;top:50%;height:2px;background:linear-gradient(90deg,transparent,#F6DFA6,transparent);animation:mscan 2.6s ease-in-out infinite alternate}
+@keyframes mscan{from{transform:translateY(-46px)}to{transform:translateY(46px)}}
+.ha .mob .rx{margin-top:min(34px,4.4svh);opacity:0;transform:translateY(24px);transition:opacity .2s,transform .4s var(--c)}
+.ha .mob .rs[data-d="0"] .rx{opacity:1;transform:none;transition:opacity .5s .22s,transform .9s var(--c) .2s}
+.ha .mob .rx b{display:block;font-family:'Bodoni Moda',Didot,Georgia,serif;font-weight:400;font-size:clamp(38px,11.4vw,50px);line-height:1;letter-spacing:-.025em;color:#F6DFA6}
+.ha .mob .rx strong{display:block;margin-top:14px;font-size:18px;font-weight:600;color:#F6F1E6}
+.ha .mob .rx span{display:block;max-width:290px;margin:9px auto 0;font-size:15px;line-height:1.5;color:#B7BCC5;text-wrap:balance}
+/* formules : le champ s'ouvre a mesure que la formule grandit */
+.ha .mob .fsu{position:absolute;z-index:4;left:var(--mx);right:var(--mx);top:calc(var(--haut) + 98px);margin:0;font-size:14.5px;color:#B7BCC5;opacity:0;transition:opacity .7s .2s}
+.ha .mob .vu .fsu{opacity:1}
+.ha .mob .fb{position:absolute;left:0;right:0;top:calc(var(--haut) + 142px);bottom:calc(env(safe-area-inset-bottom) + 24px);max-height:720px;display:flex;flex-direction:column;gap:14px;transform:translateY(70px);opacity:0;transition:transform 1s var(--c) .1s,opacity .6s .1s}
+.ha .mob .vu .fb{transform:none;opacity:1}
+.ha .mob .fi{position:relative;flex:1 1 0;min-height:0;margin:0 var(--mx);border-radius:26px;overflow:hidden;background:#050A16;box-shadow:0 0 0 1px rgba(226,194,127,.28)}
+.ha .mob .fi img{position:absolute;left:0;top:50%;width:100%;aspect-ratio:1;margin-top:-50vw;margin-top:calc((100vw - 2*var(--mx))/-2);transform:scale(1.9) rotate(9deg);transition:transform 1.2s var(--c)}
+.ha .mob .st[data-k="1"] .fi img{transform:scale(1.36) rotate(-3deg)}
+.ha .mob .st[data-k="2"] .fi img{transform:scale(1.02) rotate(-10deg)}
+.ha .mob .fr{--cw:min(78vw,340px);flex:none;display:flex;gap:12px;padding:0 var(--mx);transition:transform .85s var(--c)}
+.ha .mob .st[data-k="1"] .fr{transform:translateX(calc(-1*var(--cw) - 12px))}
+.ha .mob .st[data-k="2"] .fr{transform:translateX(calc(-2*var(--cw) - 24px))}
+.ha .mob .fc{flex:0 0 var(--cw);padding:18px 20px 20px;border:1px solid transparent;border-radius:26px;background:linear-gradient(165deg,#2A3D6E 0%,#17233F 48%,#111B33 100%) padding-box,linear-gradient(150deg,rgba(246,223,166,.85),rgba(216,206,184,.14) 30%,rgba(216,206,184,.08) 62%,rgba(226,194,127,.5)) border-box;color:#EFEBE3;font:inherit;text-align:left;opacity:.45;transform:scale(.94);transition:opacity .5s,transform .85s var(--c)}
+.ha .mob .fc[data-d="0"]{opacity:1;transform:none}
+.ha .mob .fc b{display:block;font-family:'Bodoni Moda',Didot,Georgia,serif;font-weight:400;font-size:27px;line-height:1.1;color:#F6F1E6}
+.ha .mob .fc small{display:block;margin-top:4px;font-size:14px;color:#A9AFBA}
+.ha .mob .fc ul{margin:13px 0 0;padding:0;list-style:none}
+.ha .mob .fc li{display:flex;gap:10px;margin-top:8px;font-size:14.5px;line-height:1.35}
+.ha .mob .fc li svg{flex:none;width:14px;height:14px;margin-top:3px;color:#F2D696}
+/* protection */
+.ha .mob .di{--ds:min(290px,70vw,37svh);position:absolute;left:0;right:0;top:calc(var(--haut) + 112px);display:flex;flex-direction:column;align-items:center}
+.ha .mob .da{position:relative;width:var(--ds);height:var(--ds);border-radius:50%;transform:scale(.7) rotate(-40deg);opacity:0;transition:transform 1.2s var(--c),opacity .6s}
+.ha .mob .vu .da{transform:none;opacity:1}
+.ha .mob .da::before{content:'';position:absolute;inset:-34%;border-radius:50%;background:radial-gradient(circle,rgba(242,214,150,.2),rgba(242,214,150,0) 64%)}
+.ha .mob .da img{position:absolute;inset:0;width:100%;height:100%}
+.ha .mob .da .dn{transform:rotate(-48deg);transition:transform 1.1s cubic-bezier(.34,1.35,.5,1)}
+.ha .mob .st[data-k="1"] .dn{transform:none}
+.ha .mob .st[data-k="2"] .dn{transform:rotate(48deg)}
+.ha .mob .se{position:relative;display:grid;grid-template-columns:repeat(3,1fr);width:min(342px,calc(100vw - 48px));margin-top:26px;padding:4px;border-radius:999px;background:rgba(7,12,25,.6);box-shadow:inset 0 0 0 1px rgba(216,206,184,.16)}
+.ha .mob .se::before{content:'';position:absolute;left:4px;top:4px;bottom:4px;width:calc((100% - 8px)/3);border-radius:999px;background:linear-gradient(180deg,#F6E6BB,#D3AE63);box-shadow:inset 0 1px 0 rgba(255,255,255,.7);transition:transform .7s var(--c)}
+.ha .mob .st[data-k="1"] .se::before{transform:translateX(100%)}
+.ha .mob .st[data-k="2"] .se::before{transform:translateX(200%)}
+.ha .mob .se button{position:relative;min-height:44px;padding:0;border:0;background:none;color:#B7BCC5;font:500 15px/1 Geist,'Helvetica Neue',Arial,sans-serif;transition:color .3s .1s}
+.ha .mob .se button[data-d="0"]{color:#1D160A}
+.ha .mob .dx{position:relative;width:min(330px,calc(100vw - 60px));margin-top:22px}
+.ha .mob .dx p{position:absolute;left:0;right:0;top:0;margin:0;text-align:center;font-size:14.5px;line-height:1.5;color:#B7BCC5;text-wrap:pretty;opacity:0;transform:translateY(20px);transition:opacity .22s,transform .4s var(--c)}
+.ha .mob .dx p[data-d="-1"]{transform:translateY(-16px)}
+.ha .mob .dx p[data-d="0"]{opacity:1;transform:none;transition:opacity .5s .16s,transform .8s var(--c) .14s}
+.ha .mob .dx b{display:block;margin-bottom:6px;font-size:16px;font-weight:600;color:#F6DFA6}
 /* invitation */
-html.scene .ha .track[data-track="invitation"]{height:100lvh}
-html.scene .ha .invbox{height:100lvh;min-height:0}
-html.scene .ha .invimg{transform:scale(calc(1.32 - var(--e,1)*.32));transform-origin:58% 30%}
-html.scene .ha .invtext{padding-bottom:calc(var(--h) + 44px);transform:translateY(calc((1 - var(--e,1))*120px))}
-html.scene .ha .invact{gap:14px}
-html.scene .ha .foot{scroll-snap-align:end}
+.ha .mob .ist{background:#0C1528}
+.ha .mob .iv{position:absolute;left:0;right:0;top:0;height:78svh;overflow:hidden}
+.ha .mob .iv img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;transform:scale(1.34);transform-origin:38% 16%;transition:transform 2s var(--c)}
+.ha .mob .vu .iv img{transform:scale(1.18)}
+.ha .mob .iv::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#0C1528 2%,rgba(12,21,40,.8) 26%,rgba(12,21,40,0) 58%),linear-gradient(180deg,rgba(12,21,40,.55),rgba(12,21,40,0) 22%)}
+.ha .mob .ix{position:absolute;z-index:3;left:var(--mx);right:var(--mx);bottom:calc(env(safe-area-inset-bottom) + 36px)}
+.ha .mob .ix .mt{position:static}
+.ha .mob .ia{display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-top:22px;opacity:0;transform:translateY(34px);transition:opacity .7s .14s,transform 1s var(--c) .12s}
+.ha .mob .vu .ia{opacity:1;transform:none}
 /* fenetre d'invitation */
 html.scene .ha .mwrap{position:fixed;top:calc(12px + env(safe-area-inset-top))!important;max-height:calc(100svh - 24px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;border-radius:30px}
 html.scene .ha .mwrap::-webkit-scrollbar{display:none}
 }
 /* petits ecrans : iPhone SE, mini */
 @media (max-width:820px) and (max-height:610px){
-html.scene .ha .lvbox{--ds:27svh}
-html.scene .ha .lvdetail{top:calc(var(--haut) + 104px + var(--ds) + 90px)}
-html.scene .ha .fframe{height:calc(60svh - 40px)}
-html.scene .ha .ctext{top:calc(47svh - 40px)}
-html.scene .ha .cnum{font-size:46px}
-html.scene .ha .ctitle{margin-top:6px;font-size:26px}
-html.scene .ha .ehead h2,html.scene .ha .shead h2,html.scene .ha .fmhead h2,html.scene .ha .lvtm{font-size:27px!important}
-html.scene .ha .fmstage{top:calc(var(--haut) + 122px);bottom:calc(var(--h) + 16px);gap:12px}
-html.scene .ha .fmrow{padding:16px 20px}
+.ha .mob .mt{top:calc(var(--haut) + 6px);font-size:25px!important}
+.ha .mob .tt{font-size:30px!important}
+.ha .mob .dk{top:calc(var(--haut) + 80px);bottom:calc(env(safe-area-inset-bottom) + 50px)}
+.ha .mob .pr,.ha .mob .rt{top:calc(var(--haut) + 82px)}
+.ha .mob .pl p{font-size:12.5px;line-height:1.36}
+.ha .mob .pl h3{font-size:19px}
+.ha .mob .fsu{top:calc(var(--haut) + 70px)}
+.ha .mob .fb{top:calc(var(--haut) + 100px);bottom:calc(env(safe-area-inset-bottom) + 14px);gap:10px}
+.ha .mob .fc{padding:14px 18px 16px}
+.ha .mob .di{--ds:29svh;top:calc(var(--haut) + 80px)}
+.ha .mob .se{margin-top:16px}.ha .mob .dx{margin-top:14px}
+.ha .mob .mil{gap:14px}
 }
-@media (max-width:820px) and (prefers-reduced-motion:reduce){.ha .mmenu,.ha .mmenu.open{transition:none}.ha .mmenu.open .mmlinks a,.ha .mmenu.open .mmlinks a::before,.ha .hrot .hrotA::before,.ha .btn.gold::after,.ha .btn.gold .bkey svg,.ha .hctas .btn.sec::before,.ha .hctas .btn.sec .bcoin{animation:none!important}}
+html.scene .ha .mpan,html.scene .ha .mmveil{touch-action:none}
+@media (max-width:820px) and (prefers-reduced-motion:reduce){.ha .hrot .hrotA::before,.ha .btn.gold::after,.ha .btn.gold .bkey svg,.ha .hctas .btn.sec::before,.ha .hctas .btn.sec .bcoin{animation:none!important}.ha .mpan{transition:none!important}}
 </style>
 </head>
 <body>
 <template id="__tpl">
 <div class="ha" style="position: relative; color: #EFEBE3; font-family: Geist, 'Helvetica Neue', Arial, sans-serif; overflow: hidden">
-  <span class="snaps s0" aria-hidden="true"><i></i></span>
   <div class="hdecor" aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 0; height: 1180px; overflow: hidden; pointer-events: none; -webkit-mask-image: linear-gradient(180deg, #000 60%, transparent); mask-image: linear-gradient(180deg, #000 60%, transparent)">
     <div class="hbok drift" style="position: absolute; inset: -4%; opacity: .55"></div>
     <div style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(14, 23, 43, .95) 0%, rgba(14, 23, 43, .82) 32%, rgba(14, 23, 43, .25) 60%, rgba(14, 23, 43, .4) 100%)"></div>
@@ -1199,23 +1265,22 @@ html.scene .ha .fmrow{padding:16px 20px}
       </div>
       <button type="button" class="btn sec sm hcta" onClick="{{ inv.openBtn }}">{{ t.cta }}</button>
       <button type="button" class="nkey" aria-label="{{ t.cta }}" onClick="{{ inv.openBtn }}"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="7.5" cy="15.5" r="3.5"/><path d="m10 13 8-8"/><path d="m16 7 2 2"/><path d="m14 9 2 2"/></svg></button>
-      <button type="button" class="mburg" aria-label="{{ t.menuOpen }}" aria-expanded="{{ mnav.open }}" onClick="{{ mnav.toggle }}"><span class="mbt">{{ mnav.code }}</span><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3 10h20M3 17h20"/></svg></button>
+      <button type="button" class="mburg" aria-label="{{ t.menuOpen }}" aria-expanded="{{ mnav.open }}" onClick="{{ mnav.toggle }}"><span class="mbt">{{ mnav.code }}</span><svg class="mbx" aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path class="b1" d="M3 7.2h14"/><path class="b2" d="M3 12.8h14"/></svg></button>
     </div>
   </header>
-  <div class="mmenu {{ mnav.cls }}" role="dialog" aria-modal="true" aria-label="{{ t.navLabel }}" aria-hidden="{{ mnav.hidden }}">
-    <div class="mmtop"><span class="mmlogo">Hercule</span><button type="button" class="mmclose" aria-label="{{ t.menuClose }}" onClick="{{ mnav.close }}"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
-    <nav class="mmlinks" aria-label="{{ t.navLabel }}">
-      <a href="#travaux" onClick="{{ mnav.close }}">{{ t.nav1 }}</a>
-      <a href="#securite" onClick="{{ mnav.close }}">{{ t.nav2 }}</a>
-      <a href="#adhesion" onClick="{{ mnav.close }}">{{ t.nav3 }}</a>
-    </nav>
-    <div class="mmlangs" role="group" aria-label="{{ t.langLabel }}">
-      <sc-for list="{{ langs }}" as="l" hint-placeholder-count="3"><button type="button" class="mml {{ l.cls }}" onClick="{{ l.pick }}" aria-pressed="{{ l.on }}">{{ l.name }}</button></sc-for>
-    </div>
-    <div class="mmcta"><button type="button" class="btn gold" onClick="{{ mnav.invite }}"><span class="bkey" aria-hidden="true"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="7.5" cy="15.5" r="3.5"/><path d="m10 13 8-8"/><path d="m16 7 2 2"/><path d="m14 9 2 2"/></svg></span>{{ t.cta }}</button></div>
-  </div>
+  <nav class="mpan {{ mnav.cls }}" aria-label="{{ t.navLabel }}" aria-hidden="{{ mnav.hidden }}">
+    <button type="button" class="mpi" onClick="{{ mnav.v0 }}"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.8"/></svg>{{ t.wTitleA }}{{ t.wTitleEm }}</button>
+    <button type="button" class="mpi" onClick="{{ mnav.v1 }}"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 19 6v5.4c0 4.3-2.9 7.5-7 9.1-4.1-1.6-7-4.8-7-9.1V6z"/><path d="m9 12 2.2 2.2L15.2 10"/></svg>{{ t.nav2 }}</button>
+    <button type="button" class="mpi" onClick="{{ mnav.v2 }}"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5h7.5L19 8v12.5H7z"/><path d="M14.5 3.5V8H19M10 12.5h6M10 16h4"/></svg>{{ t.mEng }}</button>
+    <button type="button" class="mpi" onClick="{{ mnav.v3 }}"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>{{ t.pEyebrow }}</button>
+    <button type="button" class="mpi" onClick="{{ mnav.v4 }}"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 4 8.5 4.5L12 13 3.5 8.5z"/><path d="m3.5 12.5 8.5 4.5 8.5-4.5M3.5 16.3l8.5 4.2 8.5-4.2"/></svg>{{ t.formLabel }}</button>
+    <div class="mps" aria-hidden="true"></div>
+    <button type="button" class="mpi or" onClick="{{ mnav.invite }}"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="7.5" cy="15.5" r="3.5"/><path d="m10 13 8-8"/><path d="m16 7 2 2"/><path d="m14 9 2 2"/></svg>{{ t.cta }}</button>
+    <div class="mpl" role="group" aria-label="{{ t.langLabel }}"><sc-for list="{{ langs }}" as="l" hint-placeholder-count="3"><button type="button" class="{{ l.cls }}" onClick="{{ l.pick }}" aria-pressed="{{ l.on }}">{{ l.name }}</button></sc-for></div>
+  </nav>
+  <button type="button" class="mmveil" tabindex="-1" aria-label="{{ t.menuClose }}" onClick="{{ mnav.close }}"></button>
 
-  <section id="haut" class="hero track0" data-live data-track="accueil" data-n="1" style="position: relative; z-index: 3; max-width: 1440px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 56px)">
+  <section id="haut" class="hero" style="position: relative; z-index: 3; max-width: 1440px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 56px)">
     <div class="htext" style="position: relative; z-index: 3; padding: clamp(24px, 3.6vw, 56px) 0 clamp(48px, 6vw, 88px)">
       <span class="hmono" aria-hidden="true">H</span>
       <p class="rise erow"><span class="erule" aria-hidden="true"></span><span class="elive" style="margin-left: 0"><span class="live edot" aria-hidden="true"></span>{{ t.eyeLive }}</span></p>
@@ -1237,7 +1302,6 @@ html.scene .ha .fmrow{padding:16px 20px}
         <li class="hpill"><span class="pcoin pc3" aria-hidden="true"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="5" y="11" width="14" height="10" rx="2.2"/><path class="pshk" d="M8.2 11V7.6a3.8 3.8 0 0 1 7.6 0V11"/><path class="phole" d="M12 15v2.4"/></svg></span><span class="pkw">{{ pl.k3 }}</span><span class="psub">{{ pl.s3 }}</span></li>
       </ul>
     </div>
-    <canvas class="dust" aria-hidden="true"></canvas>
     <div class="hstage">
       <div class="hfig">
         <img class="portrait" src="i/4756b9aac830c63c6523312575592c8a.webp" alt="{{ t.alt }}">
@@ -1257,18 +1321,16 @@ html.scene .ha .fmrow{padding:16px 20px}
     </div>
   </div>
 
-  <section class="track" id="travaux" data-track="travaux" data-n="13" style="--nb: 12; position: relative; z-index: 1; max-width: 1440px; margin: 0 auto; padding: clamp(96px, 10vw, 150px) clamp(20px, 4vw, 56px) 0">
-    <span class="snaps" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><div class="stage" data-live>
+  <section id="travaux" style="position: relative; z-index: 1; max-width: 1440px; margin: 0 auto; padding: clamp(96px, 10vw, 150px) clamp(20px, 4vw, 56px) 0">
     <div aria-hidden="true" style="position: absolute; left: -10%; right: -10%; top: 0; bottom: -10%; pointer-events: none; overflow: hidden">
       <div class="orb" style="position: absolute; right: 4%; top: 22%; width: 900px; height: 900px; border-radius: 50%; background: radial-gradient(circle, rgba(216, 206, 184, .16), rgba(216, 206, 184, 0) 62%)"></div>
       <div style="position: absolute; left: 0; top: 0; width: 1000px; height: 800px; border-radius: 50%; background: radial-gradient(circle, rgba(60, 92, 160, .34), rgba(60, 92, 160, 0) 64%)"></div>
       <span class="spark" style="left: 81.6%; top: 63.3%; width: 6px; height: 6px; --t: 4.2s; --d: -0.1s"></span><span class="spark" style="left: 63.2%; top: 74.8%; width: 5px; height: 5px; --t: 6.6s; --d: -4.8s"></span><span class="spark" style="left: 81.7%; top: 21.6%; width: 6px; height: 6px; --t: 5.5s; --d: -1.3s"></span><span class="spark" style="left: 52.8%; top: 75.5%; width: 8px; height: 8px; --t: 3.9s; --d: -5.5s"></span><span class="spark" style="left: 69.4%; top: 77.4%; width: 5px; height: 5px; --t: 3.7s; --d: -0.5s"></span><span class="spark" style="left: 74.4%; top: 17.3%; width: 8px; height: 8px; --t: 7.9s; --d: -7.6s"></span><span class="spark" style="left: 70.3%; top: 20.8%; width: 4px; height: 4px; --t: 5.0s; --d: -5.0s"></span><span class="spark" style="left: 83.4%; top: 14.1%; width: 4px; height: 4px; --t: 4.4s; --d: -6.5s"></span><span class="spark" style="left: 70.1%; top: 57.7%; width: 5px; height: 5px; --t: 5.7s; --d: -3.1s"></span><span class="spark" style="left: 84.9%; top: 87.4%; width: 3px; height: 3px; --t: 7.9s; --d: -5.3s"></span><span class="spark" style="left: 67.4%; top: 65.2%; width: 5px; height: 5px; --t: 6.6s; --d: -0.9s"></span><span class="spark" style="left: 67.4%; top: 50.9%; width: 4px; height: 4px; --t: 7.2s; --d: -4.0s"></span><span class="spark" style="left: 89.5%; top: 44.4%; width: 3px; height: 3px; --t: 5.9s; --d: -1.8s"></span><span class="spark" style="left: 68.6%; top: 71.8%; width: 6px; height: 6px; --t: 4.1s; --d: -4.4s"></span><span class="spark" style="left: 83.4%; top: 12.9%; width: 18px; height: 18px; --t: 4.8s; --d: -2.8s"></span><span class="spark" style="left: 52.5%; top: 46.7%; width: 25px; height: 25px; --t: 4.5s; --d: -2.3s"></span><span class="spark" style="left: 96.0%; top: 48.5%; width: 23px; height: 23px; --t: 7.8s; --d: -1.3s"></span>
     </div>
-    <div class="thead" style="position: relative; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 56px">
+    <div style="position: relative; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 56px">
       <div style="max-width: 780px"><p style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: #CFC4AA">{{ t.wEyebrow }}</p><h2 style="margin-top: 22px; font-family: 'Bodoni Moda', Didot, Georgia, serif; font-weight: 400; font-size: clamp(38px, 4.6vw, 66px); line-height: 1.04; letter-spacing: -.02em; text-wrap: balance">{{ t.wTitleA }}<em class="gtxt">{{ t.wTitleEm }}</em>{{ t.wTitleB }}</h2></div>
       <p style="max-width: 420px; font-size: 16.5px; line-height: 1.65; color: #B7BCC5; text-wrap: pretty">{{ t.wSub }}</p>
     </div>
-    <div class="wnames" aria-hidden="true"><sc-for list="{{ works }}" as="w" hint-placeholder-count="12"><p class="wn" style="--i: {{ w.i }}"><b>{{ w.num }}</b><span>{{ w.title }}</span></p></sc-for></div>
     <div class="wgrid {{ wside }}">
       <div class="wrail" role="group" aria-label="{{ t.wEyebrow }}"><sc-for list="{{ works }}" as="w" hint-placeholder-count="12"><button type="button" class="wchip {{ w.cls }}" onClick="{{ w.pick }}" aria-pressed="{{ w.on }}">{{ w.title }}</button></sc-for></div>
       <ul class="tiles tl {{ wfocus }}">
@@ -1309,14 +1371,12 @@ html.scene .ha .fmrow{padding:16px 20px}
           </li>
         </sc-for>
       </ul>
-    </div><span class="fil" aria-hidden="true"><i></i></span>
     </div>
   </section>
 
   <div id="securite" class="band" style="position: relative; z-index: 1; margin-top: clamp(96px, 10vw, 150px); border-top: 1px solid rgba(239, 235, 227, .06); border-bottom: 1px solid rgba(239, 235, 227, .06); overflow: hidden">
     <div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none"><span class="spark" style="left: 67.8%; top: 67.7%; width: 5px; height: 5px; --t: 7.3s; --d: -1.5s"></span><span class="spark" style="left: 16.1%; top: 23.6%; width: 4px; height: 4px; --t: 6.8s; --d: -1.0s"></span><span class="spark" style="left: 22.5%; top: 30.3%; width: 6px; height: 6px; --t: 5.5s; --d: -6.7s"></span><span class="spark" style="left: 3.4%; top: 28.5%; width: 7px; height: 7px; --t: 4.2s; --d: -7.0s"></span><span class="spark" style="left: 79.4%; top: 81.3%; width: 8px; height: 8px; --t: 6.9s; --d: -7.6s"></span><span class="spark" style="left: 26.6%; top: 83.6%; width: 8px; height: 8px; --t: 5.7s; --d: -6.0s"></span><span class="spark" style="left: 43.2%; top: 37.0%; width: 6px; height: 6px; --t: 5.5s; --d: -2.5s"></span><span class="spark" style="left: 80.7%; top: 78.6%; width: 4px; height: 4px; --t: 7.9s; --d: -5.5s"></span><span class="spark" style="left: 73.8%; top: 14.9%; width: 6px; height: 6px; --t: 6.6s; --d: -3.5s"></span><span class="spark" style="left: 21.5%; top: 52.2%; width: 4px; height: 4px; --t: 4.7s; --d: -3.7s"></span><span class="spark" style="left: 40.0%; top: 14.6%; width: 7px; height: 7px; --t: 5.8s; --d: -1.9s"></span><span class="spark" style="left: 20.7%; top: 37.2%; width: 4px; height: 4px; --t: 3.9s; --d: -5.2s"></span><span class="spark" style="left: 39.4%; top: 71.0%; width: 9px; height: 9px; --t: 7.7s; --d: -0.3s"></span><span class="spark" style="left: 79.4%; top: 82.5%; width: 4px; height: 4px; --t: 6.4s; --d: -1.3s"></span><span class="spark" style="left: 85.4%; top: 87.1%; width: 5px; height: 5px; --t: 7.1s; --d: -1.6s"></span><span class="spark" style="left: 38.0%; top: 70.8%; width: 8px; height: 8px; --t: 4.2s; --d: -7.8s"></span><span class="spark" style="left: 71.4%; top: 22.3%; width: 7px; height: 7px; --t: 6.3s; --d: -4.6s"></span><span class="spark" style="left: 36.5%; top: 71.9%; width: 7px; height: 7px; --t: 5.1s; --d: -2.4s"></span><span class="spark" style="left: 67.7%; top: 12.8%; width: 18px; height: 18px; --t: 4.6s; --d: -0.6s"></span><span class="spark" style="left: 55.4%; top: 54.2%; width: 25px; height: 25px; --t: 3.8s; --d: -3.5s"></span><span class="spark" style="left: 10.9%; top: 2.3%; width: 21px; height: 21px; --t: 8.0s; --d: -1.0s"></span><span class="spark" style="left: 27.8%; top: 59.3%; width: 20px; height: 20px; --t: 3.9s; --d: -3.8s"></span></div>
     <section style="position: relative; max-width: 1440px; margin: 0 auto; padding: clamp(84px, 9vw, 140px) clamp(20px, 4vw, 56px)">
-      <div class="track" data-track="securite" data-n="5" style="--nb: 4"><span class="snaps" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><div class="stage" data-live><span class="fil" aria-hidden="true"><i></i></span>
       <div class="qgrid" style="display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, .7fr); gap: clamp(32px, 5vw, 88px); align-items: end">
         <div>
           <p class="qeye" style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: #CFC4AA">{{ t.qEyebrow }}</p>
@@ -1328,10 +1388,9 @@ html.scene .ha .fmrow{padding:16px 20px}
         </div>
       </div>
       <div class="cpanel" style="margin-top: clamp(48px, 5vw, 72px)"><div class="cpin"><div class="cbg" aria-hidden="true"></div><div class="cvault" aria-hidden="true"></div><span class="corner tl" aria-hidden="true"></span><span class="corner tr" aria-hidden="true"></span><span class="corner bl" aria-hidden="true"></span><span class="corner br" aria-hidden="true"></span><div class="chead" style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; padding: 24px 40px 0"><p style="display: flex; align-items: center; gap: 14px; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11.5px; letter-spacing: .18em; text-transform: uppercase; color: #CFC4AA"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M12 3 5 5.8v5.6c0 4.5 3 7.8 7 9.6 4-1.8 7-5.1 7-9.6V5.8z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>{{ t.cTag }}<span style="display: inline-flex; align-items: center; gap: 7px; padding: 4px 10px; border-radius: 999px; border: 1px solid rgba(239, 235, 227, .14); color: #B7BCC5; letter-spacing: .14em; font-size: 10px"><span class="live" style="width: 6px; height: 6px; border-radius: 50%; background: #6FCF97; box-shadow: 0 0 8px rgba(111, 207, 151, .8)"></span>{{ t.cLive }}</span></p><div class="vtog {{ vw.pos }}" role="group" aria-label="{{ t.viewLabel }}"><span class="vpill" aria-hidden="true"></span><button type="button" class="vbtn" onClick="{{ vw.simple }}" aria-pressed="{{ vw.isSimple }}" style="color: {{ vw.c0 }}">{{ t.sView }}</button><button type="button" class="vbtn" onClick="{{ vw.tech }}" aria-pressed="{{ vw.isTech }}" style="color: {{ vw.c1 }}">{{ t.tView }}</button></div></div><sc-if value="{{ vw.isSimple }}" hint-placeholder-val="{{ true }}"><div class="sstage cfade" style="padding: 30px 40px 40px"><div class="lane sA flowx" aria-hidden="true"><i class="ln" style="top: 50%"></i><div class="tr" style="top: 50%"><span class="pt cool" style="--d: 0.00s"></span><span class="pt cool" style="--d: -0.87s"></span><span class="pt cool" style="--d: -1.73s"></span></div></div><div class="lane sB" aria-hidden="true"><i class="ln" style="top: 50%"></i><div class="tr" style="top: 50%"><span class="pt"></span></div></div><div class="lane sC" aria-hidden="true"><i class="ln" style="top: 50%"></i><div class="tr" style="top: 50%"><span class="pt"></span></div></div><div class="clab sk2" aria-hidden="true"><p style="top: calc(50% - 46px)">{{ t.k1 }}</p><span class="chev" style="top: calc(50% - 8px); display: grid; place-items: center; border-radius: 50%; background: #101A31; box-shadow: 0 0 0 3px #101A31"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m9 6 6 6-6 6"/></svg></span></div><div class="clab sk4" aria-hidden="true"><p style="top: calc(50% - 46px)">{{ t.k2 }}</p><span class="chev" style="top: calc(50% - 8px); display: grid; place-items: center; border-radius: 50%; background: #101A31; box-shadow: 0 0 0 3px #101A31"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m9 6 6 6-6 6"/></svg></span></div><div class="clab sk6" aria-hidden="true"><p style="top: calc(50% - 46px)">{{ t.k3 }}</p><span class="chev" style="top: calc(50% - 8px); display: grid; place-items: center; border-radius: 50%; background: #101A31; box-shadow: 0 0 0 3px #101A31"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m9 6 6 6-6 6"/></svg></span></div><div class="cnode sn1"><p class="nlab">{{ t.s1 }}</p><div class="sgrid"><span class="sbox"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><span>{{ src.n0 }}</span></span><span class="sbox"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M3 21h18"/><path d="M5 18V11"/><path d="M9.5 18V11"/><path d="M14.5 18V11"/><path d="M19 18V11"/><path d="M12 3 3.5 8h17z"/></svg><span>{{ src.n1 }}</span></span><span class="sbox"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6"/><path d="M9 17h6"/></svg><span>{{ src.n2 }}</span></span><span class="sbox"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M8 3v4"/><path d="M16 3v4"/><path d="M3.5 10h17"/></svg><span>{{ src.n3 }}</span></span></div><p class="scap">{{ t.s1cap }}</p></div><div class="vflow o cool run" aria-hidden="true"><i class="ln"></i><div class="tr"><span class="pt" style="--d: 0.00s"></span><span class="pt" style="--d: -0.73s"></span><span class="pt" style="--d: -1.47s"></span></div></div><div class="cnode sn2 tall" style="display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background: radial-gradient(ellipse 80% 50% at 50% 40%, rgba(216, 206, 184, .18), rgba(216, 206, 184, 0) 70%), linear-gradient(180deg, rgba(30, 43, 74, .97), rgba(19, 30, 55, .98)); border-color: rgba(216, 206, 184, .38)"><div class="hring" style="margin-top: 0"><span class="halo"></span><span class="rot"></span><img src="i/09778037dff92b62bdbe0a6dc871f680.webp" alt="" style="position: relative; display: block; width: 148px; height: 148px; border-radius: 50%; object-fit: cover; border: 1px solid rgba(216, 206, 184, .6)"><span class="flash"></span></div><p class="hname" style="margin-top: 18px; font-family: 'Bodoni Moda', Didot, Georgia, serif; font-size: 28px; line-height: 1">Hercule</p><div class="swap" style="margin-top: 16px; width: 100%; text-align: center"><span class="swa">{{ t.psA }}</span><span class="swb" style="font-family: 'Bodoni Moda', Didot, Georgia, serif; font-style: italic; font-size: 16px; letter-spacing: 0">{{ t.s2swapB }}</span></div><p class="scap" style="margin-top: 14px">{{ t.s2cap }}</p></div><div class="vflow o vs2" aria-hidden="true"><i class="ln"></i><div class="tr"><span class="pt"></span></div></div><div class="cnode sn3 tall" style="display: flex; flex-direction: column"><p class="nlab" style="display: flex; align-items: center; justify-content: space-between; gap: 8px"><span>{{ t.c4 }}</span><span style="color: #8A909B; letter-spacing: .06em">{{ t.vClock }}</span></p><div style="flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 14px 0"><div class="vnote" style="position: relative; padding: 14px; border-radius: 18px; background: rgba(36, 48, 77, .96); border: 1px solid rgba(239, 235, 227, .12); box-shadow: 0 18px 36px -16px rgba(0, 0, 0, .7)"><p style="display: flex; align-items: center; gap: 8px; font-size: 11.5px; color: #8A909B"><img src="i/82a80b5e36e0d98766b427dcf1a703f9.webp" alt="" style="width: 24px; height: 24px; border-radius: 50%; object-fit: cover"><span style="font-weight: 600; color: #EFEBE3">Hercule</span>· {{ t.now }}</p><p style="margin-top: 10px; font-size: 14px; line-height: 1.42; color: #EFEBE3">{{ t.c4msg }}</p><div style="position: relative; margin-top: 12px; height: 36px"><div class="vask" style="position: absolute; inset: 0; display: flex; gap: 8px"><span style="position: relative; flex: 1; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; background: #CFC4AA; color: #0F182C; font-size: 12.5px; font-weight: 600; overflow: hidden">{{ t.c4yes }}<span class="vtap" style="position: absolute; left: 50%; top: 50%; width: 40px; height: 40px; margin: -20px 0 0 -20px; border-radius: 50%; background: rgba(255, 255, 255, .65)"></span></span><span style="flex: 1; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; border: 1px solid rgba(239, 235, 227, .2); color: #C9CDD4; font-size: 12.5px">{{ t.c4no }}</span></div><p class="vdone" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 7px; border-radius: 999px; border: 1px solid rgba(216, 206, 184, .5); background: rgba(216, 206, 184, .1); color: #E9E1CF; font-size: 12.5px; font-weight: 600"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#E9E1CF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>{{ t.c4done }}</p></div></div></div><p class="vbio" style="display: flex; gap: 10px; align-items: center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M12 10.5a1.5 1.5 0 0 0-1.5 1.5c0 1.4-.15 2.9-.4 4.3"/><path d="M13.6 13.4c0 2.4-.2 5-.9 7.6"/><path d="M16.4 20.4c.3-1.3.5-2.6.6-3.9"/><path d="M3.5 12a8.5 8.5 0 0 1 15.4-5"/><path d="M20.4 15.6c.2-1.2.2-2.4.1-3.6"/><path d="M6 18.5c.6-1.9.9-4 .9-6.5a5.1 5.1 0 0 1 .4-2"/><path d="M8.9 21c.3-.8.5-1.6.7-2.4"/><path d="M9.3 7.6a5.1 5.1 0 0 1 7.8 4.4v1.4"/></svg><span class="scap" style="margin: 0">{{ t.s3cap }}</span></p></div><div class="vflow o vs3" aria-hidden="true"><i class="ln"></i><div class="tr"><span class="pt"></span></div></div><div class="cnode sn4 tall" style="display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center"><p class="nlab" style="position: absolute; left: 18px; top: 18px">{{ t.s4 }}</p><div class="sdone"><span class="sdring"><span class="sdcheck"><svg aria-hidden="true" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#0F182C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m6 12.5 4 4L18 8"/></svg></span></span><p style="margin-top: 20px; font-family: 'Bodoni Moda', Didot, Georgia, serif; font-size: 22px; line-height: 1.15">{{ t.s4line }}</p><p style="margin-top: 8px; display: inline-flex; align-items: center; gap: 7px; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 10.5px; letter-spacing: .06em; color: #E9E1CF"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E9E1CF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>{{ t.s4time }}</p></div><p class="scap" style="position: absolute; left: 18px; right: 18px; bottom: 20px">{{ t.s4cap }}</p></div></div></sc-if><sc-if value="{{ vw.isTech }}" hint-placeholder-val="{{ false }}"><div class="cstage cfade" style="padding: 30px 28px 40px"><div class="lane laneA flowx" aria-hidden="true"><i class="ln" style="top: 50%"></i><div class="tr" style="top: 50%"><span class="pt cool" style="--d: 0.00s"></span><span class="pt cool" style="--d: -0.87s"></span><span class="pt cool" style="--d: -1.73s"></span></div></div><div class="lane laneB flowx" aria-hidden="true"><i class="ln" style="top: 50%"></i><div class="tr" style="top: 50%"><span class="pt" style="--d: 0.00s"></span><span class="pt" style="--d: -0.87s"></span><span class="pt" style="--d: -1.73s"></span></div></div><div class="lane laneC" aria-hidden="true"><i class="ln" style="top: calc(50% - 46px)"></i><div class="tr" style="top: calc(50% - 46px)"><span class="pt"></span></div></div><div class="lane laneD rev" aria-hidden="true"><i class="ln" style="top: calc(50% + 152px)"></i><div class="tr" style="top: calc(50% + 152px)"><span class="pt"></span></div></div><div class="clab l2" aria-hidden="true"><p style="top: calc(50% - 44px)">{{ t.f1 }}</p><span class="chev" style="top: calc(50% - 8px); display: grid; place-items: center; border-radius: 50%; background: #101A31; box-shadow: 0 0 0 3px #101A31"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m9 6 6 6-6 6"/></svg></span></div><div class="clab l4" aria-hidden="true"><p style="top: calc(50% - 44px)">{{ t.f1b }}</p><span class="chev" style="top: calc(50% - 8px); display: grid; place-items: center; border-radius: 50%; background: #101A31; box-shadow: 0 0 0 3px #101A31"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m9 6 6 6-6 6"/></svg></span></div><div class="clab l6" aria-hidden="true"><p style="top: calc(50% - 90px)">{{ t.cf2 }}</p><span class="chev" style="top: calc(calc(50% - 46px) - 8px); display: grid; place-items: center; border-radius: 50%; background: #101A31; box-shadow: 0 0 0 3px #101A31"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m9 6 6 6-6 6"/></svg></span><span class="chev" style="top: calc(calc(50% + 152px) - 8px); display: grid; place-items: center; border-radius: 50%; background: #101A31; box-shadow: 0 0 0 3px #101A31"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m15 6-6 6 6 6"/></svg></span></div><div class="clab l8" aria-hidden="true"><p style="top: calc(50% - 90px)">{{ t.cf3 }}</p><span class="chev" style="top: calc(calc(50% - 46px) - 8px); display: grid; place-items: center; border-radius: 50%; background: #101A31; box-shadow: 0 0 0 3px #101A31"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m9 6 6 6-6 6"/></svg></span><span class="chev" style="top: calc(calc(50% + 152px) - 8px); display: grid; place-items: center; border-radius: 50%; background: #101A31; box-shadow: 0 0 0 3px #101A31"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m15 6-6 6 6 6"/></svg></span></div><div class="clab l7" aria-hidden="true"><p class="wide" style="top: calc(50% + 164px); color: #CFC4AA">{{ t.cAcc }}</p></div><div class="cnode n1"><p class="nlab">{{ t.c1 }}</p><ul style="margin-top: 14px; display: flex; flex-direction: column; gap: 8px"><li class="src"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9EA4AE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg><span style="min-width: 0; overflow: hidden; text-overflow: ellipsis">{{ src.n0 }}</span><i class="sdot" style="animation-delay: 0.0s"></i></li><li class="src"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9EA4AE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M3 21h18"/><path d="M5 18V11"/><path d="M9.5 18V11"/><path d="M14.5 18V11"/><path d="M19 18V11"/><path d="M12 3 3.5 8h17z"/></svg><span style="min-width: 0; overflow: hidden; text-overflow: ellipsis">{{ src.n1 }}</span><i class="sdot" style="animation-delay: 0.5s"></i></li><li class="src"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9EA4AE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6"/><path d="M9 17h6"/></svg><span style="min-width: 0; overflow: hidden; text-overflow: ellipsis">{{ src.n2 }}</span><i class="sdot" style="animation-delay: 0.9s"></i></li><li class="src"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9EA4AE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M8 3v4"/><path d="M16 3v4"/><path d="M3.5 10h17"/></svg><span style="min-width: 0; overflow: hidden; text-overflow: ellipsis">{{ src.n3 }}</span><i class="sdot" style="animation-delay: 1.4s"></i></li><li class="src"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9EA4AE" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8"/><path d="M18.5 20a6.5 6.5 0 0 0-3-5.5"/></svg><span style="min-width: 0; overflow: hidden; text-overflow: ellipsis">{{ src.n4 }}</span><i class="sdot" style="animation-delay: 1.8s"></i></li></ul><p style="margin-top: 14px; display: flex; gap: 8px; align-items: center; font-size: 12px; color: #8A909B"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>{{ t.f1 }}</p></div><div class="vflow o cool run" aria-hidden="true"><i class="ln"></i><div class="tr"><span class="pt" style="--d: 0.00s"></span><span class="pt" style="--d: -0.73s"></span><span class="pt" style="--d: -1.47s"></span></div></div><div class="cnode n2"><span class="scan" aria-hidden="true"></span><p class="nlab" style="display: flex; align-items: center; justify-content: space-between; gap: 8px"><span>{{ t.cPs }}</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="m4 4 16 16"/><path d="M8.5 9.6A4.8 4.8 0 0 0 7.3 12c.9 1.8 2.7 3 4.7 3 .8 0 1.6-.2 2.3-.5"/><path d="M11 9.1c.3-.1.7-.1 1-.1 2 0 3.8 1.2 4.7 3-.2.4-.4.8-.7 1.1"/></svg></p><div class="swap"><span class="swa">{{ t.psA }}</span><span class="swb">{{ t.psB }}</span></div><div class="swap s2"><span class="swa">{{ t.psA2 }}</span><span class="swb">{{ t.psB2 }}</span></div><div class="swap s3"><span class="swa" style="animation-delay: -3.2s">{{ t.psA3 }}</span><span class="swb" style="animation-delay: -3.2s">{{ t.psB3 }}</span></div><p style="margin-top: 16px; font-family: 'Bodoni Moda', Didot, Georgia, serif; font-size: 18px; line-height: 1.22; letter-spacing: -.005em">{{ t.psCap }}</p></div><div class="vflow o run" aria-hidden="true"><i class="ln"></i><div class="tr"><span class="pt" style="--d: 0.00s"></span><span class="pt" style="--d: -0.73s"></span><span class="pt" style="--d: -1.47s"></span></div></div><div class="cgroup"><div class="cnode n3 tall" style="display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background: radial-gradient(ellipse 80% 50% at 50% 40%, rgba(216, 206, 184, .18), rgba(216, 206, 184, 0) 70%), linear-gradient(180deg, rgba(30, 43, 74, .97), rgba(19, 30, 55, .98)); border-color: rgba(216, 206, 184, .38)"><p class="nlab">{{ t.c2 }}</p><div class="hring"><span class="halo"></span><span class="rot"></span><img src="i/09778037dff92b62bdbe0a6dc871f680.webp" alt="" style="position: relative; display: block; width: 148px; height: 148px; border-radius: 50%; object-fit: cover; border: 1px solid rgba(216, 206, 184, .6)"><span class="flash"></span></div><p style="margin-top: 20px; font-family: 'Bodoni Moda', Didot, Georgia, serif; font-size: 28px; line-height: 1">Hercule</p><p style="margin-top: 7px; font-size: 13px; color: #9EA4AE">{{ t.c2h }}</p><p style="margin-top: 14px; display: inline-flex; align-items: center; gap: 7px; padding: 7px 12px; border-radius: 999px; border: 1px solid rgba(216, 206, 184, .38); background: rgba(216, 206, 184, .08); font-family: 'Geist Mono', ui-monospace, monospace; font-size: 10px; letter-spacing: .06em; color: #E9E1CF"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E9E1CF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>{{ t.c2b }}</p><p class="hlog" style="margin-top: 12px; height: 18px; display: flex; align-items: center; gap: 6px; font-size: 12px; color: #E9E1CF"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#E9E1CF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>{{ t.cLog }}</p></div><div class="vflow i v3" aria-hidden="true"><i class="ln"></i><div class="tr"><span class="pt"></span></div></div><div class="cnode n4"><p class="nlab" style="display: flex; align-items: center; justify-content: space-between; gap: 8px"><span>{{ t.limTitle }}</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M4 6h9"/><path d="M17 6h3"/><circle cx="15" cy="6" r="2"/><path d="M4 12h3"/><path d="M11 12h9"/><circle cx="9" cy="12" r="2"/><path d="M4 18h11"/><path d="M19 18h1"/><circle cx="17" cy="18" r="2"/></svg></p><ul style="margin-top: 8px"><sc-for list="{{ lims2 }}" as="m" hint-placeholder-count="3"><li style="position: relative; display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 0 -10px; padding: 11px 10px; border-radius: 12px"><sc-if value="{{ m.hi }}" hint-placeholder-val="{{ false }}"><span class="lhi" aria-hidden="true"></span></sc-if><span style="position: relative; display: block; min-width: 0"><span style="display: block; font-size: 13px; line-height: 1.3; color: {{ m.color }}">{{ m.label }}</span><span style="display: block; margin-top: 3px; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 9.5px; letter-spacing: .1em; text-transform: uppercase; color: {{ m.tagColor }}">{{ m.tag }}</span></span><span aria-hidden="true" style="position: relative; flex: none; width: 36px; height: 22px; border-radius: 999px; background: {{ m.track }}; border: 1px solid {{ m.trackLine }}"><span style="position: absolute; top: 2px; left: {{ m.knobLeft }}; width: 16px; height: 16px; border-radius: 50%; background: {{ m.knob }}; box-shadow: 0 2px 6px rgba(0, 0, 0, .35)"></span></span></li></sc-for></ul></div><div class="vflow i v4" aria-hidden="true"><i class="ln"></i><div class="tr"><span class="pt"></span></div></div><div class="cnode n5 tall" style="display: flex; flex-direction: column"><p class="nlab" style="display: flex; align-items: center; justify-content: space-between; gap: 8px"><span>{{ t.c4 }}</span><span style="color: #8A909B; letter-spacing: .06em">{{ t.vClock }}</span></p><div style="flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 14px 0"><div class="vnote" style="position: relative; padding: 14px; border-radius: 18px; background: rgba(36, 48, 77, .96); border: 1px solid rgba(239, 235, 227, .12); box-shadow: 0 18px 36px -16px rgba(0, 0, 0, .7)"><p style="display: flex; align-items: center; gap: 8px; font-size: 11.5px; color: #8A909B"><img src="i/82a80b5e36e0d98766b427dcf1a703f9.webp" alt="" style="width: 24px; height: 24px; border-radius: 50%; object-fit: cover"><span style="font-weight: 600; color: #EFEBE3">Hercule</span>· {{ t.now }}</p><p style="margin-top: 10px; font-size: 14px; line-height: 1.42; color: #EFEBE3">{{ t.c4msg }}</p><div style="position: relative; margin-top: 12px; height: 36px"><div class="vask" style="position: absolute; inset: 0; display: flex; gap: 8px"><span style="position: relative; flex: 1; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; background: #CFC4AA; color: #0F182C; font-size: 12.5px; font-weight: 600; overflow: hidden">{{ t.c4yes }}<span class="vtap" style="position: absolute; left: 50%; top: 50%; width: 40px; height: 40px; margin: -20px 0 0 -20px; border-radius: 50%; background: rgba(255, 255, 255, .65)"></span></span><span style="flex: 1; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; border: 1px solid rgba(239, 235, 227, .2); color: #C9CDD4; font-size: 12.5px">{{ t.c4no }}</span></div><p class="vdone" style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; gap: 7px; border-radius: 999px; border: 1px solid rgba(216, 206, 184, .5); background: rgba(216, 206, 184, .1); color: #E9E1CF; font-size: 12.5px; font-weight: 600"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#E9E1CF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>{{ t.c4done }}</p></div></div></div><p class="vbio" style="display: flex; gap: 9px; align-items: center; font-size: 12px; line-height: 1.4"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M12 10.5a1.5 1.5 0 0 0-1.5 1.5c0 1.4-.15 2.9-.4 4.3"/><path d="M13.6 13.4c0 2.4-.2 5-.9 7.6"/><path d="M16.4 20.4c.3-1.3.5-2.6.6-3.9"/><path d="M3.5 12a8.5 8.5 0 0 1 15.4-5"/><path d="M20.4 15.6c.2-1.2.2-2.4.1-3.6"/><path d="M6 18.5c.6-1.9.9-4 .9-6.5a5.1 5.1 0 0 1 .4-2"/><path d="M8.9 21c.3-.8.5-1.6.7-2.4"/><path d="M9.3 7.6a5.1 5.1 0 0 1 7.8 4.4v1.4"/></svg><span style="color: #8A909B">{{ t.c4cap }}</span></p></div><div class="vret" aria-hidden="true"><div class="tr"><span class="pt"></span></div></div></div><p class="vcap"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; transform: rotate(90deg)"><path d="m15 6-6 6 6 6"/></svg><span>{{ t.cBack }}</span></p></div></sc-if><div class="cfoot" style="position: relative; z-index: 2; display: flex; align-items: center; gap: 18px; padding: 15px 40px; border-top: 1px solid rgba(239, 235, 227, .07); background: rgba(14, 23, 43, .7)"><p style="flex: none; display: flex; align-items: center; gap: 9px; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 10.5px; letter-spacing: .16em; text-transform: uppercase; color: #CFC4AA"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>{{ t.jTitle2 }}</p><div style="flex: 1; min-width: 0; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent)"><div class="tick2" style="display: flex; width: max-content"><sc-for list="{{ jt }}" as="j" hint-placeholder-count="12"><span style="display: inline-flex; align-items: baseline; gap: 10px; padding-right: 38px; font-size: 12.5px; color: #B7BCC5; white-space: nowrap"><span style="font-family: 'Geist Mono', ui-monospace, monospace; color: #6F7682">{{ j.time }}</span><span style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: {{ j.color }}">{{ j.kind }}</span>{{ j.text }}</span></sc-for></div></div></div></div></div>
-      </div></div>
-      <div class="track" data-track="film" data-n="8" style="--nb: 7"><span class="snaps" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><div class="stage film-s" data-live><span class="fil" aria-hidden="true"><i></i></span>
+
       <div class="engage" style="margin-top: clamp(96px, 10vw, 150px)">
-        <div class="ehead" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 56px">
+        <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 56px">
           <h2 style="font-family: 'Bodoni Moda', Didot, Georgia, serif; font-weight: 400; font-size: clamp(34px, 3.8vw, 56px); line-height: 1.04; letter-spacing: -.02em; text-wrap: balance">{{ t.eTitleA }}<br><em class="gtxt">{{ t.eTitleEm }}</em></h2>
           <p style="max-width: 460px; font-size: 16.5px; line-height: 1.65; color: #B7BCC5; text-wrap: pretty">{{ t.eSub }}</p>
         </div>
@@ -1369,25 +1428,21 @@ html.scene .ha .fmrow{padding:16px 20px}
           </ol>
         </div>
       </div>
-      </div></div>
     </section>
   </div>
 
-  <section class="track setup" data-track="route" data-n="5" style="--nb: 4; position: relative; z-index: 1; max-width: 1440px; margin: 0 auto; padding: clamp(96px, 10vw, 150px) clamp(20px, 4vw, 56px) 0">
-    <span class="snaps" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><div class="stage" data-live>
+  <section class="setup" style="position: relative; z-index: 1; max-width: 1440px; margin: 0 auto; padding: clamp(96px, 10vw, 150px) clamp(20px, 4vw, 56px) 0">
     <div aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 30%; height: 640px; pointer-events: none; background: radial-gradient(ellipse 50% 50% at 50% 50%, rgba(216, 206, 184, .10), rgba(216, 206, 184, 0) 70%)"></div>
-    <div class="shead" style="position: relative; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 56px">
+    <div style="position: relative; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 56px">
       <div><p style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: #CFC4AA">{{ t.pEyebrow }}</p><h2 style="margin-top: 22px; font-family: 'Bodoni Moda', Didot, Georgia, serif; font-weight: 400; font-size: clamp(38px, 4.6vw, 66px); line-height: 1.04; letter-spacing: -.02em; text-wrap: balance">{{ t.pTitleA }}<br><em class="gtxt">{{ t.pTitleEm }}</em></h2></div>
       <p style="max-width: 420px; font-size: 16.5px; line-height: 1.65; color: #B7BCC5; text-wrap: pretty">{{ t.pSub2 }}</p>
     </div>
-    <div class="journey"><div class="jtrack" aria-hidden="true"><span class="jfill {{ js.fill }}"><span class="jspark"></span></span></div><ol class="jsteps"><li class="jstep {{ js.c0 }}" style="--i: 0"><button type="button" class="jbtn" onClick="{{ js.p0 }}" aria-pressed="{{ js.o0 }}" aria-label="{{ js.l0 }}"><span class="jmed"><img src="i/609f048db143af5657eff251c23029bc.webp" alt="" class="jimg"><span class="jcall" aria-hidden="true"></span><span class="jcall c2" aria-hidden="true"></span><span class="jbadge"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0F182C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M5 4.5h3.2l1.6 4-2 1.3a10 10 0 0 0 6.4 6.4l1.3-2 4 1.6V19a1.5 1.5 0 0 1-1.6 1.5A15.5 15.5 0 0 1 3.5 6.1 1.5 1.5 0 0 1 5 4.5z"/></svg></span></span><span class="jtx"><span class="jnum">{{ t.stepLabel }} 1</span><span class="jdur">{{ js.d0 }}</span><span class="jtitle">{{ js.t0 }}</span><span class="jline">{{ js.x0 }}</span></span></button></li><li class="jstep {{ js.c1 }}" style="--i: 1"><button type="button" class="jbtn" onClick="{{ js.p1 }}" aria-pressed="{{ js.o1 }}" aria-label="{{ js.l1 }}"><span class="jmed"><img src="i/b57645d12ccde9884a3698f554428ea0.webp" alt="" class="jimg" style="transform: scale(1.55); transform-origin: 46% 62%"></span><span class="jtx"><span class="jnum">{{ t.stepLabel }} 2</span><span class="jdur">{{ js.d1 }}</span><span class="jtitle">{{ js.t1 }}</span><span class="jline">{{ js.x1 }}</span></span></button></li><li class="jstep {{ js.c2 }}" style="--i: 2"><button type="button" class="jbtn" onClick="{{ js.p2 }}" aria-pressed="{{ js.o2 }}" aria-label="{{ js.l2 }}"><span class="jmed"><span class="jface"><svg aria-hidden="true" width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#E9E1CF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M4 8V6a2 2 0 0 1 2-2h2"/><path d="M16 4h2a2 2 0 0 1 2 2v2"/><path d="M20 16v2a2 2 0 0 1-2 2h-2"/><path d="M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M9 9v1.5"/><path d="M15 9v1.5"/><path d="M12 9v4h-1"/><path d="M9.2 15.6a4 4 0 0 0 5.6 0"/></svg><span class="jscan" aria-hidden="true"></span></span></span><span class="jtx"><span class="jnum">{{ t.stepLabel }} 3</span><span class="jdur">{{ js.d2 }}</span><span class="jtitle">{{ js.t2 }}</span><span class="jline">{{ js.x2 }}</span></span></button></li><li class="jstep {{ js.c3 }}" style="--i: 3"><button type="button" class="jbtn" onClick="{{ js.p3 }}" aria-pressed="{{ js.o3 }}" aria-label="{{ js.l3 }}"><span class="jmed"><img src="i/240cead62b2294e4881b680ee4fb3571.webp" alt="" class="jimg" style="transform: scale(.82); border-radius: 50%"><span class="jprog" aria-hidden="true"></span></span><span class="jtx"><span class="jnum">{{ t.stepLabel }} 4</span><span class="jdur">{{ js.d3 }}</span><span class="jtitle">{{ js.t3 }}</span><span class="jline">{{ js.x3 }}</span></span></button></li><li class="jstep {{ js.c4 }}" style="--i: 4"><button type="button" class="jbtn" onClick="{{ js.p4 }}" aria-pressed="{{ js.o4 }}" aria-label="{{ js.l4 }}"><span class="jmed"><img src="i/a17c3924f6086bd15b32ccd3a944abdf.webp" alt="" class="jimg" style="object-position: 88% 50%; transform: scale(1.4); transform-origin: 50% 52%"></span><span class="jtx"><span class="jnum">{{ t.stepLabel }} 5</span><span class="jdur">{{ js.d4 }}</span><span class="jtitle">{{ js.t4 }}</span><span class="jline">{{ js.x4 }}</span></span></button></li></ol><div class="jcap" aria-live="polite"><sc-for list="{{ jcap }}" as="c" hint-placeholder-count="1"><sc-if value="{{ c.on }}" hint-placeholder-val="{{ false }}"><p class="jcapin"><span class="jcapn">{{ c.num }}</span>{{ c.line }}</p></sc-if></sc-for></div></div>
-    <p style="position: relative; margin-top: 40px; text-align: center; font-size: 13px; letter-spacing: .02em; color: #8A909B">{{ t.pNote }}</p><span class="fil" aria-hidden="true"><i></i></span>
-    </div>
+    <div class="journey"><div class="jtrack" aria-hidden="true"><span class="jfill {{ js.fill }}"><span class="jspark"></span></span></div><ol class="jsteps"><li class="jstep {{ js.c0 }}"><button type="button" class="jbtn" onClick="{{ js.p0 }}" aria-pressed="{{ js.o0 }}" aria-label="{{ js.l0 }}"><span class="jmed"><img src="i/609f048db143af5657eff251c23029bc.webp" alt="" class="jimg"><span class="jcall" aria-hidden="true"></span><span class="jcall c2" aria-hidden="true"></span><span class="jbadge"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0F182C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M5 4.5h3.2l1.6 4-2 1.3a10 10 0 0 0 6.4 6.4l1.3-2 4 1.6V19a1.5 1.5 0 0 1-1.6 1.5A15.5 15.5 0 0 1 3.5 6.1 1.5 1.5 0 0 1 5 4.5z"/></svg></span></span><span class="jtx"><span class="jnum">{{ t.stepLabel }} 1</span><span class="jdur">{{ js.d0 }}</span><span class="jtitle">{{ js.t0 }}</span><span class="jline">{{ js.x0 }}</span></span></button></li><li class="jstep {{ js.c1 }}"><button type="button" class="jbtn" onClick="{{ js.p1 }}" aria-pressed="{{ js.o1 }}" aria-label="{{ js.l1 }}"><span class="jmed"><img src="i/b57645d12ccde9884a3698f554428ea0.webp" alt="" class="jimg" style="transform: scale(1.55); transform-origin: 46% 62%"></span><span class="jtx"><span class="jnum">{{ t.stepLabel }} 2</span><span class="jdur">{{ js.d1 }}</span><span class="jtitle">{{ js.t1 }}</span><span class="jline">{{ js.x1 }}</span></span></button></li><li class="jstep {{ js.c2 }}"><button type="button" class="jbtn" onClick="{{ js.p2 }}" aria-pressed="{{ js.o2 }}" aria-label="{{ js.l2 }}"><span class="jmed"><span class="jface"><svg aria-hidden="true" width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#E9E1CF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M4 8V6a2 2 0 0 1 2-2h2"/><path d="M16 4h2a2 2 0 0 1 2 2v2"/><path d="M20 16v2a2 2 0 0 1-2 2h-2"/><path d="M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M9 9v1.5"/><path d="M15 9v1.5"/><path d="M12 9v4h-1"/><path d="M9.2 15.6a4 4 0 0 0 5.6 0"/></svg><span class="jscan" aria-hidden="true"></span></span></span><span class="jtx"><span class="jnum">{{ t.stepLabel }} 3</span><span class="jdur">{{ js.d2 }}</span><span class="jtitle">{{ js.t2 }}</span><span class="jline">{{ js.x2 }}</span></span></button></li><li class="jstep {{ js.c3 }}"><button type="button" class="jbtn" onClick="{{ js.p3 }}" aria-pressed="{{ js.o3 }}" aria-label="{{ js.l3 }}"><span class="jmed"><img src="i/240cead62b2294e4881b680ee4fb3571.webp" alt="" class="jimg" style="transform: scale(.82); border-radius: 50%"><span class="jprog" aria-hidden="true"></span></span><span class="jtx"><span class="jnum">{{ t.stepLabel }} 4</span><span class="jdur">{{ js.d3 }}</span><span class="jtitle">{{ js.t3 }}</span><span class="jline">{{ js.x3 }}</span></span></button></li><li class="jstep {{ js.c4 }}"><button type="button" class="jbtn" onClick="{{ js.p4 }}" aria-pressed="{{ js.o4 }}" aria-label="{{ js.l4 }}"><span class="jmed"><img src="i/a17c3924f6086bd15b32ccd3a944abdf.webp" alt="" class="jimg" style="object-position: 88% 50%; transform: scale(1.4); transform-origin: 50% 52%"></span><span class="jtx"><span class="jnum">{{ t.stepLabel }} 5</span><span class="jdur">{{ js.d4 }}</span><span class="jtitle">{{ js.t4 }}</span><span class="jline">{{ js.x4 }}</span></span></button></li></ol><div class="jcap" aria-live="polite"><sc-for list="{{ jcap }}" as="c" hint-placeholder-count="1"><sc-if value="{{ c.on }}" hint-placeholder-val="{{ false }}"><p class="jcapin"><span class="jcapn">{{ c.num }}</span>{{ c.line }}</p></sc-if></sc-for></div></div>
+    <p style="position: relative; margin-top: 40px; text-align: center; font-size: 13px; letter-spacing: .02em; color: #8A909B">{{ t.pNote }}</p>
   </section>
 
   <section id="adhesion" style="position: relative; z-index: 1; max-width: 1440px; margin: 0 auto; padding: clamp(96px, 10vw, 150px) clamp(20px, 4vw, 56px) 0">
     <div aria-hidden="true" style="position: absolute; right: 0; top: 10%; width: 900px; height: 900px; pointer-events: none; border-radius: 50%; background: radial-gradient(circle, rgba(60, 92, 160, .38), rgba(60, 92, 160, 0) 64%)"></div>
-    <div class="track" data-track="formules" data-n="3" style="--nb: 2"><span class="snaps" aria-hidden="true"><i></i><i></i><i></i></span><div class="stage" data-live><span class="fil" aria-hidden="true"><i></i></span>
     <div class="fmhead">
       <div><p style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: #CFC4AA">{{ t.mEyebrow }}</p><h2 style="margin-top: 22px; font-family: 'Bodoni Moda', Didot, Georgia, serif; font-weight: 400; font-size: clamp(38px, 4.6vw, 66px); line-height: 1.04; letter-spacing: -.02em; text-wrap: balance">{{ t.mTitleA }}<br><em class="gtxt">{{ t.mTitleEm }}</em></h2></div>
       <p class="fmsub">{{ t.mSub }}</p>
@@ -1396,7 +1451,7 @@ html.scene .ha .fmrow{padding:16px 20px}
     <div class="fmstage">
       <div class="fmrows" role="group" aria-label="{{ t.formLabel }}">
         <sc-for list="{{ forms2 }}" as="f" hint-placeholder-count="3">
-          <button type="button" class="fmrow {{ f.cls }}" style="--i: {{ f.i }}" onClick="{{ f.pick }}" aria-pressed="{{ f.on }}">
+          <button type="button" class="fmrow {{ f.cls }}" onClick="{{ f.pick }}" aria-pressed="{{ f.on }}">
             <span class="fmnum" aria-hidden="true">{{ f.num }}</span>
             <span class="fmmain">
               <span class="fmtop"><span class="fmname">{{ f.name }}</span><span class="fmwho">{{ f.who }}</span></span>
@@ -1409,8 +1464,6 @@ html.scene .ha .fmrow{padding:16px 20px}
       </div>
       <div class="fmpic {{ fr.cls }}" aria-hidden="true"><img class="fmdark" src="i/bd5cd9cbf4fd477a09c41bf380c4f1a0.webp" alt="" decoding="async"><img class="fmlit" src="i/c5c4d2bb032cdc99e6f7347ed600e621.webp" alt="" decoding="async"><span class="fmsheen"></span><span class="fmlab r1" style="left: 48.8%; top: 64.7%">{{ rn.a0 }}</span><span class="fmlab r2" style="left: 50.6%; top: 28.2%">{{ rn.b0 }}</span><span class="fmlab r2" style="left: 32.7%; top: 48.3%">{{ rn.b1 }}</span><span class="fmlab r2" style="left: 64.5%; top: 61.0%">{{ rn.b2 }}</span><span class="fmlab r3" style="left: 11.9%; top: 30.6%">{{ rn.c0 }}</span><span class="fmlab r3" style="left: 89.6%; top: 34.2%">{{ rn.c1 }}</span><span class="fmlab r3" style="left: 39.0%; top: 88.2%">{{ rn.c2 }}</span><span class="fmlab r3" style="left: 86.2%; top: 63.9%">{{ rn.c3 }}</span></div>
     </div>
-    </div></div>
-    <div class="track" data-track="cadran" data-n="3" style="--nb: 2"><span class="snaps" aria-hidden="true"><i></i><i></i><i></i></span><div class="stage" data-live><span class="fil" aria-hidden="true"><i></i></span>
     <div class="lvbox">
       <div class="lvleft">
         <p class="lvlabel">{{ t.lvLabel }}</p>
@@ -1428,11 +1481,9 @@ html.scene .ha .fmrow{padding:16px 20px}
       </div>
       <div class="lvright"><div class="dial {{ lvm.cls }}"><span class="dshadow" aria-hidden="true"></span><img class="dface" src="i/ace86592c616dae67d17ef2e5a710f08.webp" alt="" decoding="async"><span class="dneedle" aria-hidden="true"><img src="i/fed45cf3bc8a435b6123733e3ff390d1.webp" alt="" decoding="async"></span><span class="dglass" aria-hidden="true"></span><button type="button" class="dlab l0" onClick="{{ lvm.p0 }}" aria-pressed="{{ lvm.o0 }}" style="left: 4.5%; top: 24.0%">{{ lvm.n0 }}</button><button type="button" class="dlab l1" onClick="{{ lvm.p1 }}" aria-pressed="{{ lvm.o1 }}" style="left: 50.0%; top: -1.5%">{{ lvm.n1 }}</button><button type="button" class="dlab l2" onClick="{{ lvm.p2 }}" aria-pressed="{{ lvm.o2 }}" style="left: 95.5%; top: 24.0%">{{ lvm.n2 }}</button></div></div>
     </div>
-    </div></div>
   </section>
 
-  <section class="track" id="invitation" data-track="invitation" data-n="1" style="--nb: 0; position: relative; z-index: 1; max-width: 1440px; margin: 0 auto; padding: clamp(96px, 10vw, 150px) clamp(20px, 4vw, 56px) clamp(64px, 7vw, 104px)">
-    <span class="snaps" aria-hidden="true"><i></i></span><div class="stage" data-live>
+  <section id="invitation" style="position: relative; z-index: 1; max-width: 1440px; margin: 0 auto; padding: clamp(96px, 10vw, 150px) clamp(20px, 4vw, 56px) clamp(64px, 7vw, 104px)">
     <div class="invbox">
       <img class="invimg" src="i/e885fffc36d7447b410f7332c733f3b7.webp" alt="{{ t.pAlt }}">
       <div class="invshade" aria-hidden="true"></div>
@@ -1453,8 +1504,82 @@ html.scene .ha .fmrow{padding:16px 20px}
         <p class="gtxt" style="margin-top: 12px; font-family: 'Bodoni Moda', Didot, Georgia, serif; font-size: 18px; letter-spacing: .04em">Hercule</p>
       </div>
     </div>
-    </div>
   </section>
+
+  <div class="mob">
+    <section class="track" data-track="accueil" data-n="1">
+      <div class="st hst" data-live>
+        <div class="ho" aria-hidden="true"></div>
+        <div class="hpw"><img src="i/4756b9aac830c63c6523312575592c8a.webp" alt="{{ t.alt }}"></div>
+        <div aria-hidden="true"><span class="g" style="left: 12%; top: 62%; width: 7px; height: 7px; --t: 9s; --d: -1s"></span><span class="g" style="left: 86%; top: 58%; width: 9px; height: 9px; --t: 11s; --d: -4s"></span><span class="g" style="left: 24%; top: 30%; width: 6px; height: 6px; --t: 10s; --d: -7s"></span><span class="g" style="left: 78%; top: 24%; width: 8px; height: 8px; --t: 12s; --d: -2s"></span><span class="g" style="left: 92%; top: 40%; width: 5px; height: 5px; --t: 9s; --d: -6s"></span><span class="g" style="left: 6%; top: 46%; width: 8px; height: 8px; --t: 13s; --d: -9s"></span><span class="g" style="left: 66%; top: 14%; width: 5px; height: 5px; --t: 10s; --d: -3s"></span><span class="g" style="left: 36%; top: 12%; width: 6px; height: 6px; --t: 12s; --d: -8s"></span><span class="g" style="left: 52%; top: 70%; width: 7px; height: 7px; --t: 11s; --d: -5s"></span><span class="g" style="left: 18%; top: 76%; width: 5px; height: 5px; --t: 9s; --d: -2.5s"></span></div>
+        <div class="hx">
+          <h1 class="h1"><span class="v va"><span>{{ t.h1b }}<em class="gtxt">{{ t.ia }}</em>{{ t.h1d }}</span><span>{{ t.h1c }}</span></span><span class="v vb" aria-hidden="true"><span>{{ t.h1b2 }}<em class="gtxt">{{ t.ia }}</em>{{ t.h1d2 }}</span><span>{{ t.h1c2 }}</span></span></h1>
+          <p class="nu"><i aria-hidden="true"></i><span class="sr">{{ rot.all }}</span><span aria-hidden="true">{{ t.rotA }}</span><span class="nr" aria-hidden="true"><b style="animation-delay: 0s">{{ rot.p0 }}</b><b style="animation-delay: 3s">{{ rot.p1 }}</b><b style="animation-delay: 6s">{{ rot.p2 }}</b><b style="animation-delay: 9s">{{ rot.p3 }}</b><b style="animation-delay: 12s">{{ rot.p4 }}</b></span></p>
+          <div class="ct hctas"><button type="button" class="btn gold" onClick="{{ inv.openBtn }}"><span class="bkey" aria-hidden="true"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="7.5" cy="15.5" r="3.5"/><path d="m10 13 8-8"/><path d="m16 7 2 2"/><path d="m14 9 2 2"/></svg></span>{{ t.cta }}</button><button type="button" class="btn sec" aria-label="{{ t.cta2 }}" onClick="{{ mnav.voir }}"><span class="bcoin" aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></button></div>
+        </div>
+      </div>
+    </section>
+    <section class="track" data-track="travaux" data-n="13">
+      <div class="st" data-live>
+        <h2 class="mt tt">{{ t.wTitleA }}<em class="gtxt">{{ t.wTitleEm }}</em><br>{{ t.wTitleB }}</h2>
+        <div class="tn"><sc-for list="{{ works }}" as="w" hint-placeholder-count="12"><p data-i="{{ w.n }}"><b>{{ w.num }}</b>{{ w.title }}</p></sc-for></div>
+        <div class="tp"><div class="tq"><div class="tz"><div class="te" role="img" aria-label="{{ t.phoneLabel }}"><div class="sc s0" data-i="0"><p class="sa"><img src="i/82a80b5e36e0d98766b427dcf1a703f9.webp" alt="">Hercule<time>7:30</time></p><p class="sh">{{ t.appHello }}</p><div class="gr"><span style="--i: 0"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path class="sun" d="M7 17a5 5 0 0 1 10 0"/><path class="rays" d="M12 6.4v2.1M6.2 9.2l1.5 1.5M17.8 9.2l-1.5 1.5M3.4 13.4h1.8M18.8 13.4h1.8"/><path d="M3 17h18"/><path d="M8 20.4h8"/></svg></span><span style="--i: 1"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.6" width="18" height="13" rx="2.2"/><path class="flap" d="M3.8 7.3 12 13l8.2-5.7"/><circle class="dot" cx="19.2" cy="5.6" r="1.7" fill="currentColor" stroke="none"/></svg></span><span style="--i: 2"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.2"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path class="draw" pathLength="1" d="M9 15.3l2 2 4-4.2"/></svg></span><span style="--i: 3"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><g class="bell"><path d="M6.5 16.5v-5a5.5 5.5 0 0 1 11 0v5l1.4 1.8H5.1z"/><path d="M10.2 20.3a2 2 0 0 0 3.6 0"/></g><path class="waves" d="M3.6 9.2a8.4 8.4 0 0 1 2-3.8M20.4 9.2a8.4 8.4 0 0 0-2-3.8"/></svg></span><span style="--i: 4"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20.5h18"/><path class="bar b1" d="M6.5 20.5v-6"/><path class="bar b2" d="M10.5 20.5v-10"/><path class="bar b3" d="M14.5 20.5v-4"/><path class="bar b4" d="M18.5 20.5v-8"/></svg></span><span style="--i: 5"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><g class="arr1"><path d="M4 8.5h14"/><path d="M15 5.5l3 3-3 3"/></g><g class="arr2"><path d="M20 15.5H6"/><path d="M9 12.5l-3 3 3 3"/></g></svg></span><span style="--i: 6"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7.5A2.5 2.5 0 0 0 5 5.5v13A2.5 2.5 0 0 0 7.5 21h9a2.5 2.5 0 0 0 2.5-2.5V8z"/><path d="M14 3v5h5"/><path class="draw" pathLength="1" d="M8.5 12.5h7"/><path class="draw d2" pathLength="1" d="M8.5 16h4.5"/></svg></span><span style="--i: 7"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="7.5"/><path d="M10 2.6h4M12 2.6v2.9"/><path class="hand" d="M12 13V8.6"/><circle cx="12" cy="13" r="1" fill="currentColor" stroke="none"/></svg></span><span style="--i: 8"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="1.6"/><path d="M2.5 21h19"/><path class="win w1" d="M9 7.5h.01"/><path class="win w2" d="M15 7.5h.01"/><path class="win w3" d="M9 11.5h.01"/><path class="win w4" d="M15 11.5h.01"/><path d="M10.5 21v-4.2h3V21"/></svg></span><span style="--i: 9"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20a6 6 0 0 1 12 0"/><g class="p2"><circle cx="16.8" cy="9.2" r="2.6"/><path d="M15.2 14.6a5 5 0 0 1 6.3 4.8"/></g></svg></span><span style="--i: 10"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2.2"/><path class="shackle" d="M8.2 11V7.6a3.8 3.8 0 0 1 7.6 0V11"/><path class="key" d="M12 15v2.4"/></svg></span><span style="--i: 11"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path class="shield" d="M12 3l7 2.8v5.6c0 4.5-3 7.8-7 9.6-4-1.8-7-5.1-7-9.6V5.8z"/><path class="draw" pathLength="1" d="M9 12.2l2.1 2.1 4-4.4"/></svg></span></div></div><sc-for list="{{ scenes }}" as="c" hint-placeholder-count="12"><div class="sc" data-i="{{ c.n }}"><p class="sa"><img src="i/82a80b5e36e0d98766b427dcf1a703f9.webp" alt="">Hercule<time>{{ c.time }}</time></p><span class="si"><sc-if value="{{ c.k0 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path class="sun" d="M7 17a5 5 0 0 1 10 0"/><path class="rays" d="M12 6.4v2.1M6.2 9.2l1.5 1.5M17.8 9.2l-1.5 1.5M3.4 13.4h1.8M18.8 13.4h1.8"/><path d="M3 17h18"/><path d="M8 20.4h8"/></svg></sc-if><sc-if value="{{ c.k1 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.6" width="18" height="13" rx="2.2"/><path class="flap" d="M3.8 7.3 12 13l8.2-5.7"/><circle class="dot" cx="19.2" cy="5.6" r="1.7" fill="currentColor" stroke="none"/></svg></sc-if><sc-if value="{{ c.k2 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.2"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path class="draw" pathLength="1" d="M9 15.3l2 2 4-4.2"/></svg></sc-if><sc-if value="{{ c.k3 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><g class="bell"><path d="M6.5 16.5v-5a5.5 5.5 0 0 1 11 0v5l1.4 1.8H5.1z"/><path d="M10.2 20.3a2 2 0 0 0 3.6 0"/></g><path class="waves" d="M3.6 9.2a8.4 8.4 0 0 1 2-3.8M20.4 9.2a8.4 8.4 0 0 0-2-3.8"/></svg></sc-if><sc-if value="{{ c.k4 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20.5h18"/><path class="bar b1" d="M6.5 20.5v-6"/><path class="bar b2" d="M10.5 20.5v-10"/><path class="bar b3" d="M14.5 20.5v-4"/><path class="bar b4" d="M18.5 20.5v-8"/></svg></sc-if><sc-if value="{{ c.k5 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><g class="arr1"><path d="M4 8.5h14"/><path d="M15 5.5l3 3-3 3"/></g><g class="arr2"><path d="M20 15.5H6"/><path d="M9 12.5l-3 3 3 3"/></g></svg></sc-if><sc-if value="{{ c.k6 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7.5A2.5 2.5 0 0 0 5 5.5v13A2.5 2.5 0 0 0 7.5 21h9a2.5 2.5 0 0 0 2.5-2.5V8z"/><path d="M14 3v5h5"/><path class="draw" pathLength="1" d="M8.5 12.5h7"/><path class="draw d2" pathLength="1" d="M8.5 16h4.5"/></svg></sc-if><sc-if value="{{ c.k7 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="7.5"/><path d="M10 2.6h4M12 2.6v2.9"/><path class="hand" d="M12 13V8.6"/><circle cx="12" cy="13" r="1" fill="currentColor" stroke="none"/></svg></sc-if><sc-if value="{{ c.k8 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="1.6"/><path d="M2.5 21h19"/><path class="win w1" d="M9 7.5h.01"/><path class="win w2" d="M15 7.5h.01"/><path class="win w3" d="M9 11.5h.01"/><path class="win w4" d="M15 11.5h.01"/><path d="M10.5 21v-4.2h3V21"/></svg></sc-if><sc-if value="{{ c.k9 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20a6 6 0 0 1 12 0"/><g class="p2"><circle cx="16.8" cy="9.2" r="2.6"/><path d="M15.2 14.6a5 5 0 0 1 6.3 4.8"/></g></svg></sc-if><sc-if value="{{ c.k10 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2.2"/><path class="shackle" d="M8.2 11V7.6a3.8 3.8 0 0 1 7.6 0V11"/><path class="key" d="M12 15v2.4"/></svg></sc-if><sc-if value="{{ c.k11 }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path class="shield" d="M12 3l7 2.8v5.6c0 4.5-3 7.8-7 9.6-4-1.8-7-5.1-7-9.6V5.8z"/><path class="draw" pathLength="1" d="M9 12.2l2.1 2.1 4-4.4"/></svg></sc-if></span><p class="sm">{{ c.msg }}</p><dl class="sr2"><sc-for list="{{ c.rows }}" as="r" hint-placeholder-count="2"><div><dt>{{ r.a }}</dt><dd>{{ r.b }}</dd></div></sc-for></dl><p class="sp">{{ t.partLabel }}<b>{{ c.part }}</b></p><span class="sb">{{ c.action }}</span></div></sc-for></div><img src="i/162afaa6372809d076cf510ee359692d.webp" alt=""></div></div></div>
+        <span class="fil" aria-hidden="true"><b data-live></b></span>
+      </div>
+    </section>
+    <section class="track" data-track="securite" data-n="4">
+      <div class="st" data-live>
+        <h2 class="mt">{{ t.qA }}<br><em class="gtxt">{{ t.qB }}</em></h2>
+        <div class="dk">
+          <div class="ca" data-i="0"><p class="cl">{{ t.s1 }}</p><div class="sg4"><span style="--i: 0"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>{{ src.n0 }}</span><span style="--i: 1"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M3 21h18"/><path d="M5 18V11"/><path d="M9.5 18V11"/><path d="M14.5 18V11"/><path d="M19 18V11"/><path d="M12 3 3.5 8h17z"/></svg>{{ src.n1 }}</span><span style="--i: 2"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6"/><path d="M9 17h6"/></svg>{{ src.n2 }}</span><span style="--i: 3"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M8 3v4"/><path d="M16 3v4"/><path d="M3.5 10h17"/></svg>{{ src.n3 }}</span></div><p class="cc">{{ t.s1cap }}</p></div>
+          <div class="ca" data-i="1"><p class="cl">Hercule</p><div class="mil"><div class="av"><img src="i/09778037dff92b62bdbe0a6dc871f680.webp" alt=""></div><p class="no"><span class="n1">{{ t.psA }}</span><span class="n2">{{ t.s2swapB }}</span></p></div><p class="cc">{{ t.s2cap }}</p></div>
+          <div class="ca" data-i="2"><p class="cl">{{ t.c4 }}<span>{{ t.vClock }}</span></p><div class="mil"><div class="nt"><p class="nh"><img src="i/82a80b5e36e0d98766b427dcf1a703f9.webp" alt=""><b>Hercule</b>{{ t.now }}</p><p>{{ t.c4msg }}</p><div class="ou"><div class="q"><span>{{ t.c4yes }}</span><span>{{ t.c4no }}</span></div><p class="ok">{{ t.c4done }}</p></div></div></div><p class="cc">{{ t.s3cap }}</p></div>
+          <div class="ca" data-i="3"><p class="cl">{{ t.s4 }}</p><div class="mil"><span class="co"><svg aria-hidden="true" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#0F182C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m6 12.5 4 4L18 8"/></svg></span><p class="vi">{{ t.s4line }}<small>{{ t.s4time }}</small></p></div><p class="cc">{{ t.s4cap }}</p></div>
+        </div>
+        <span class="fil" aria-hidden="true"><b data-live></b></span>
+      </div>
+    </section>
+    <section class="track" data-track="engagements" data-n="4">
+      <div class="st" data-live>
+        <h2 class="mt">{{ t.eTitleA }}<br><em class="gtxt">{{ t.eTitleEm }}</em></h2>
+        <div class="pr" data-i="0"><article class="pl"><img src="i/plaque-1.webp" alt="{{ cv.a0 }}"><b aria-hidden="true">1</b><div><h3>{{ mc.t0 }}</h3><p>{{ mc.l0 }}</p></div></article><article class="pl"><img src="i/plaque-2.webp" alt="{{ cv.a1 }}"><b aria-hidden="true">2</b><div><h3>{{ mc.t1 }}</h3><p>{{ mc.l1 }}</p></div></article></div>
+        <div class="pr" data-i="1"><article class="pl"><img src="i/plaque-3.webp" alt="{{ cv.a2 }}"><b aria-hidden="true">3</b><div><h3>{{ mc.t2 }}</h3><p>{{ mc.l2 }}</p></div></article><article class="pl"><img src="i/plaque-4.webp" alt="{{ cv.a3 }}"><b aria-hidden="true">4</b><div><h3>{{ mc.t3 }}</h3><p>{{ mc.l3 }}</p></div></article></div>
+        <div class="pr" data-i="2"><article class="pl"><img src="i/plaque-5.webp" alt="{{ cv.a4 }}"><b aria-hidden="true">5</b><div><h3>{{ mc.t4 }}</h3><p>{{ mc.l4 }}</p></div></article><article class="pl"><img src="i/plaque-6.webp" alt="{{ cv.a5 }}"><b aria-hidden="true">6</b><div><h3>{{ mc.t5 }}</h3><p>{{ mc.l5 }}</p></div></article></div>
+        <div class="pr" data-i="3"><article class="pl"><img src="i/plaque-7.webp" alt="{{ cv.a6 }}"><b aria-hidden="true">7</b><div><h3>{{ mc.t6 }}</h3><p>{{ mc.l6 }}</p></div></article><article class="pl"><img src="i/plaque-8.webp" alt="{{ cv.a7 }}"><b aria-hidden="true">8</b><div><h3>{{ mc.t7 }}</h3><p>{{ mc.l7 }}</p></div></article></div>
+        <span class="fil" aria-hidden="true"><b data-live></b></span>
+      </div>
+    </section>
+    <section class="track" data-track="route" data-n="5">
+      <div class="st" data-live>
+        <h2 class="mt">{{ t.pTitleA }}<br><em class="gtxt">{{ t.pTitleEm }}</em></h2>
+        <ol class="rt"><li class="rs" data-i="0"><span class="me"><img src="i/609f048db143af5657eff251c23029bc.webp" alt=""></span><div class="rx"><b>{{ js.d0 }}</b><strong>{{ js.t0 }}</strong><span>{{ js.x0 }}</span></div></li><li class="rs" data-i="1"><span class="me"><img src="i/b57645d12ccde9884a3698f554428ea0.webp" alt="" style="transform: scale(1.55); transform-origin: 46% 62%"></span><div class="rx"><b>{{ js.d1 }}</b><strong>{{ js.t1 }}</strong><span>{{ js.x1 }}</span></div></li><li class="rs" data-i="2"><span class="me"><svg aria-hidden="true" width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#E9E1CF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M4 8V6a2 2 0 0 1 2-2h2"/><path d="M16 4h2a2 2 0 0 1 2 2v2"/><path d="M20 16v2a2 2 0 0 1-2 2h-2"/><path d="M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M9 9v1.5"/><path d="M15 9v1.5"/><path d="M12 9v4h-1"/><path d="M9.2 15.6a4 4 0 0 0 5.6 0"/></svg><i aria-hidden="true"></i></span><div class="rx"><b>{{ js.d2 }}</b><strong>{{ js.t2 }}</strong><span>{{ js.x2 }}</span></div></li><li class="rs" data-i="3"><span class="me"><img src="i/240cead62b2294e4881b680ee4fb3571.webp" alt=""></span><div class="rx"><b>{{ js.d3 }}</b><strong>{{ js.t3 }}</strong><span>{{ js.x3 }}</span></div></li><li class="rs" data-i="4"><span class="me"><img src="i/a17c3924f6086bd15b32ccd3a944abdf.webp" alt="" style="object-position: 88% 50%; transform: scale(1.4); transform-origin: 50% 52%"></span><div class="rx"><b>{{ js.d4 }}</b><strong>{{ js.t4 }}</strong><span>{{ js.x4 }}</span></div></li></ol>
+        <span class="fil" aria-hidden="true"><b data-live></b></span>
+      </div>
+    </section>
+    <section class="track" data-track="formules" data-n="3">
+      <div class="st" data-live>
+        <h2 class="mt">{{ t.mTitleA }}<br><em class="gtxt">{{ t.mTitleEm }}</em></h2>
+        <div class="fsu">{{ t.mSubM }}</div>
+        <div class="fb"><div class="fi" aria-hidden="true"><img src="i/c5c4d2bb032cdc99e6f7347ed600e621.webp" alt=""></div><div class="fr"><sc-for list="{{ forms2 }}" as="f" hint-placeholder-count="3"><button type="button" class="fc" data-i="{{ f.i }}" onClick="{{ f.go }}"><b>{{ f.name }}</b><small>{{ f.who }}</small><ul><sc-for list="{{ f.items }}" as="x" hint-placeholder-count="3"><li><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="m5 12 5 5L20 7"/></svg><span>{{ x.text }}</span></li></sc-for></ul></button></sc-for></div></div>
+        <span class="fil" aria-hidden="true"><b data-live></b></span>
+      </div>
+    </section>
+    <section class="track" data-track="cadran" data-n="3">
+      <div class="st" data-live>
+        <h2 class="mt">{{ t.lvTA }}<br><em class="gtxt">{{ t.lvTEm }}</em></h2>
+        <div class="di"><div class="da" aria-hidden="true"><img src="i/ace86592c616dae67d17ef2e5a710f08.webp" alt=""><img class="dn" src="i/fed45cf3bc8a435b6123733e3ff390d1.webp" alt=""></div><div class="se" role="group" aria-label="{{ t.lvLabel }}"><sc-for list="{{ lv2 }}" as="v" hint-placeholder-count="3"><button type="button" data-i="{{ v.i }}" onClick="{{ v.go }}">{{ v.name }}</button></sc-for></div><div class="dx"><sc-for list="{{ lv2 }}" as="v" hint-placeholder-count="3"><p data-i="{{ v.i }}"><b>{{ v.where }}</b>{{ v.line }}</p></sc-for></div></div>
+        <span class="fil" aria-hidden="true"><b data-live></b></span>
+      </div>
+    </section>
+    <section class="track" data-track="invitation" data-n="2">
+      <div class="st ist" data-live>
+        <div class="iv"><img src="i/e885fffc36d7447b410f7332c733f3b7.webp" alt="{{ t.pAlt }}"></div>
+        <div class="ix"><h2 class="mt">{{ t.iTitleA }}<br><em class="gtxt">{{ t.iTitleEm }}</em></h2><div class="ia"><button type="button" class="btn gold" onClick="{{ inv.openBtn }}"><span class="bkey" aria-hidden="true"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="7.5" cy="15.5" r="3.5"/><path d="m10 13 8-8"/><path d="m16 7 2 2"/><path d="m14 9 2 2"/></svg></span>{{ t.fSend }}</button><button type="button" class="linkbtn" onClick="{{ inv.openReq }}">{{ t.noCode }}</button></div></div>
+      </div>
+    </section>
+    <div class="sr"><button type="button" onClick="{{ mnav.prec }}">{{ t.mPrec }}</button><button type="button" onClick="{{ mnav.suiv }}">{{ t.mSuiv }}</button></div>
+  </div>
+  <div class="voile" aria-hidden="true"></div>
 
   <footer class="foot" style="position: relative; z-index: 1; border-top: 1px solid rgba(239, 235, 227, .08)">
     <div class="fghost" aria-hidden="true" style="position: relative; max-width: 1440px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 56px); overflow: hidden">
@@ -1519,7 +1644,7 @@ html.scene .ha .fmrow{padding:16px 20px}
 </template>
 <div id="__root"></div>
 <script src="js/morphdom.min.js"></script>
-<script src="js/defilement.js?v=1"></script>
+<script src="js/defilement.js?v=4"></script>
 <script>/* Petit moteur de rendu pour la maquette : gabarit {{ }}, <sc-for>, <sc-if>,
    etat (setState) et mise a jour du DOM par difference (morphdom), sans tout reconstruire. */
 (function () {
@@ -1637,10 +1762,11 @@ html.scene .ha .fmrow{padding:16px 20px}
         childrenOnly: true,
         onBeforeElUpdated: function (de, vers) {
           de.__h = vers.__h;
-          if (de.hasAttribute('data-live')) {
-            ['style', 'data-k', 'data-vis'].forEach(function (n) { var v = de.getAttribute(n); if (v !== null) vers.setAttribute(n, v); });
+          // l'étape en cours, posée par js/defilement.js, survit au rendu
+          if (de.hasAttribute('data-i') || de.hasAttribute('data-live')) {
+            ['style', 'data-k', 'data-d'].forEach(function (n) { var v = de.getAttribute(n); if (v !== null) vers.setAttribute(n, v); });
+            if (de.hasAttribute('data-live')) vers.className = de.className;
           }
-          if (de.tagName === 'CANVAS') return false;
           if ((de.tagName === 'INPUT' || de.tagName === 'TEXTAREA') && de.type !== 'checkbox' && de.type !== 'radio') vers.value = de.value;
           return true;
         }
@@ -1662,7 +1788,7 @@ class Component extends DCLogic {
     const N = ' ';
     this._d = {
       fr: {
-        navLabel: 'Sections', menuOpen: 'Ouvrir le menu', menuClose: 'Fermer le menu', langLabel: 'Langue', footLabel: 'Informations', phoneLabel: 'L’application d’Hercule',
+        mPrec: 'Étape précédente', mSuiv: 'Étape suivante', mEng: 'Engagements', qA: 'Je lis, je prépare.', qB: 'Vous fixez les limites.', REPS: [[['Assurance de la villa', 'vendredi'], ['Dîner', 'jeudi, 20 h 30']], [['Notaire', 'signature du 14'], ['École', 'sortie de mardi'], ['Assureur', 'attestation']], [['Vol', '19 h 10 → 16 h'], ['Dîner', '20 h 30']], [['Relances', '3 en dix jours'], ['Prochaine', 'vendredi']], [['Prélevée', 'le 12 décembre'], ['À rembourser', '84 €']], [['Plombier', '640 €'], ['Électricien', '380 €'], ['Jardinier', '920 €']], [['Bail de la villa', '12 pages'], ['Révision du loyer', 'page 4']], [['Expire', 'le 14 juin'], ['Rappel', 'le 2 mars']], [['Loyer de décembre', 'reçu'], ['Devis de toiture', '6 400 €']], [['Pressing', 'mardi, 10 h'], ['Bulletin de Maria', 'prêt']], [['Votre nom', '[PERSONNE_1]'], ['Votre banque', '[BANQUE_2]']], [['Nouvel IBAN', 'bloqué'], ['IBAN connu', 'inchangé']]], navLabel: 'Sections', menuOpen: 'Ouvrir le menu', menuClose: 'Fermer le menu', langLabel: 'Langue', footLabel: 'Informations', phoneLabel: 'L’application d’Hercule',
         nav1: 'Ce qu’il fait', nav2: 'Sécurité', nav3: 'Adhésion', cta: 'Demander une invitation', cta2: 'Le voir travailler',
         h1a: 'Hercule,', h1b: 'le chef de cabinet' + N, ia: 'IA', h1d: '', h1c: 'des grandes familles.',
         sub: 'Il lit vos mails, vos relevés et vos papiers, relance ce qui traîne et prépare chaque décision. Vous fixez les limites' + N + '; il ne les franchit jamais.',
@@ -1768,7 +1894,7 @@ class Component extends DCLogic {
         copy: 'MrHercule · Hébergé en Europe · © 2026'
       },
       en: {
-        navLabel: 'Sections', menuOpen: 'Open the menu', menuClose: 'Close the menu', langLabel: 'Language', footLabel: 'Information', phoneLabel: 'Hercule’s app',
+        mPrec: 'Previous step', mSuiv: 'Next step', mEng: 'Commitments', qA: 'I read, I prepare.', qB: 'You set the limits.', REPS: [[['Villa insurance', 'Friday'], ['Dinner', 'Thursday, 8.30 pm']], [['Notary', 'signing on the 14th'], ['School', 'Tuesday’s outing'], ['Insurer', 'certificate']], [['Flight', '7.10 pm → 4 pm'], ['Dinner', '8.30 pm']], [['Reminders', '3 in ten days'], ['Next one', 'Friday']], [['Charged', '12 December'], ['To be refunded', '€84']], [['Plumber', '€640'], ['Electrician', '€380'], ['Gardener', '€920']], [['Villa lease', '12 pages'], ['Rent review', 'page 4']], [['Expires', '14 June'], ['Reminder', '2 March']], [['December rent', 'received'], ['Roofing quote', '€6,400']], [['Dry cleaning', 'Tuesday, 10 am'], ['Maria’s payslip', 'ready']], [['Your name', '[PERSON_1]'], ['Your bank', '[BANK_2]']], [['New IBAN', 'blocked'], ['Known IBAN', 'unchanged']]], navLabel: 'Sections', menuOpen: 'Open the menu', menuClose: 'Close the menu', langLabel: 'Language', footLabel: 'Information', phoneLabel: 'Hercule’s app',
         nav1: 'What he does', nav2: 'Security', nav3: 'Membership', cta: 'Request an invitation', cta2: 'See him at work',
         h1a: 'Hercule,', h1b: 'the' + N, ia: 'AI', h1d: ' chief of staff', h1c: 'to great families.',
         sub: 'He reads your email, your statements and your papers, chases what lingers and prepares every decision. You set the limits; he never oversteps them.',
@@ -1874,7 +2000,7 @@ class Component extends DCLogic {
         copy: 'MrHercule · Hosted in Europe · © 2026'
       },
       it: {
-        navLabel: 'Sezioni', menuOpen: 'Apri il menu', menuClose: 'Chiudi il menu', langLabel: 'Lingua', footLabel: 'Informazioni', phoneLabel: 'L’app di Hercule',
+        mPrec: 'Passo precedente', mSuiv: 'Passo successivo', mEng: 'Impegni', qA: 'Io leggo, io preparo.', qB: 'Lei fissa i limiti.', REPS: [[['Assicurazione villa', 'venerdì'], ['Cena', 'giovedì, 20.30']], [['Notaio', 'firma del 14'], ['Scuola', 'gita di martedì'], ['Assicuratore', 'attestato']], [['Volo', '19.10 → 16.00'], ['Cena', '20.30']], [['Solleciti', '3 in dieci giorni'], ['Prossimo', 'venerdì']], [['Addebitata', 'il 12 dicembre'], ['Da rimborsare', '84 €']], [['Idraulico', '640 €'], ['Elettricista', '380 €'], ['Giardiniere', '920 €']], [['Contratto villa', '12 pagine'], ['Revisione canone', 'pagina 4']], [['Scade', 'il 14 giugno'], ['Promemoria', 'il 2 marzo']], [['Affitto di dicembre', 'ricevuto'], ['Preventivo tetto', '6.400 €']], [['Lavanderia', 'martedì, ore 10'], ['Busta paga di Maria', 'pronta']], [['Il suo nome', '[PERSONA_1]'], ['La sua banca', '[BANCA_2]']], [['Nuovo IBAN', 'bloccato'], ['IBAN noto', 'invariato']]], navLabel: 'Sezioni', menuOpen: 'Apri il menu', menuClose: 'Chiudi il menu', langLabel: 'Lingua', footLabel: 'Informazioni', phoneLabel: 'L’app di Hercule',
         nav1: 'Cosa fa', nav2: 'Sicurezza', nav3: 'Adesione', cta: 'Richiedere un invito', cta2: 'Vederlo all’opera',
         h1a: 'Hercule,', h1b: 'il capo di gabinetto' + N, ia: 'IA', h1d: '', h1c: 'delle grandi famiglie.',
         sub: 'Legge le sue e-mail, i suoi estratti conto e le sue carte, sollecita ciò che ristagna e prepara ogni decisione. Lei fissa i limiti; lui non li oltrepassa mai.',
@@ -2313,19 +2439,18 @@ class Component extends DCLogic {
     return this._d;
   }
 
-  // en défilement scénarisé, c'est le doigt qui mène : rien n'avance tout seul
+  // sur téléphone, c'est le doigt qui mène : rien n'avance tout seul
   guide() { return !!(this.def && this.def.on); }
 
-  choisir(nom, i, sinon) {
-    if (this.guide()) this.def.go(nom, i); else sinon();
-  }
+  // retour à la page ordinaire (rotation de l'écran)
+  reprendre() { if (!this._raf) this.dialFrame(); }
 
   componentDidMount() {
     if (window.Defilement) this.def = new window.Defilement(this);
     this._touch = 0;
     this._ctouch = 0;
     this._iv = setInterval(() => this.advanceWork(), 8400);
-    this._esc = (ev) => { if (ev && ev.key === 'Escape') this.closeInv(); };
+    this._esc = (ev) => { if (ev && ev.key === 'Escape') { this.setMenu(false); this.closeInv(); } };
     if (typeof document !== 'undefined') document.addEventListener('keydown', this._esc);
     this._cv = setInterval(() => {
       if (this.guide()) return;
@@ -2343,8 +2468,8 @@ class Component extends DCLogic {
     this._fv = setInterval(() => { if (!this.isNarrow()) this.stepAuto('fsel', 'fauto', '_ftouch', 3); }, 5600);
     this._scr = (e) => {
       const el = e.target;
-      if (el === document) { document.documentElement.classList.toggle('scrolled', window.scrollY > 24); return; }
-      if (this.guide() || !el.classList || !el.classList.contains('fmrows')) return;
+      if (el === document) { if (this.guide()) return; document.documentElement.classList.toggle('scrolled', window.scrollY > 24); if ((this.state || {}).mnav && Math.abs(window.scrollY - this._my) > 6) this.setMenu(false); return; }
+      if (!el.classList || !el.classList.contains('fmrows')) return;
       clearTimeout(this._st);
       this._st = setTimeout(() => {
         const run = (el.scrollWidth - el.clientWidth) / 2;
@@ -2395,13 +2520,12 @@ class Component extends DCLogic {
   }
 
   dialFrame() {
+    if (this.guide()) { this._raf = 0; return; }
     const T = 17700;
     const now = Date.now();
     const s = this.state || {};
     let ang;
-    if (this.guide()) {
-      ang = this.def.angle();
-    } else if (s.lauto === false) {
+    if (s.lauto === false) {
       const m = this._lman || { from: -60, to: -60, t: now };
       const u = Math.min(1, (now - m.t) / 1300);
       ang = m.from + (m.to - m.from) * (1 - Math.pow(1 - u, 3));
@@ -2452,9 +2576,24 @@ class Component extends DCLogic {
     if (this._scr && typeof document !== 'undefined') document.removeEventListener('scroll', this._scr, { capture: true });
   }
 
+  // le menu s'ouvre sans nouveau rendu de la page : la réponse au doigt est immédiate
   setMenu(open) {
-    if (typeof document !== 'undefined') document.documentElement.classList.toggle('mmlock', !!open);
-    this.setState({ mnav: !!open });
+    const s = this.state || {};
+    if (!!s.mnav === !!open) return;
+    s.mnav = !!open;
+    const p = document.querySelector('.ha .mpan');
+    p.classList.toggle('open', s.mnav);
+    p.setAttribute('aria-hidden', String(!s.mnav));
+    document.querySelector('.ha .mburg').setAttribute('aria-expanded', String(s.mnav));
+    document.documentElement.classList.toggle('mpopen', s.mnav);
+    this._my = window.scrollY;
+  }
+
+  aller(nom) {
+    this.setMenu(false);
+    if (this.guide()) { this.def.aller(nom); return; }
+    const e = document.querySelector({ travaux: '#travaux', securite: '#securite', engagements: '.ha .engage', route: '.ha .setup', formules: '#adhesion' }[nom]);
+    if (e) e.scrollIntoView();
   }
 
   openInv(e, withReq) {
@@ -2584,14 +2723,14 @@ class Component extends DCLogic {
     }));
     const MODE = [0, 1, 1, 0, 1, 1, 0, 0, 1, 0, 2, 2];
     const works = t.L.map((w, i) => Object.assign({
-      i: i, num: roman[i], title: w[0], desc: w[1], on: i === sel, cls: i === sel ? (wpop ? 'on pop' : 'on') : '',
+      n: i + 1, num: roman[i], title: w[0], desc: w[1], on: i === sel, cls: i === sel ? (wpop ? 'on pop' : 'on') : '',
       mode: t.MODES[MODE[i]], modeCls: MODE[i] === 2 ? 'watch' : '', g1: 'on', g2: 'on', g3: MODE[i] === 1 ? '' : 'on',
       anim: i === sel ? 'anim' : '', prog: i === sel && auto && wpop,
-      pick: () => this.choisir('travaux', i, () => this.goWork(i, true))
+      pick: () => this.goWork(i, true)
     }, flags(i)));
     const scenes = t.L.map((w, i) => Object.assign({
-      show: i === sel || i === wprev, cls: i === sel ? 'senter' : 'sleave', on: i === sel, desc: w[1],
-      num: roman[i], title: w[0], msg: t.X[i][0], part: t.X[i][1], action: t.A[i],
+      n: i + 1, show: i === sel || i === wprev, cls: i === sel ? 'senter' : 'sleave', on: i === sel, desc: w[1],
+      num: roman[i], title: w[0], msg: t.X[i][0], part: t.X[i][1], action: t.A[i], rows: t.REPS[i].map((r) => ({ a: r[0], b: r[1] })),
       time: this.clock(lang, times[i][0], times[i][1]),
       gx: (8 + (i * 37) % 56) + '%', gy: (2 + (i * 23) % 26) + '%'
     }, flags(i)));
@@ -2610,6 +2749,8 @@ class Component extends DCLogic {
       cv['a' + k] = t.CINE[k][3];
       cv['h' + k] = k === cine ? 'false' : 'true';
     }
+    const mc = {};
+    t.CINE.forEach((c, k) => { mc['t' + k] = c[0]; mc['l' + k] = c[1]; });
     const ctexts = t.CINE.map((c, i) => ({
       show: i === cine || i === cprev, cls: i === cine ? 'tin' : 'tout',
       num: '0' + (i + 1), tag: c[2], line: c[1],
@@ -2644,15 +2785,15 @@ class Component extends DCLogic {
       js['o' + k] = k === jstep;
       js['d' + k] = p[0]; js['t' + k] = p[1]; js['x' + k] = p[2];
       js['l' + k] = t.stepLabel + ' ' + (k + 1) + ' : ' + p[0] + ', ' + p[1];
-      js['p' + k] = () => this.choisir('route', k, () => this.pickStep('jstep', 'jauto', '_jtouch', k));
+      js['p' + k] = () => this.pickStep('jstep', 'jauto', '_jtouch', k);
     });
     const jcap = t.P2.map((p, k) => ({ on: k === jstep, num: t.stepLabel + ' ' + (k + 1) + ' · ' + p[0], line: p[2] }));
     const fsel = typeof s.fsel === 'number' ? s.fsel : 0;
     const fauto = s.fauto !== false;
     const forms2 = t.F2.map((f, k) => ({
-      i: k, name: f[0], who: f[1], line: f[2], num: '0' + (k + 1), on: k === fsel, cls: k === fsel ? (fauto ? 'on run' : 'on') : '', run: k === fsel && fauto ? 'run' : '',
+      i: k, go: () => this.def.go('formules', k), name: f[0], who: f[1], line: f[2], num: '0' + (k + 1), on: k === fsel, cls: k === fsel ? (fauto ? 'on run' : 'on') : '', run: k === fsel && fauto ? 'run' : '',
       items: ((t.F[k] && t.F[k][3]) || []).map((x) => ({ text: x })),
-      pick: () => this.choisir('formules', k, () => { this.pickStep('fsel', 'fauto', '_ftouch', k); this.slideTo('.ha .fmrows', k); })
+      pick: () => { this.pickStep('fsel', 'fauto', '_ftouch', k); this.slideTo('.ha .fmrows', k); }
     }));
     const fr = { cls: 'f' + fsel };
     const rn = { a0: t.RN.r1[0] };
@@ -2661,21 +2802,22 @@ class Component extends DCLogic {
     const lsel = typeof s.lsel === 'number' ? s.lsel : 0;
     const lauto = s.lauto !== false;
     const lv2 = t.LV2.map((v, k) => ({
-      on: k === lsel, cls: k === lsel ? 'on' : '', name: v[0], where: v[1], line: v[2], status: v[3],
+      i: k, go: () => this.def.go('cadran', k), on: k === lsel, cls: k === lsel ? 'on' : '', name: v[0], where: v[1], line: v[2], status: v[3],
       statCls: k === 0 ? 'inc' : '', img: 'lvi' + k, run: k === lsel && lauto ? 'run' : '', b2: k >= 1 ? 'on' : '', b3: k >= 2 ? 'on' : '',
       pick: () => this.pickDial(k)
     }));
     const lvm = { cls: lsel ? 'g' + lsel : '' };
     t.LV2.forEach((v, k) => {
       lvm['n' + k] = v[0]; lvm['o' + k] = k === lsel; lvm['c' + k] = k === lsel ? '#E9E1CF' : '#7D838F';
-      lvm['p' + k] = () => this.choisir('cadran', k, () => this.pickDial(k));
+      lvm['p' + k] = () => this.pickDial(k);
     });
     return {
       vw: vw, rot: rot, st: st, pl: pl, js: js, jcap: jcap, forms2: forms2, fr: fr, rn: rn, lv2: lv2, lvm: lvm,
-      mnav: { open: !!s.mnav, hidden: !s.mnav, cls: s.mnav ? 'open' : '', code: (lang || 'fr').toUpperCase(), toggle: () => this.setMenu(!s.mnav), close: () => this.setMenu(false), invite: (e) => { this.setMenu(false); this.openInv(e, false); } },
+      mnav: { open: !!s.mnav, hidden: !s.mnav, cls: s.mnav ? 'open' : '', code: (lang || 'fr').toUpperCase(), toggle: () => this.setMenu(!(this.state || {}).mnav), close: () => this.setMenu(false),
+        v0: () => this.aller('travaux'), v1: () => this.aller('securite'), v2: () => this.aller('engagements'), v3: () => this.aller('route'), v4: () => this.aller('formules'), voir: () => this.def.go('travaux', 0), prec: () => this.def.pas(-1), suiv: () => this.def.pas(1), invite: (e) => { this.setMenu(false); this.openInv(e, false); } },
       t: t, langs: langs, works: works, worksL: works.slice(0, 6), worksR: works.slice(6), wside: sel < 6 ? 'wsl' : 'wsr',
       wfocus: wpop ? 'focus' : '', scenes: scenes, ticker: ticker,
-      lims2: lims2, src: src, jt: jt, cv: cv, ctexts: ctexts, chaps: chaps,
+      lims2: lims2, src: src, jt: jt, cv: cv, mc: mc, ctexts: ctexts, chaps: chaps,
       steps: steps, forms: forms, levels: levels,
       cinePrev: () => this.goCine((cine + 7) % 8, true),
       cineNext: () => this.goCine((cine + 1) % 8, true),
