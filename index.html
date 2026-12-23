@@ -1141,6 +1141,10 @@ html.scene .ha .nkey{border:1px solid #F3DDA4;background:radial-gradient(circle 
 .ha .mob .o .be.n{color:#FBF8F1}.ha .mob .o .be.n::before{opacity:0}
 .ha .mob .fixe .be.x{animation:mbe 7s ease-in-out infinite}
 .ha .mob .fixe .be.x::before{animation:mfin 7s ease-in-out infinite}
+.ha .mob .fixe .be.y{animation:mbo 7s ease-in-out infinite}
+.ha .mob .fixe .be.y::before{animation:mfo 7s ease-in-out infinite}
+@keyframes mbo{0%,42%{color:#121B31}50%,92%{color:#FBF8F1}100%{color:#121B31}}
+@keyframes mfo{0%,42%{opacity:1}50%,92%{opacity:0}100%{opacity:1}}
 @keyframes mbe{0%,42%{color:#FBF8F1}50%,92%{color:#121B31}100%{color:#FBF8F1}}
 .ha .mob .il{position:absolute;z-index:5;left:50%;top:calc(14px*var(--k));width:calc(125px*var(--k));height:calc(37px*var(--k));margin-left:calc(-62.5px*var(--k));border-radius:calc(19px*var(--k));background:#000}
 .ha .mob .il::after{content:'';position:absolute;right:calc(11px*var(--k));top:50%;width:calc(15px*var(--k));height:calc(15px*var(--k));margin-top:calc(-7.5px*var(--k));border-radius:50%;background:radial-gradient(circle at 36% 32%,rgba(170,196,255,.95) 0,rgba(80,112,196,.6) 12%,rgba(24,34,74,.9) 30%,#0A0E1E 56%,#161A26 72%,#05060A 100%)}
@@ -1702,8 +1706,8 @@ html.scene.pied .ha .mob .ix h2{opacity:0}
 </template>
 <div id="__root"></div>
 <script src="js/morphdom.min.js"></script>
-<script src="js/defilement.js?v=8"></script>
-<script src="js/telephone.js?v=2"></script>
+<script src="js/defilement.js?v=9"></script>
+<script src="js/telephone.js?v=3"></script>
 <script>/* Petit moteur de rendu pour la maquette : gabarit {{ }}, <sc-for>, <sc-if>,
    etat (setState) et mise a jour du DOM par difference (morphdom), sans tout reconstruire. */
 (function () {
@@ -1848,7 +1852,7 @@ class Component extends DCLogic {
     const N = ' ';
     this._d = {
       fr: {
-        mPrec: 'Étape précédente', mSuiv: 'Étape suivante', mEng: 'Engagements', sur: 'sur', VUS: [['Ouvrir votre journée,', 'traquer chaque euro.', 'jour', 4.86, 'be', '9:10', ''], ['Relancer sans relâche,', 'dompter la boîte mail.', 'syndic', 1.85, 'be n', '9:12', ''], ['Tenir votre agenda,', 'ne rien laisser expirer.', 'voyage', 4.52, 'be x', '9:14', ''], ['Préparer vos paiements,', 'veiller sur vos biens.', 'revue', 5.8, 'be n', '9:16', '1.54 5.26'], ['Garder votre secret,', 'retrouver chaque papier.', 'coffre', 6.2, 'be n', '9:18', ''], ['Faire tourner la maison,', 'déjouer les fraudes.', 'pense', 4.88, 'be n', '9:21', '']], navLabel: 'Sections', menuOpen: 'Ouvrir le menu', menuClose: 'Fermer le menu', langLabel: 'Langue', footLabel: 'Informations', phoneLabel: 'L’application d’Hercule',
+        mPrec: 'Étape précédente', mSuiv: 'Étape suivante', mEng: 'Engagements', sur: 'sur', VUS: [['Ouvrir votre journée,', 'traquer chaque euro.', 'jour', 4.86, 'be n y', '9:10', '2.04 99'], ['Relancer sans relâche,', 'dompter la boîte mail.', 'syndic', 1.85, 'be n', '9:12', ''], ['Tenir votre agenda,', 'ne rien laisser expirer.', 'voyage', 4.52, 'be x', '9:14', ''], ['Préparer vos paiements,', 'veiller sur vos biens.', 'revue', 5.8, 'be n', '9:16', '1.54 5.26'], ['Garder votre secret,', 'retrouver chaque papier.', 'coffre', 6.2, 'be n', '9:18', ''], ['Faire tourner la maison,', 'déjouer les fraudes.', 'pense', 4.88, 'be n', '9:21', '']], navLabel: 'Sections', menuOpen: 'Ouvrir le menu', menuClose: 'Fermer le menu', langLabel: 'Langue', footLabel: 'Informations', phoneLabel: 'L’application d’Hercule',
         nav1: 'Ce qu’il fait', nav2: 'Sécurité', nav3: 'Adhésion', cta: 'Demander une invitation', cta2: 'Le voir travailler',
         h1a: 'Hercule,', h1b: 'le chef de cabinet' + N, ia: 'IA', h1d: '', h1c: 'des grandes familles.',
         sub: 'Il lit vos mails, vos relevés et vos papiers, relance ce qui traîne et prépare chaque décision. Vous fixez les limites' + N + '; il ne les franchit jamais.',
@@ -1954,7 +1958,7 @@ class Component extends DCLogic {
         copy: 'MrHercule · Hébergé en Europe · © 2026'
       },
       en: {
-        mPrec: 'Previous step', mSuiv: 'Next step', mEng: 'Commitments', sur: 'of', VUS: [['Opening your day,', 'tracking every euro.', 'jour', 4.86, 'be', '9:10', ''], ['Chasing until they reply,', 'taming your inbox.', 'syndic', 1.85, 'be n', '9:12', ''], ['Keeping your diary,', 'letting nothing expire.', 'voyage', 4.52, 'be x', '9:14', ''], ['Preparing payments,', 'watching your homes.', 'revue', 5.8, 'be n', '9:16', '1.54 5.26'], ['Keeping your secrets,', 'finding every paper.', 'coffre', 6.2, 'be n', '9:18', ''], ['Running the household,', 'stopping fraud.', 'pense', 4.88, 'be n', '9:21', '']], navLabel: 'Sections', menuOpen: 'Open the menu', menuClose: 'Close the menu', langLabel: 'Language', footLabel: 'Information', phoneLabel: 'Hercule’s app',
+        mPrec: 'Previous step', mSuiv: 'Next step', mEng: 'Commitments', sur: 'of', VUS: [['Opening your day,', 'tracking every euro.', 'jour', 4.86, 'be n y', '9:10', '2.04 99'], ['Chasing until they reply,', 'taming your inbox.', 'syndic', 1.85, 'be n', '9:12', ''], ['Keeping your diary,', 'letting nothing expire.', 'voyage', 4.52, 'be x', '9:14', ''], ['Preparing payments,', 'watching your homes.', 'revue', 5.8, 'be n', '9:16', '1.54 5.26'], ['Keeping your secrets,', 'finding every paper.', 'coffre', 6.2, 'be n', '9:18', ''], ['Running the household,', 'stopping fraud.', 'pense', 4.88, 'be n', '9:21', '']], navLabel: 'Sections', menuOpen: 'Open the menu', menuClose: 'Close the menu', langLabel: 'Language', footLabel: 'Information', phoneLabel: 'Hercule’s app',
         nav1: 'What he does', nav2: 'Security', nav3: 'Membership', cta: 'Request an invitation', cta2: 'See him at work',
         h1a: 'Hercule,', h1b: 'the' + N, ia: 'AI', h1d: ' chief of staff', h1c: 'to great families.',
         sub: 'He reads your email, your statements and your papers, chases what lingers and prepares every decision. You set the limits; he never oversteps them.',
@@ -2060,7 +2064,7 @@ class Component extends DCLogic {
         copy: 'MrHercule · Hosted in Europe · © 2026'
       },
       it: {
-        mPrec: 'Passo precedente', mSuiv: 'Passo successivo', mEng: 'Impegni', sur: 'di', VUS: [['Aprire la sua giornata,', 'seguire ogni euro.', 'jour', 4.86, 'be', '9:10', ''], ['Sollecitare sempre,', 'domare la posta.', 'syndic', 1.85, 'be n', '9:12', ''], ['Tenere la sua agenda,', 'non far scadere nulla.', 'voyage', 4.52, 'be x', '9:14', ''], ['Preparare i pagamenti,', 'vegliare sui suoi beni.', 'revue', 5.8, 'be n', '9:16', '1.54 5.26'], ['Custodire il segreto,', 'ritrovare ogni carta.', 'coffre', 6.2, 'be n', '9:18', ''], ['Far girare la casa,', 'sventare le frodi.', 'pense', 4.88, 'be n', '9:21', '']], navLabel: 'Sezioni', menuOpen: 'Apri il menu', menuClose: 'Chiudi il menu', langLabel: 'Lingua', footLabel: 'Informazioni', phoneLabel: 'L’app di Hercule',
+        mPrec: 'Passo precedente', mSuiv: 'Passo successivo', mEng: 'Impegni', sur: 'di', VUS: [['Aprire la sua giornata,', 'seguire ogni euro.', 'jour', 4.86, 'be n y', '9:10', '2.04 99'], ['Sollecitare sempre,', 'domare la posta.', 'syndic', 1.85, 'be n', '9:12', ''], ['Tenere la sua agenda,', 'non far scadere nulla.', 'voyage', 4.52, 'be x', '9:14', ''], ['Preparare i pagamenti,', 'vegliare sui suoi beni.', 'revue', 5.8, 'be n', '9:16', '1.54 5.26'], ['Custodire il segreto,', 'ritrovare ogni carta.', 'coffre', 6.2, 'be n', '9:18', ''], ['Far girare la casa,', 'sventare le frodi.', 'pense', 4.88, 'be n', '9:21', '']], navLabel: 'Sezioni', menuOpen: 'Apri il menu', menuClose: 'Chiudi il menu', langLabel: 'Lingua', footLabel: 'Informazioni', phoneLabel: 'L’app di Hercule',
         nav1: 'Cosa fa', nav2: 'Sicurezza', nav3: 'Adesione', cta: 'Richiedere un invito', cta2: 'Vederlo all’opera',
         h1a: 'Hercule,', h1b: 'il capo di gabinetto' + N, ia: 'IA', h1d: '', h1c: 'delle grandi famiglie.',
         sub: 'Legge le sue e-mail, i suoi estratti conto e le sue carte, sollecita ciò che ristagna e prepara ogni decisione. Lei fissa i limiti; lui non li oltrepassa mai.',
@@ -2812,7 +2816,7 @@ class Component extends DCLogic {
     }
     const mc = {};
     t.CINE.forEach((c, k) => { mc['t' + k] = c[0]; mc['l' + k] = c[1]; });
-    const vus = t.VUS.map((v, k) => ({ i: k, a: v[0], b: v[1], cpt: (2 * k + 1) + '-' + (2 * k + 2) + ' ' + t.sur + ' 12', be: v[4], h: v[5], v: v[2] + '-' + lang, mi: v[3], o: v[6], deb: 'v/' + v[2] + '-' + lang + '.webp?v=8', fin: 'v/' + v[2] + '-' + lang + '-fin.webp?v=8' }));
+    const vus = t.VUS.map((v, k) => ({ i: k, a: v[0], b: v[1], cpt: (2 * k + 1) + '-' + (2 * k + 2) + ' ' + t.sur + ' 12', be: v[4], h: v[5], v: v[2] + '-' + lang, mi: v[3], o: v[6], deb: 'v/' + v[2] + '-' + lang + '.webp?v=9', fin: 'v/' + v[2] + '-' + lang + '-fin.webp?v=9' }));
     const ctexts = t.CINE.map((c, i) => ({
       show: i === cine || i === cprev, cls: i === cine ? 'tin' : 'tout',
       num: '0' + (i + 1), tag: c[2], line: c[1],

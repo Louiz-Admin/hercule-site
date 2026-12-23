@@ -9,8 +9,8 @@
   ];
   // sans vidéo (mouvement réduit, lecture refusée ou impossible) : une image du clip par travail
   const FIXES = ['jour', 'syndic-fin', 'voyage', 'syndic', 'jour-fin', 'revue', 'coffre-fin', 'voyage-fin', 'revue-fin', 'pense', 'coffre', 'pense-fin'];
-  const CLAIRS = [1, 3, 5, 6, 7, 8, 9, 10, 11]; // photo claire derrière l'heure
-  const OMBRE = { 5: [1.54, 9] }; // une feuille sombre passe devant la photo : l'heure redevient claire
+  const CLAIRS = [0, 1, 3, 5, 6, 7, 8, 9, 10, 11]; // photo claire derrière l'heure
+  const OMBRE = { 0: [2.04, 99], 5: [1.54, 9] }; // la photo claire s'en va, ou une feuille sombre passe devant : l'heure redevient claire
   const calme = matchMedia('(prefers-reduced-motion: reduce)');
 
   class Telephone {
@@ -45,7 +45,7 @@
     }
 
     charger(v, i, lg) {
-      const u = 'v/' + PASSAGES[i][0] + '-' + lg + '.mp4?v=8';
+      const u = 'v/' + PASSAGES[i][0] + '-' + lg + '.mp4?v=9';
       if (v.getAttribute('src') !== u) { v.muted = true; v.preload = 'auto'; v.src = u; }
     }
 
@@ -58,7 +58,7 @@
     figer(i, lg) {
       const [nom, bout] = FIXES[i].split('-');
       this.videos.forEach((v) => { v.pause(); v.classList.remove('on'); });
-      this.image.src = 'v/' + nom + '-' + lg + (bout ? '-fin' : '') + '.webp?v=8';
+      this.image.src = 'v/' + nom + '-' + lg + (bout ? '-fin' : '') + '.webp?v=9';
       this.etat(i);
     }
 
