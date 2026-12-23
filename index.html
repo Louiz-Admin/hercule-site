@@ -525,8 +525,6 @@ a{color:#EFEBE3}a:hover{color:#CFC4AA}
 .ha .pkw{margin-top:16px;font-size:15px;font-weight:600;line-height:1.25;letter-spacing:.005em;color:#F1ECE3}
 .ha .psub{margin-top:6px;font-family:'Geist Mono',ui-monospace,monospace;font-size:10px;line-height:1.5;letter-spacing:.12em;text-transform:uppercase;color:#8F96A1}
 .ha .pday,.ha .pnight{transform-origin:12px 12px}
-.ha .pday{animation:pday 9s ease-in-out infinite}
-.ha .pnight{opacity:0;animation:pnight 9s ease-in-out infinite}
 @keyframes pday{0%,40%{opacity:1;transform:none}50%,90%{opacity:0;transform:translateY(5px) scale(.7)}100%{opacity:1;transform:none}}
 @keyframes pnight{0%,40%{opacity:0;transform:translateY(-5px) scale(.7)}50%,90%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-5px) scale(.7)}}
 .ha .prays{transform-origin:12px 12px;animation:prays 16s linear infinite}
@@ -1334,7 +1332,7 @@ html.scene.pied .ha .mob .ix h2{opacity:0}
       </div>
       <p class="rise r4 hreco"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="7.5" cy="15.5" r="3.5"/><path d="m10 13 8-8"/><path d="m16 7 2 2"/><path d="m14 9 2 2"/></svg>{{ t.recoOnly }}</p>
       <ul class="rise r5 hpills">
-        <li class="hpill"><span class="pcoin pc0" aria-hidden="true"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><g class="pday"><circle cx="12" cy="12" r="4.2"/><g class="prays"><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M5.4 18.6 7 17M17 7l1.6-1.6"/></g></g><g class="pnight"><path d="M19.6 14.6A7.6 7.6 0 0 1 9.4 4.4a7.6 7.6 0 1 0 10.2 10.2z"/><path d="M17.6 3.6v2.6M16.3 4.9h2.6"/></g></svg></span><span class="pkw">{{ pl.k0 }}</span><span class="psub">{{ pl.s0 }}</span></li>
+        <li class="hpill"><span class="pcoin pc0" aria-hidden="true"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><g class="pday"><circle cx="12" cy="12" r="4.2"/><g class="prays"><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M5.4 18.6 7 17M17 7l1.6-1.6"/></g></g></svg></span><span class="pkw">{{ pl.k0 }}</span><span class="psub">{{ pl.s0 }}</span></li>
         <li class="hpill"><span class="pcoin pc1" aria-hidden="true"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.8 11a6.2 6.2 0 0 0 12.4 0"/><path d="M12 17.2V21M9.2 21h5.6"/><path class="pw" d="M2.6 9.2v3.6"/><path class="pw pw2" d="M21.4 9.2v3.6"/></svg></span><span class="pkw">{{ pl.k1 }}</span><span class="psub">{{ pl.s1 }}</span></li>
         <li class="hpill"><span class="pcoin pc2" aria-hidden="true"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M4 7h16M4 12h16M4 17h16" stroke-opacity=".38"/><circle class="pk pk1" cx="8.5" cy="7" r="2.1" fill="#0F1422"/><circle class="pk pk2" cx="15.5" cy="12" r="2.1" fill="#0F1422"/><circle class="pk pk3" cx="10" cy="17" r="2.1" fill="#0F1422"/></svg></span><span class="pkw">{{ pl.k2 }}</span><span class="psub">{{ pl.s2 }}</span></li>
         <li class="hpill"><span class="pcoin pc3" aria-hidden="true"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="5" y="11" width="14" height="10" rx="2.2"/><path class="pshk" d="M8.2 11V7.6a3.8 3.8 0 0 1 7.6 0V11"/><path class="phole" d="M12 15v2.4"/></svg></span><span class="pkw">{{ pl.k3 }}</span><span class="psub">{{ pl.s3 }}</span></li>
@@ -1859,7 +1857,7 @@ class Component extends DCLogic {
         ],
         X: [
           ['Bonjour Madame. Trois sujets ce matin' + N + ': l’assurance de la villa, le dîner de jeudi, un devis de peinture. Le reste est fait.', 'lire une page'],
-          ['Quarante-deux mails cette nuit. Trois demandent une réponse' + N + '; je les ai préparées.', 'relire, puis envoyer'],
+          ['Quarante-deux mails ce matin. Trois demandent une réponse' + N + '; je les ai préparées.', 'relire, puis envoyer'],
           ['Jeudi, le dîner chez les Ferrand chevauche votre vol de retour. Je peux avancer le vol à 16' + N + 'h' + N + ': je le fais' + N + '?', 'oui ou non'],
           ['Le syndic n’a toujours pas répondu sur la fuite du troisième. Je l’ai relancé ce matin et je reviens vers vous vendredi.', 'rien'],
           ['Une commission de 84' + N + '€ sur le compte joint ne correspond à aucun service. La réclamation à la banque est prête.', 'un geste pour l’envoyer'],
@@ -1965,7 +1963,7 @@ class Component extends DCLogic {
         ],
         X: [
           ['Good morning, Madam. Three matters this morning: the villa’s insurance, Thursday’s dinner, a painting quote. Everything else is done.', 'read one page'],
-          ['Forty-two emails overnight. Three need a reply; I have drafted them.', 'reread, then send'],
+          ['Forty-two emails this morning. Three need a reply; I have drafted them.', 'reread, then send'],
           ['On Thursday, dinner at the Ferrands’ clashes with your flight home. I can move the flight forward to 4 pm: shall I?', 'yes or no'],
           ['The building manager still has not answered about the leak on the third floor. I chased him this morning and will come back to you on Friday.', 'nothing'],
           ['An €84 fee on the joint account matches no service. The complaint to the bank is ready.', 'one gesture to send it'],
@@ -2071,7 +2069,7 @@ class Component extends DCLogic {
         ],
         X: [
           ['Buongiorno Signora. Tre argomenti stamattina: l’assicurazione della villa, la cena di giovedì, un preventivo di tinteggiatura. Il resto è fatto.', 'leggere una pagina'],
-          ['Quarantadue e-mail stanotte. Tre richiedono una risposta; le ho preparate.', 'rileggere, poi inviare'],
+          ['Quarantadue e-mail stamattina. Tre richiedono una risposta; le ho preparate.', 'rileggere, poi inviare'],
           ['Giovedì la cena dai Ferrand si sovrappone al suo volo di ritorno. Posso anticipare il volo alle 16: procedo?', 'sì o no'],
           ['L’amministratore non ha ancora risposto sulla perdita al terzo piano. L’ho sollecitato stamattina e le darò notizie venerdì.', 'niente'],
           ['Una commissione di 84 € sul conto cointestato non corrisponde ad alcun servizio. Il reclamo alla banca è pronto.', 'un gesto per inviarlo'],
@@ -2232,13 +2230,13 @@ class Component extends DCLogic {
         eyeLive: 'En service',
         h1b: 'le majordome' + N, ia: 'IA', h1d: '', h1c: 'des grandes familles.', h1b2: 'le chef de cabinet' + N, h1d2: '', h1c2: 'des dirigeants.',
         role: 'Majordome IA', qBy: 'Hercule, majordome IA', alt: 'Hercule, majordome IA, lunettes rondes dorées et costume croisé bleu nuit', pAlt: 'Portrait d’Hercule, majordome IA',
-        rotA: 'Cette nuit, il a',
+        rotA: 'Aujourd’hui, il a',
         ROT: ['trié vos 42' + N + 'mails.', 'relancé le syndic.', 'bloqué un faux IBAN.', 'préparé trois virements.', 'repéré un conflit d’agenda.'],
-        sub: 'Mails, banques, papiers, agenda, artisans' + N + ': il prend tout en charge, jour et nuit. Vous gardez la main' + N + '; il ne franchit jamais vos limites.',
+        sub: 'Mails, banques, papiers, agenda, artisans' + N + ': il prend tout en charge, du matin au soir. Vous gardez la main' + N + '; il ne franchit jamais vos limites.',
         STATS: [['7' + N + 'h' + N + '30', 'votre point du matin'], ['12', 'missions prises en charge'], ['0', 'mot de passe partagé'], ['100' + N + '%', 'hébergé en Europe']],
         wSub: 'Douze missions qu’il prend en charge, seul ou avec votre accord. Touchez-en une' + N + ': le téléphone vous montre ce qu’il fait, et ce qu’il vous laisse.',
         L: [
-          ['Ouvrir votre journée', 'Chaque matin à 7' + N + 'h' + N + '30, une page' + N + ': ce qu’il a réglé dans la nuit, ce qui attend votre décision.'],
+          ['Ouvrir votre journée', 'Chaque matin à 7' + N + 'h' + N + '30, un programme clair, avec des solutions. Puis il poursuit ses missions, toute la journée.'],
           ['Dompter la boîte mail', 'Il lit tout, classe tout, rédige les réponses. Vous relisez, il envoie.'],
           ['Tenir votre agenda', 'Il voit les conflits avant vous, propose, réserve et confirme.'],
           ['Relancer jusqu’à la réponse', 'Syndic, artisans, notaires, administrations' + N + ': il relance, encore, jusqu’au bout.'],
@@ -2283,13 +2281,13 @@ class Component extends DCLogic {
         eyeLive: 'On duty',
         h1b: 'the ', ia: 'AI', h1d: ' butler', h1c: 'of great families.', h1b2: 'the ', h1d2: ' chief of staff', h1c2: 'to business leaders.',
         role: 'AI butler', qBy: 'Hercule, AI butler', alt: 'Hercule, AI butler, round gold glasses and navy double-breasted suit', pAlt: 'Portrait of Hercule, AI butler',
-        rotA: 'Last night, he',
+        rotA: 'Today, he',
         ROT: ['sorted your 42 emails.', 'chased the building manager.', 'blocked a fake IBAN.', 'prepared three transfers.', 'spotted a clash in your diary.'],
-        sub: 'Email, banks, papers, diary, contractors: he takes charge of it all, day and night. You stay in control; he never crosses your limits.',
+        sub: 'Email, banks, papers, diary, contractors: he takes charge of it all, from morning to evening. You stay in control; he never crosses your limits.',
         STATS: [['7.30', 'your morning brief'], ['12', 'missions handled'], ['0', 'shared passwords'], ['100%', 'hosted in Europe']],
         wSub: 'Twelve missions he takes charge of, on his own or with your approval. Tap one: the phone shows you what he does, and what he leaves to you.',
         L: [
-          ['Open your day', 'Every morning at 7.30, one page: what he settled overnight, what awaits your decision.'],
+          ['Open your day', 'Every morning at 7.30, a clear programme, with solutions. Then he carries on with his missions, all day long.'],
           ['Tame the inbox', 'He reads everything, files everything, drafts the replies. You read them over, he sends.'],
           ['Keep your diary', 'He spots clashes before you do, proposes, books and confirms.'],
           ['Chase until they answer', 'Building managers, contractors, notaries, authorities: he chases, again, to the end.'],
@@ -2334,13 +2332,13 @@ class Component extends DCLogic {
         eyeLive: 'In servizio',
         h1b: 'il maggiordomo' + N, ia: 'IA', h1d: '', h1c: 'delle grandi famiglie.', h1b2: 'il capo di gabinetto' + N, h1d2: '', h1c2: 'dei dirigenti.',
         role: 'Maggiordomo IA', qBy: 'Hercule, maggiordomo IA', alt: 'Hercule, maggiordomo IA, occhiali tondi dorati e abito doppiopetto blu notte', pAlt: 'Ritratto di Hercule, maggiordomo IA',
-        rotA: 'Stanotte ha',
+        rotA: 'Oggi ha',
         ROT: ['smistato le sue 42 e-mail.', 'sollecitato l’amministratore.', 'bloccato un falso IBAN.', 'preparato tre bonifici.', 'scovato un conflitto in agenda.'],
-        sub: 'E-mail, banche, carte, agenda, artigiani: si fa carico di tutto, giorno e notte. Lei mantiene il controllo; lui non supera mai i suoi limiti.',
+        sub: 'E-mail, banche, carte, agenda, artigiani: si fa carico di tutto, dalla mattina alla sera. Lei mantiene il controllo; lui non supera mai i suoi limiti.',
         STATS: [['7.30', 'il punto del mattino'], ['12', 'missioni gestite'], ['0', 'password condivise'], ['100%', 'ospitato in Europa']],
         wSub: 'Dodici missioni di cui si fa carico, da solo o con il suo consenso. Ne tocchi una: il telefono le mostra cosa fa, e cosa lascia a lei.',
         L: [
-          ['Aprire la sua giornata', 'Ogni mattina alle 7.30, una pagina: ciò che ha risolto nella notte, ciò che attende la sua decisione.'],
+          ['Aprire la sua giornata', 'Ogni mattina alle 7.30, un programma chiaro, con delle soluzioni. Poi prosegue le sue missioni, per tutta la giornata.'],
           ['Domare la casella e-mail', 'Legge tutto, archivia tutto, scrive le risposte. Lei rilegge, lui invia.'],
           ['Tenere la sua agenda', 'Vede i conflitti prima di lei, propone, prenota e conferma.'],
           ['Sollecitare fino alla risposta', 'Amministratore, artigiani, notai, uffici: sollecita, ancora, fino in fondo.'],
@@ -2387,7 +2385,7 @@ class Component extends DCLogic {
           ['Souverain', 'Cloud qualifié SecNumCloud', 'Vos données et l’IA qui les lit restent chez un opérateur français qualifié, dans un espace isolé pour vous seul.', 'Sur étude'],
           ['Forteresse', 'Votre serveur dédié', 'Un serveur qui ne sert qu’à votre foyer, avec son propre modèle d’IA' + N + ': aucune donnée confiée à un fournisseur d’IA. Ses capacités sont fixées lors de l’étude.', 'Sur étude']
         ],
-        PILL: [['Jour et nuit', 'Toujours en service'], ['À la voix', 'Français · English · Italiano'], ['Vos limites', 'Il ne les franchit jamais'], ['Secret absolu', 'Coffre à votre seule clé']],
+        PILL: [['Toute la journée', 'Toujours en service'], ['À la voix', 'Français · English · Italiano'], ['Vos limites', 'Il ne les franchit jamais'], ['Secret absolu', 'Coffre à votre seule clé']],
         cta: 'Activer mon invitation', fSend: 'Activer mon invitation',
         iSub: 'Chaque membre reçoit sa carte et son QR code personnels. Si l’un d’eux vous a remis la sienne, scannez le QR code au dos, ou saisissez le code gravé.',
         fCode: 'Code d’invitation',
@@ -2402,7 +2400,7 @@ class Component extends DCLogic {
           ['Souverain', 'SecNumCloud-qualified cloud', 'Your data and the AI that reads it stay with a qualified French operator, in a space isolated for you alone.', 'On request'],
           ['Forteresse', 'Your dedicated server', 'A server that serves your household alone, with its own AI model: no data entrusted to an AI provider. Its capabilities are set during the assessment.', 'On request']
         ],
-        PILL: [['Day and night', 'Always on duty'], ['By voice', 'Français · English · Italiano'], ['Your limits', 'He never crosses them'], ['Absolute secrecy', 'A vault only your key opens']],
+        PILL: [['All day long', 'Always on duty'], ['By voice', 'Français · English · Italiano'], ['Your limits', 'He never crosses them'], ['Absolute secrecy', 'A vault only your key opens']],
         cta: 'Activate my invitation', fSend: 'Activate my invitation',
         iSub: 'Every member receives a personal card and QR code. If one of them gave you theirs, scan the QR code on the back, or enter the engraved code.',
         fCode: 'Invitation code',
@@ -2417,7 +2415,7 @@ class Component extends DCLogic {
           ['Souverain', 'Cloud qualificato SecNumCloud', 'I suoi dati e l’IA che li legge restano presso un operatore francese qualificato, in uno spazio isolato solo per lei.', 'Su richiesta'],
           ['Forteresse', 'Il suo server dedicato', 'Un server al servizio della sola sua famiglia, con il proprio modello di IA: nessun dato affidato a un fornitore di IA. Le sue capacità sono definite durante lo studio.', 'Su richiesta']
         ],
-        PILL: [['Giorno e notte', 'Sempre in servizio'], ['A voce', 'Français · English · Italiano'], ['I suoi limiti', 'Non li supera mai'], ['Segreto assoluto', 'Solo la sua chiave apre la cassaforte']],
+        PILL: [['Tutto il giorno', 'Sempre in servizio'], ['A voce', 'Français · English · Italiano'], ['I suoi limiti', 'Non li supera mai'], ['Segreto assoluto', 'Solo la sua chiave apre la cassaforte']],
         cta: 'Attivare il mio invito', fSend: 'Attivare il mio invito',
         iSub: 'Ogni membro riceve la sua carta e il suo QR code personali. Se uno di loro le ha dato la sua, scansioni il QR code sul retro, o inserisca il codice inciso.',
         fCode: 'Codice d’invito',
@@ -2440,7 +2438,7 @@ class Component extends DCLogic {
         reqSentMsg: 'Merci. Votre demande est entre de bonnes mains' + N + ': nous vous rappelons très vite.',
         iSub: 'Chaque membre reçoit sa carte et son QR code personnels. Si l’un d’eux vous a remis la sienne, votre invitation s’active en un instant.',
         exNote: 'Exemples fictifs. Hercule vous écrit dans l’application, dans votre langue.',
-        PILL: [['Jour et nuit', 'Toujours en service'], ['À la voix', 'Dans votre langue'], ['Vos limites', 'Il ne les franchit jamais'], ['Secret absolu', 'Coffre à votre seule clé']]
+        PILL: [['Toute la journée', 'Toujours en service'], ['À la voix', 'Dans votre langue'], ['Vos limites', 'Il ne les franchit jamais'], ['Secret absolu', 'Coffre à votre seule clé']]
       },
       en: {
         close: 'Close', mT1: 'Activate ', mT2: 'your invitation',
@@ -2453,7 +2451,7 @@ class Component extends DCLogic {
         reqSentMsg: 'Thank you. Your request is in good hands: we will call you back shortly.',
         iSub: 'Every member receives a personal card and QR code. If one of them gave you theirs, your invitation is activated in a moment.',
         exNote: 'Fictional examples. Hercule writes to you in the app, in your language.',
-        PILL: [['Day and night', 'Always on duty'], ['By voice', 'In your language'], ['Your limits', 'He never crosses them'], ['Absolute secrecy', 'A vault only your key opens']]
+        PILL: [['All day long', 'Always on duty'], ['By voice', 'In your language'], ['Your limits', 'He never crosses them'], ['Absolute secrecy', 'A vault only your key opens']]
       },
       it: {
         close: 'Chiudi', mT1: 'Attivare ', mT2: 'il suo invito',
@@ -2466,7 +2464,7 @@ class Component extends DCLogic {
         reqSentMsg: 'Grazie. La sua richiesta è in buone mani: la richiameremo presto.',
         iSub: 'Ogni membro riceve la sua carta e il suo QR code personali. Se uno di loro le ha dato la sua, il suo invito si attiva in un istante.',
         exNote: 'Esempi fittizi. Hercule le scrive nell’app, nella sua lingua.',
-        PILL: [['Giorno e notte', 'Sempre in servizio'], ['A voce', 'Nella sua lingua'], ['I suoi limiti', 'Non li supera mai'], ['Segreto assoluto', 'Solo la sua chiave apre la cassaforte']]
+        PILL: [['Tutto il giorno', 'Sempre in servizio'], ['A voce', 'Nella sua lingua'], ['I suoi limiti', 'Non li supera mai'], ['Segreto assoluto', 'Solo la sua chiave apre la cassaforte']]
       }
     };
     ['fr', 'en', 'it'].forEach((l) => Object.assign(this._d[l], ADD4[l]));
