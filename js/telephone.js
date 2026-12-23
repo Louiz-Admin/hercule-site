@@ -4,12 +4,13 @@
   // clip, début, fin (secondes), dans l'ordre des douze travaux
   const PASSAGES = [
     ['jour', 0, 4.86], ['syndic', 3.3, 7.9], ['voyage', 0, 4.5], ['syndic', 0, 3.4],
-    ['jour', 4.9, 8.3], ['revue', 0, 5.3], ['coffre', 6.2, 9.5], ['voyage', 4.65, 8.5],
-    ['revue', 7.1, 9.1], ['pense', 0, 4.88], ['coffre', 0, 4.7], ['pense', 4.9, 9.3]
+    ['jour', 4.9, 8.3], ['revue', 0, 4.4], ['coffre', 7.8, 10.9], ['voyage', 4.65, 8.5],
+    ['revue', 7.7, 9.5], ['pense', 0, 4.88], ['coffre', 0, 6.2], ['pense', 5.04, 9.5]
   ];
   // sans vidéo (mouvement réduit, lecture refusée ou impossible) : une image du clip par travail
   const FIXES = ['jour', 'syndic-fin', 'voyage', 'syndic', 'jour-fin', 'revue', 'coffre-fin', 'voyage-fin', 'revue-fin', 'pense', 'coffre', 'pense-fin'];
-  const CLAIRS = [1, 3, 6, 7, 9, 10, 11]; // photo claire derrière l'heure
+  const CLAIRS = [1, 3, 5, 6, 7, 8, 9, 10, 11]; // photo claire derrière l'heure
+  const OMBRE = { 5: [1.54, 9] }; // une feuille sombre passe devant la photo : l'heure redevient claire
   const calme = matchMedia('(prefers-reduced-motion: reduce)');
 
   class Telephone {
@@ -44,7 +45,7 @@
     }
 
     charger(v, i, lg) {
-      const u = 'v/' + PASSAGES[i][0] + '-' + lg + '.mp4?v=7';
+      const u = 'v/' + PASSAGES[i][0] + '-' + lg + '.mp4?v=8';
       if (v.getAttribute('src') !== u) { v.muted = true; v.preload = 'auto'; v.src = u; }
     }
 
@@ -57,7 +58,7 @@
     figer(i, lg) {
       const [nom, bout] = FIXES[i].split('-');
       this.videos.forEach((v) => { v.pause(); v.classList.remove('on'); });
-      this.image.src = 'v/' + nom + '-' + lg + (bout ? '-fin' : '') + '.webp?v=7';
+      this.image.src = 'v/' + nom + '-' + lg + (bout ? '-fin' : '') + '.webp?v=8';
       this.etat(i);
     }
 
@@ -83,7 +84,7 @@
         try { await v.play(); } catch (e) {
           if (tour === this.tour && this.vu && e.name === 'NotAllowedError') { this.sans = true; this.figer(i, lg); return; }
         }
-        this.arreter(v, tour);
+        this.arreter(v, tour, OMBRE[i]);
       }
       setTimeout(() => {
         if (tour !== this.tour) return;
@@ -107,9 +108,10 @@
     }
 
     // le passage s'arrête sur sa dernière image et la laisse lire
-    arreter(v, tour) {
+    arreter(v, tour, ombre) {
       const pas = () => {
         if (tour !== this.tour) return;
+        if (ombre) this.barre.classList.toggle('n', v.currentTime < ombre[0] || v.currentTime >= ombre[1]);
         if (v.currentTime >= v.fin) { v.pause(); return; }
         requestAnimationFrame(pas);
       };

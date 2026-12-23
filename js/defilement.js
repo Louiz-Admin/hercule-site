@@ -192,7 +192,7 @@ class Defilement {
   }
 
   charger(v) {
-    const u = 'v/' + v.dataset.v + '.mp4?v=7';
+    const u = 'v/' + v.dataset.v + '.mp4?v=8';
     if (v.getAttribute('src') === u) return;
     v.muted = true;
     v.preload = 'auto';
@@ -261,7 +261,11 @@ class Defilement {
     });
     const h = this.tit || (this.tit = this.mob.querySelectorAll('.tw h2'));
     h[k].classList.toggle('b', plein || x >= mi);
-    v.parentNode.classList.toggle('b', !plein && x >= mi && v.parentNode.classList.contains('joue'));
+    const joue = !plein && v.parentNode.classList.contains('joue');
+    v.parentNode.classList.toggle('b', joue && x >= mi);
+    // une feuille sombre passe devant une photo claire : l'heure redevient claire le temps qu'elle est là
+    const o = (v.dataset.o || '').split(' ');
+    v.parentNode.classList.toggle('o', joue && x >= Number(o[0] || 1e9) && x < Number(o[1]));
   }
 
   // après un changement de langue, les écrans suivent
