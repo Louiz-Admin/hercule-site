@@ -1091,14 +1091,15 @@ html.scene .ha .nkey{border:1px solid #F3DDA4;background:radial-gradient(circle 
 .ha .mob .fd img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.14);transition:opacity .8s,transform 7s cubic-bezier(.2,.4,.3,1)}
 .ha .mob .fd img[data-d="0"]{opacity:1;transform:scale(1.02)}
 .ha .mob .fd::after{content:'';position:absolute;inset:0 0 -1px;background:linear-gradient(0deg,#0C1528 1.5%,rgba(12,21,40,.72) 22%,rgba(12,21,40,0) 56%),linear-gradient(180deg,rgba(10,18,36,.72) 0,rgba(10,18,36,.3) 60px,rgba(10,18,36,0) 128px)}
-.ha .mob .tel{position:absolute;z-index:3;left:50%;top:calc(var(--haut) + 4px);width:calc(414px*var(--k));height:calc(868px*var(--k));margin-left:calc(-207px*var(--k));transition:transform 1.05s var(--c)}
+/* iPhone 17 Pro, à l'échelle : 1 px = 1 pt ; boîtier 434 x 906, écran 402 x 874, coins 62, îlot 125 x 37 */
+.ha .mob .tel{position:absolute;z-index:3;left:50%;top:calc(var(--haut) + 4px);width:calc(434px*var(--k));height:calc(906px*var(--k));margin-left:calc(-217px*var(--k));transition:transform 1.05s var(--c)}
 .ha .mob .st:not(.vu) .tel{transform:translateY(30%) scale(.86)}
-.ha .mob .tq{position:absolute;inset:0;border-radius:calc(66px*var(--k));padding:calc(12px*var(--k));background:linear-gradient(#05070D,#05070D) content-box,linear-gradient(90deg,#76716A 0%,#F4EEE2 3%,#B4AEA3 6.5%,#5D5953 12%,#8E8981 50%,#5D5953 88%,#B4AEA3 94%,#F4EEE2 97%,#6F6A63 100%);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.55),inset 0 0 0 calc(4px*var(--k)) rgba(0,0,0,0),0 2px 5px rgba(8,14,28,.4),0 26px 44px -14px rgba(8,14,28,.62),0 60px 80px -30px rgba(4,8,18,.8);will-change:transform}
-.ha .mob .tq::before,.ha .mob .tq::after{content:'';position:absolute;z-index:-1;width:calc(5px*var(--k));border-radius:2px;background:linear-gradient(180deg,#6B665F,#D8D1C4 12%,#A39D92 88%,#6B665F)}
-.ha .mob .tq::before{left:calc(-3px*var(--k));top:20%;height:7.4%;box-shadow:0 calc(78px*var(--k)) 0 #A39D92}
-.ha .mob .tq::after{right:calc(-3px*var(--k));top:25%;height:12%}
-.ha .mob .te{position:absolute;inset:calc(4.5px*var(--k));border-radius:calc(61.5px*var(--k));background:#04060B}
-.ha .mob .tv{position:absolute;inset:calc(8px*var(--k));border-radius:calc(53px*var(--k));overflow:hidden;background:#111B33;isolation:isolate}
+.ha .mob .tq{position:absolute;inset:0;border-radius:calc(78px*var(--k));background:linear-gradient(180deg,rgba(255,255,255,.2) 0,rgba(255,255,255,0) 5%,rgba(255,255,255,0) 95%,rgba(255,255,255,.12) 100%),linear-gradient(90deg,#3E4A69 0%,#A9B6D2 1%,#55638A 2.2%,#2C3754 4%,#38446A 50%,#2C3754 96%,#55638A 97.8%,#A9B6D2 99%,#3E4A69 100%);box-shadow:inset 0 0 0 .6px rgba(196,210,240,.5),0 2px 5px rgba(8,14,28,.4),0 26px 44px -14px rgba(8,14,28,.62),0 60px 80px -30px rgba(4,8,18,.8);will-change:transform}
+.ha .mob .bo{position:absolute;z-index:-1;left:calc(-2.6px*var(--k));width:calc(6px*var(--k));border-radius:calc(2px*var(--k));background:linear-gradient(90deg,#8D9BBC,#3A4668 60%);box-shadow:0 0 0 .4px rgba(8,12,24,.5)}
+.ha .mob .bo:nth-of-type(1){top:20.4%;height:3.9%}.ha .mob .bo:nth-of-type(2){top:27.6%;height:7%}.ha .mob .bo:nth-of-type(3){top:36.4%;height:7%}
+.ha .mob .bo:nth-of-type(n+4){left:auto;right:calc(-2.6px*var(--k));transform:scaleX(-1)}.ha .mob .bo:nth-of-type(4){top:30%;height:11.4%}.ha .mob .bo:nth-of-type(5){top:57.6%;height:9.2%;right:calc(-1.2px*var(--k))}
+.ha .mob .te{position:absolute;inset:calc(6.4px*var(--k));border-radius:calc(71.6px*var(--k));background:#030407;box-shadow:0 0 0 .5px rgba(5,8,16,.9)}
+.ha .mob .tv{position:absolute;inset:calc(16px*var(--k));border-radius:calc(62px*var(--k));overflow:hidden;background:#111B33;isolation:isolate}
 .ha .mob .ec{position:absolute;inset:0;visibility:hidden;border-radius:inherit;overflow:hidden;transform:translateY(100%);transition:transform .8s var(--c),visibility 0s .8s}
 .ha .mob .ec[data-d="0"]{visibility:visible;transform:none;transition-delay:0s}
 .ha .mob .ec[data-d="-1"]{transform:translateY(-22%) scale(.94)}
@@ -1107,6 +1108,19 @@ html.scene .ha .nkey{border:1px solid #F3DDA4;background:radial-gradient(circle 
 .ha .mob .fixe .ec .fin{animation:mfin 7s ease-in-out infinite}
 @keyframes mfin{0%,42%{opacity:0}50%,92%{opacity:1}100%{opacity:0}}
 .ha .mob .rf{position:absolute;z-index:4;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(118deg,rgba(255,255,255,.13) 0,rgba(255,255,255,.04) 24%,rgba(255,255,255,0) 24.4%)}
+/* barre d'état : heure, réseau, wifi, batterie ; l'encre suit la photo derrière elle, comme sur un vrai iPhone */
+.ha .mob .ec .be{inset:0 0 auto;height:calc(62px*var(--k));color:#FBF8F1;transition:color .3s}
+.ha .mob .be b{position:absolute;left:calc(24px*var(--k));width:calc(104px*var(--k));top:calc(21px*var(--k));text-align:center;font:600 calc(17px*var(--k))/calc(23px*var(--k)) -apple-system,BlinkMacSystemFont,'SF Pro Text',Geist,system-ui,sans-serif;letter-spacing:-.01em}
+.ha .mob .be svg{position:absolute;right:calc(33px*var(--k));top:calc(25.5px*var(--k));width:calc(78px*var(--k));height:calc(14px*var(--k));overflow:visible}
+.ha .mob .be.n,.ha .mob .b .be.x{color:#121B31}
+.ha .mob .be::before{content:'';position:absolute;inset:0;opacity:0;background:radial-gradient(ellipse 17% 34% at 18.8% 53%,rgba(243,246,251,.92) 30%,rgba(243,246,251,0) 100%),radial-gradient(ellipse 20% 34% at 82% 53%,rgba(243,246,251,.6),rgba(243,246,251,0));transition:opacity .3s}
+.ha .mob .be.n::before,.ha .mob .b .be.x::before{opacity:1}
+.ha .mob .fixe .be.x{animation:mbe 7s ease-in-out infinite}
+.ha .mob .fixe .be.x::before{animation:mfin 7s ease-in-out infinite}
+@keyframes mbe{0%,42%{color:#FBF8F1}50%,92%{color:#121B31}100%{color:#FBF8F1}}
+.ha .mob .il{position:absolute;z-index:5;left:50%;top:calc(14px*var(--k));width:calc(125px*var(--k));height:calc(37px*var(--k));margin-left:calc(-62.5px*var(--k));border-radius:calc(19px*var(--k));background:#000}
+.ha .mob .il::after{content:'';position:absolute;right:calc(11px*var(--k));top:50%;width:calc(15px*var(--k));height:calc(15px*var(--k));margin-top:calc(-7.5px*var(--k));border-radius:50%;background:radial-gradient(circle at 36% 32%,rgba(170,196,255,.95) 0,rgba(80,112,196,.6) 12%,rgba(24,34,74,.9) 30%,#0A0E1E 56%,#161A26 72%,#05060A 100%)}
+.ha .mob .in{position:absolute;z-index:5;left:50%;bottom:calc(8px*var(--k));width:calc(139px*var(--k));height:calc(5px*var(--k));margin-left:calc(-69.5px*var(--k));border-radius:9px;background:rgba(251,248,241,.8)}
 .ha .mob .tb{position:absolute;z-index:4;left:var(--mx);right:var(--mx);bottom:calc(env(safe-area-inset-bottom) + 14px);height:101px}
 .ha .mob .tk{display:flex;justify-content:space-between;align-items:baseline;margin:0;font-size:13px;line-height:20px;color:#B9BFCA}
 .ha .mob .tk>span:first-child{font-family:'Bodoni Moda',Didot,Georgia,serif;font-size:17px;letter-spacing:-.005em;color:#EFEBE3}
@@ -1544,7 +1558,7 @@ html.scene.pied .ha .mob .ix h2{opacity:0}
     <section class="track" data-track="travaux" data-n="6">
       <div class="st stv" data-live>
         <div class="fd" aria-hidden="true"><img data-i="0" src="i/travaux-1.webp" alt=""><img data-i="1" src="i/travaux-2.webp" alt=""><img data-i="2" src="i/travaux-3.webp" alt=""><img data-i="3" src="i/travaux-4.webp" alt=""><img data-i="4" src="i/travaux-5.webp" alt=""><img data-i="5" src="i/travaux-6.webp" alt=""></div>
-        <div class="tel"><div class="tq"><div class="te"></div><div class="tv" role="img" aria-label="{{ t.phoneLabel }}"><sc-for list="{{ vus }}" as="c" hint-placeholder-count="6"><div class="ec" data-i="{{ c.i }}" data-live><img src="{{ c.deb }}" alt=""><img class="fin" data-src="{{ c.fin }}" alt=""><video data-v="{{ c.v }}" data-mi="{{ c.mi }}" data-live muted playsinline preload="none" tabindex="-1" aria-hidden="true"></video></div></sc-for><span class="rf"></span></div></div></div>
+        <div class="tel"><div class="tq"><i class="bo"></i><i class="bo"></i><i class="bo"></i><i class="bo"></i><i class="bo"></i><div class="te"></div><div class="tv" role="img" aria-label="{{ t.phoneLabel }}"><sc-for list="{{ vus }}" as="c" hint-placeholder-count="6"><div class="ec" data-i="{{ c.i }}" data-live><img src="{{ c.deb }}" alt=""><img class="fin" data-src="{{ c.fin }}" alt=""><video data-v="{{ c.v }}" data-mi="{{ c.mi }}" data-live muted playsinline preload="none" tabindex="-1" aria-hidden="true"></video><div class="{{ c.be }}"><b>{{ c.h }}</b><svg viewBox="0 0 78 14" fill="currentColor"><rect x="0" y="8.6" width="3.3" height="4.4" rx="1"/><rect x="5.2" y="6.3" width="3.3" height="6.7" rx="1"/><rect x="10.4" y="3.6" width="3.3" height="9.4" rx="1"/><rect x="15.6" y=".8" width="3.3" height="12.2" rx="1"/><path d="M34.2 13.1l2.5-2.6a3.7 3.7 0 0 0-5 0z"/><g fill="none" stroke="currentColor" stroke-width="2.05" stroke-linecap="butt"><path d="M29.4 8.2a7 7 0 0 1 9.6 0"/><path d="M26.4 5.1a11.3 11.3 0 0 1 15.6 0"/></g><rect x="49.5" y=".9" width="24.4" height="12.2" rx="3.9" fill="none" stroke="currentColor" stroke-opacity=".42"/><rect x="51.3" y="2.7" width="20.8" height="8.6" rx="2.4"/><path d="M75.4 4.9v4.3c.9-.35 1.5-1.2 1.5-2.15s-.6-1.8-1.5-2.15z" fill-opacity=".5"/></svg></div></div></sc-for><span class="rf"></span><span class="il"></span><span class="in"></span></div></div></div>
         <div class="tb"><p class="tk"><span>{{ t.wTitleA }}<em>{{ t.wTitleEm }}</em></span><span class="cp"><sc-for list="{{ vus }}" as="c" hint-placeholder-count="6"><b data-i="{{ c.i }}">{{ c.cpt }}</b></sc-for></span></p><div class="sg" aria-hidden="true"><i data-live></i><i data-live></i><i data-live></i><i data-live></i><i data-live></i><i data-live></i><i data-live></i><i data-live></i><i data-live></i><i data-live></i><i data-live></i><i data-live></i></div><div class="tw"><sc-for list="{{ vus }}" as="c" hint-placeholder-count="6"><h2 data-i="{{ c.i }}" data-live><span>{{ c.a }}</span><em class="gtxt">{{ c.b }}</em></h2></sc-for></div></div>
       </div>
     </section>
@@ -1664,7 +1678,7 @@ html.scene.pied .ha .mob .ix h2{opacity:0}
 </template>
 <div id="__root"></div>
 <script src="js/morphdom.min.js"></script>
-<script src="js/defilement.js?v=5"></script>
+<script src="js/defilement.js?v=6"></script>
 <script>/* Petit moteur de rendu pour la maquette : gabarit {{ }}, <sc-for>, <sc-if>,
    etat (setState) et mise a jour du DOM par difference (morphdom), sans tout reconstruire. */
 (function () {
@@ -1808,7 +1822,7 @@ class Component extends DCLogic {
     const N = ' ';
     this._d = {
       fr: {
-        mPrec: 'Étape précédente', mSuiv: 'Étape suivante', mEng: 'Engagements', sur: 'sur', VUS: [['Ouvrir votre journée,', 'traquer chaque euro.', 'jour', 4.9], ['Relancer sans relâche,', 'dompter la boîte mail.', 'syndic', 2.8], ['Tenir votre agenda,', 'ne rien laisser expirer.', 'voyage', 4.6], ['Préparer vos paiements,', 'veiller sur vos biens.', 'revue', 5.6], ['Garder votre secret,', 'retrouver chaque papier.', 'coffre', 1.7], ['Faire tourner la maison,', 'déjouer les fraudes.', 'pense', 4.7]], navLabel: 'Sections', menuOpen: 'Ouvrir le menu', menuClose: 'Fermer le menu', langLabel: 'Langue', footLabel: 'Informations', phoneLabel: 'L’application d’Hercule',
+        mPrec: 'Étape précédente', mSuiv: 'Étape suivante', mEng: 'Engagements', sur: 'sur', VUS: [['Ouvrir votre journée,', 'traquer chaque euro.', 'jour', 4.9, 'be', '9:10'], ['Relancer sans relâche,', 'dompter la boîte mail.', 'syndic', 2.8, 'be n', '9:12'], ['Tenir votre agenda,', 'ne rien laisser expirer.', 'voyage', 4.6, 'be x', '9:14'], ['Préparer vos paiements,', 'veiller sur vos biens.', 'revue', 5.6, 'be', '9:16'], ['Garder votre secret,', 'retrouver chaque papier.', 'coffre', 1.7, 'be', '9:18'], ['Faire tourner la maison,', 'déjouer les fraudes.', 'pense', 4.7, 'be', '9:21']], navLabel: 'Sections', menuOpen: 'Ouvrir le menu', menuClose: 'Fermer le menu', langLabel: 'Langue', footLabel: 'Informations', phoneLabel: 'L’application d’Hercule',
         nav1: 'Ce qu’il fait', nav2: 'Sécurité', nav3: 'Adhésion', cta: 'Demander une invitation', cta2: 'Le voir travailler',
         h1a: 'Hercule,', h1b: 'le chef de cabinet' + N, ia: 'IA', h1d: '', h1c: 'des grandes familles.',
         sub: 'Il lit vos mails, vos relevés et vos papiers, relance ce qui traîne et prépare chaque décision. Vous fixez les limites' + N + '; il ne les franchit jamais.',
@@ -1914,7 +1928,7 @@ class Component extends DCLogic {
         copy: 'MrHercule · Hébergé en Europe · © 2026'
       },
       en: {
-        mPrec: 'Previous step', mSuiv: 'Next step', mEng: 'Commitments', sur: 'of', VUS: [['Opening your day,', 'tracking every euro.', 'jour', 4.9], ['Chasing until they reply,', 'taming your inbox.', 'syndic', 2.8], ['Keeping your diary,', 'letting nothing expire.', 'voyage', 4.6], ['Preparing payments,', 'watching your homes.', 'revue', 5.6], ['Keeping your secrets,', 'finding every paper.', 'coffre', 1.7], ['Running the household,', 'stopping fraud.', 'pense', 4.7]], navLabel: 'Sections', menuOpen: 'Open the menu', menuClose: 'Close the menu', langLabel: 'Language', footLabel: 'Information', phoneLabel: 'Hercule’s app',
+        mPrec: 'Previous step', mSuiv: 'Next step', mEng: 'Commitments', sur: 'of', VUS: [['Opening your day,', 'tracking every euro.', 'jour', 4.9, 'be', '9:10'], ['Chasing until they reply,', 'taming your inbox.', 'syndic', 2.8, 'be n', '9:12'], ['Keeping your diary,', 'letting nothing expire.', 'voyage', 4.6, 'be x', '9:14'], ['Preparing payments,', 'watching your homes.', 'revue', 5.6, 'be', '9:16'], ['Keeping your secrets,', 'finding every paper.', 'coffre', 1.7, 'be', '9:18'], ['Running the household,', 'stopping fraud.', 'pense', 4.7, 'be', '9:21']], navLabel: 'Sections', menuOpen: 'Open the menu', menuClose: 'Close the menu', langLabel: 'Language', footLabel: 'Information', phoneLabel: 'Hercule’s app',
         nav1: 'What he does', nav2: 'Security', nav3: 'Membership', cta: 'Request an invitation', cta2: 'See him at work',
         h1a: 'Hercule,', h1b: 'the' + N, ia: 'AI', h1d: ' chief of staff', h1c: 'to great families.',
         sub: 'He reads your email, your statements and your papers, chases what lingers and prepares every decision. You set the limits; he never oversteps them.',
@@ -2020,7 +2034,7 @@ class Component extends DCLogic {
         copy: 'MrHercule · Hosted in Europe · © 2026'
       },
       it: {
-        mPrec: 'Passo precedente', mSuiv: 'Passo successivo', mEng: 'Impegni', sur: 'di', VUS: [['Aprire la sua giornata,', 'seguire ogni euro.', 'jour', 4.9], ['Sollecitare sempre,', 'domare la posta.', 'syndic', 2.8], ['Tenere la sua agenda,', 'non far scadere nulla.', 'voyage', 4.6], ['Preparare i pagamenti,', 'vegliare sui suoi beni.', 'revue', 5.6], ['Custodire il segreto,', 'ritrovare ogni carta.', 'coffre', 1.7], ['Far girare la casa,', 'sventare le frodi.', 'pense', 4.7]], navLabel: 'Sezioni', menuOpen: 'Apri il menu', menuClose: 'Chiudi il menu', langLabel: 'Lingua', footLabel: 'Informazioni', phoneLabel: 'L’app di Hercule',
+        mPrec: 'Passo precedente', mSuiv: 'Passo successivo', mEng: 'Impegni', sur: 'di', VUS: [['Aprire la sua giornata,', 'seguire ogni euro.', 'jour', 4.9, 'be', '9:10'], ['Sollecitare sempre,', 'domare la posta.', 'syndic', 2.8, 'be n', '9:12'], ['Tenere la sua agenda,', 'non far scadere nulla.', 'voyage', 4.6, 'be x', '9:14'], ['Preparare i pagamenti,', 'vegliare sui suoi beni.', 'revue', 5.6, 'be', '9:16'], ['Custodire il segreto,', 'ritrovare ogni carta.', 'coffre', 1.7, 'be', '9:18'], ['Far girare la casa,', 'sventare le frodi.', 'pense', 4.7, 'be', '9:21']], navLabel: 'Sezioni', menuOpen: 'Apri il menu', menuClose: 'Chiudi il menu', langLabel: 'Lingua', footLabel: 'Informazioni', phoneLabel: 'L’app di Hercule',
         nav1: 'Cosa fa', nav2: 'Sicurezza', nav3: 'Adesione', cta: 'Richiedere un invito', cta2: 'Vederlo all’opera',
         h1a: 'Hercule,', h1b: 'il capo di gabinetto' + N, ia: 'IA', h1d: '', h1c: 'delle grandi famiglie.',
         sub: 'Legge le sue e-mail, i suoi estratti conto e le sue carte, sollecita ciò che ristagna e prepara ogni decisione. Lei fissa i limiti; lui non li oltrepassa mai.',
@@ -2771,7 +2785,7 @@ class Component extends DCLogic {
     }
     const mc = {};
     t.CINE.forEach((c, k) => { mc['t' + k] = c[0]; mc['l' + k] = c[1]; });
-    const vus = t.VUS.map((v, k) => ({ i: k, a: v[0], b: v[1], cpt: (2 * k + 1) + '-' + (2 * k + 2) + ' ' + t.sur + ' 12', v: v[2] + '-' + lang, mi: v[3], deb: 'v/' + v[2] + '-' + lang + '.webp', fin: 'v/' + v[2] + '-' + lang + '-fin.webp' }));
+    const vus = t.VUS.map((v, k) => ({ i: k, a: v[0], b: v[1], cpt: (2 * k + 1) + '-' + (2 * k + 2) + ' ' + t.sur + ' 12', be: v[4], h: v[5], v: v[2] + '-' + lang, mi: v[3], deb: 'v/' + v[2] + '-' + lang + '.webp', fin: 'v/' + v[2] + '-' + lang + '-fin.webp' }));
     const ctexts = t.CINE.map((c, i) => ({
       show: i === cine || i === cprev, cls: i === cine ? 'tin' : 'tout',
       num: '0' + (i + 1), tag: c[2], line: c[1],

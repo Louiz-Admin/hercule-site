@@ -71,7 +71,7 @@ class Defilement {
     const st = this.ecrans.find((t) => t.nom === 'travaux').st;
     const haut = st.querySelector('.tel').offsetTop;
     const bas = st.querySelector('.tb').offsetTop;
-    const k = Math.max(.3, Math.min(.86, (bas - haut - 12) / 868, (this.W - 84) / 414));
+    const k = Math.max(.3, Math.min(.86, (bas - haut - 12) / 906, (this.W - 72) / 434));
     this.ecrans.find((t) => t.nom === 'travaux').st.style.setProperty('--k', k.toFixed(4));
   }
 
@@ -192,7 +192,7 @@ class Defilement {
   }
 
   charger(v) {
-    const u = 'v/' + v.dataset.v + '.mp4?v=5';
+    const u = 'v/' + v.dataset.v + '.mp4?v=6';
     if (v.getAttribute('src') === u) return;
     v.muted = true;
     v.preload = 'auto';
@@ -261,6 +261,7 @@ class Defilement {
     });
     const h = this.tit || (this.tit = this.mob.querySelectorAll('.tw h2'));
     h[k].classList.toggle('b', plein || x >= mi);
+    v.parentNode.classList.toggle('b', !plein && x >= mi && v.parentNode.classList.contains('joue'));
   }
 
   // après un changement de langue, les écrans suivent
