@@ -3,7 +3,7 @@
   'use strict';
   // clip, début, fin (secondes), dans l'ordre des douze travaux
   const PASSAGES = [
-    ['jour', 0, 4.86], ['syndic', 3.3, 7.9], ['voyage', 0, 4.5], ['syndic', 0, 3.4],
+    ['jour', 0, 4.86], ['syndic', 3.3, 9.3], ['voyage', 0, 4.5], ['syndic', 0, 3.4],
     ['jour', 4.9, 8.3], ['revue', 0, 4.4], ['coffre', 7.8, 10.9], ['voyage', 4.65, 8.5],
     ['revue', 7.7, 9.5], ['pense', 0, 4.88], ['coffre', 0, 6.2], ['pense', 5.04, 9.5]
   ];
@@ -45,7 +45,7 @@
     }
 
     charger(v, i, lg) {
-      const u = 'v/' + PASSAGES[i][0] + '-' + lg + '.mp4?v=12';
+      const u = 'v/' + PASSAGES[i][0] + '-' + lg + '.mp4?v=13';
       if (v.getAttribute('src') !== u) { v.muted = true; v.preload = 'auto'; v.src = u; }
     }
 
@@ -58,7 +58,7 @@
     figer(i, lg) {
       const [nom, bout] = FIXES[i].split('-');
       this.videos.forEach((v) => { v.pause(); v.classList.remove('on'); });
-      this.image.src = 'v/' + nom + '-' + lg + (bout ? '-fin' : '') + '.webp?v=12';
+      this.image.src = 'v/' + nom + '-' + lg + (bout ? '-fin' : '') + '.webp?v=13';
       this.etat(i);
     }
 
