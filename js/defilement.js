@@ -192,7 +192,7 @@ class Defilement {
   }
 
   charger(v) {
-    const u = 'v/' + v.dataset.v + '.mp4?v=11';
+    const u = 'v/' + v.dataset.v + '.mp4?v=12';
     if (v.getAttribute('src') === u) return;
     v.muted = true;
     v.preload = 'auto';

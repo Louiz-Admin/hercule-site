@@ -45,7 +45,7 @@
     }
 
     charger(v, i, lg) {
-      const u = 'v/' + PASSAGES[i][0] + '-' + lg + '.mp4?v=11';
+      const u = 'v/' + PASSAGES[i][0] + '-' + lg + '.mp4?v=12';
       if (v.getAttribute('src') !== u) { v.muted = true; v.preload = 'auto'; v.src = u; }
     }
 
@@ -58,7 +58,7 @@
     figer(i, lg) {
       const [nom, bout] = FIXES[i].split('-');
       this.videos.forEach((v) => { v.pause(); v.classList.remove('on'); });
-      this.image.src = 'v/' + nom + '-' + lg + (bout ? '-fin' : '') + '.webp?v=11';
+      this.image.src = 'v/' + nom + '-' + lg + (bout ? '-fin' : '') + '.webp?v=12';
       this.etat(i);
     }
 
