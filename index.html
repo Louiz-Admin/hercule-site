@@ -1340,6 +1340,48 @@ opacity:0;visibility:hidden;transition:-webkit-clip-path .32s cubic-bezier(.5,0,
 @media (max-width:345px){.ha .mmd{width:52px;height:52px}.ha .mgr{gap:12px 0}}
 @media (max-width:820px) and (max-height:380px){.ha .mpan{padding-top:14px}.ha .mgr{grid-template-columns:repeat(6,1fr)}.ha .mpan{max-width:640px}}
 @media (max-width:820px) and (prefers-reduced-motion:reduce){.ha .mpan,.ha .mpan *,.ha .mmveil{transition-duration:.01s!important;transition-delay:0s!important}}
+
+/* ===== Contact (le Maître, 24/12, 19 h 17 : « dans le menu, il manque le contact »).
+   Téléphone : au pied du panneau de verre, à droite des langues. Ordinateur : en-tête et pied de page.
+   La fenêtre reprend celle de l'invitation ; Hercule y bouge et regarde celui qui lui écrit. ===== */
+.ha .mbas,.ha .mct{display:none}
+.ha .navct,.ha .footct{padding:0;border:0;background:none;font:inherit;color:#C9CDD4;cursor:pointer}
+.ha .navct:hover{color:#F2D696}
+.ha .footct{min-height:44px;color:#B7BCC5}
+.ha .mwrap.ct .mhero{height:236px;background:#0F1421}
+.ha .mwrap.ct .mhero img,.ha .mwrap.ct .mhero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;transform:none;animation:none}
+.ha .mwrap.ct .mhshade{background:linear-gradient(180deg,rgba(15,22,40,0) 66%,rgba(15,22,40,.7) 90%,#121B31 100%)}
+.ha .mwrap.ct .mbody{padding-top:8px}
+.ha .mwrap.ct .mbody .mtext{max-height:none;text-wrap:balance}
+.ha .mct2 textarea{display:block;width:100%;height:76px;padding:6px 0;border:0;border-radius:0;outline:0;resize:none;background:transparent;color:#EFEBE3;font:400 17px/1.45 Geist,'Helvetica Neue',Arial,sans-serif;-webkit-appearance:none}
+.ha .mct2 .ifield label{font-size:11.5px;letter-spacing:.1em;color:#AEB6C6}
+.ha .mct2 .mgo svg{width:17px;height:17px}
+.ha .mctl{display:flex;align-items:center;gap:16px;margin-top:16px}
+.ha .mctl .mgo{flex:none;margin:0}
+.ha .mctl .ierr{margin:0;font-size:14px;line-height:1.35}
+@media (max-width:820px){
+.ha .mbas{position:relative;display:flex;align-items:center;justify-content:space-between;margin:15px 0 0;padding:9px 6px 7px 8px}
+.ha .mbas::before{content:'';position:absolute;left:14px;right:14px;top:0;height:1px;background:linear-gradient(90deg,rgba(226,194,127,.08),rgba(226,194,127,.5) 50%,rgba(226,194,127,.08))}
+.ha .mbas .mpl{display:flex;margin:0;position:static}
+.ha .mbas .mpl::before{display:none}
+.ha .mbas .mpl button{width:50px;height:48px;font-size:15px;letter-spacing:.03em}
+.ha .mbas .mpl button.on::after{width:40px;margin-left:-20px;top:auto;bottom:6px}
+.ha .mct{position:relative;display:inline-flex;align-items:center;gap:11px;height:48px;padding:0 20px 0 5px;border:1px solid rgba(242,214,150,.62);border-radius:999px;color:#F6F1E6;background:linear-gradient(160deg,#2F4274,#16223F);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 12px 22px -12px rgba(0,0,0,.8);font:600 15px/1 Geist,'Helvetica Neue',Arial,sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent;opacity:0;transform:translateY(12px);transition:opacity .12s,transform .2s}
+.ha .mpan.open .mct{opacity:1;transform:none;transition:opacity .36s .3s,transform .56s cubic-bezier(.2,1.15,.3,1) .28s}
+.ha .mpan.open .mct:active{transform:scale(.96);transition:transform .15s}
+.ha .mctc{display:grid;place-items:center;width:37px;height:37px;border-radius:50%;color:#6B4C14;background:radial-gradient(circle at 36% 26%,#FFF9E6,#EBCF8F 48%,#C49A4E 100%);box-shadow:inset 0 1px 1px rgba(255,255,255,.9),0 4px 10px -4px rgba(0,0,0,.6)}
+.ha .mct:focus-visible{outline:2px solid #F2D696;outline-offset:3px}
+.ha .mwrap.ct .mhero{height:206px}
+.ha .mwrap.ct .mtitle{margin-top:4px;font-size:clamp(19px,6.05vw,27px);white-space:nowrap}
+.ha .mwrap.ct .mbody .mtext{margin-top:8px}
+.ha .mwrap.ct .mhero img,.ha .mwrap.ct .mhero video{object-position:50% 23%}
+.ha .mct2 textarea{height:56px;padding:3px 0}
+.ha .mct2 .ifield{padding:8px 0 3px}
+.ha .mct2 .ifield input{height:34px}
+}
+@media (max-width:820px) and (max-height:680px){.ha .mwrap.ct .mhero{height:184px}.ha .mwrap.ct .mbody{padding-bottom:18px}}
+@media (min-width:560px) and (max-width:820px){.ha .mwrap.ct .mhero{height:244px}}
+@media (max-width:345px){.ha .mbas .mpl button{width:42px}.ha .mct{padding-right:15px;gap:9px}}
 </style>
 </head>
 <body>
@@ -1362,6 +1404,7 @@ opacity:0;visibility:hidden;transition:-webkit-clip-path .32s cubic-bezier(.5,0,
       <a href="#travaux" style="color: #C9CDD4">{{ t.nav1 }}</a>
       <a href="#securite" style="color: #C9CDD4">{{ t.nav2 }}</a>
       <a href="#adhesion" style="color: #C9CDD4">{{ t.nav3 }}</a>
+      <button type="button" class="navct" onClick="{{ inv.openCt }}">{{ t.cMenu }}</button>
     </nav>
     <div style="display: flex; align-items: center; gap: 14px">
       <div class="langsd" role="group" aria-label="{{ t.langLabel }}" style="display: flex; gap: 2px">
@@ -1376,7 +1419,7 @@ opacity:0;visibility:hidden;transition:-webkit-clip-path .32s cubic-bezier(.5,0,
   </header>
   <nav class="mpan {{ mnav.cls }}" aria-label="{{ t.navLabel }}" aria-hidden="{{ mnav.hidden }}">
     <div class="mgr"><button type="button" class="mla" data-vers="travaux" style="--i: 0" onClick="{{ mnav.v0 }}"><span class="mmd" aria-hidden="true"><img src="i/med-1.webp" alt="" width="58" height="58" decoding="sync"></span><span class="mln">{{ t.wTitleEm }}</span></button><button type="button" class="mla" data-vers="engagements" style="--i: 1" onClick="{{ mnav.v2 }}"><span class="mmd" aria-hidden="true"><img src="i/med-2.webp" alt="" width="58" height="58" decoding="sync"></span><span class="mln">{{ t.mEng }}</span></button><button type="button" class="mla" data-vers="route" style="--i: 2" onClick="{{ mnav.v3 }}"><span class="mmd" aria-hidden="true"><img src="i/med-3.webp" alt="" width="58" height="58" decoding="sync"></span><span class="mln">{{ t.pEyebrow }}</span></button><button type="button" class="mla" data-vers="formules" style="--i: 3" onClick="{{ mnav.v4 }}"><span class="mmd" aria-hidden="true"><img src="i/med-4.webp" alt="" width="58" height="58" decoding="sync"></span><span class="mln">{{ t.formLabel }}</span></button><button type="button" class="mla" data-vers="cadran" style="--i: 4" onClick="{{ mnav.v1 }}"><span class="mmd" aria-hidden="true"><img src="i/med-5.webp" alt="" width="58" height="58" decoding="sync"></span><span class="mln">{{ t.nav2 }}</span></button><button type="button" class="mla inv" data-vers="" style="--i: 5" onClick="{{ mnav.invite }}"><span class="mmd" aria-hidden="true"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="7.5" cy="15.5" r="3.5"/><path d="m10 13 8-8"/><path d="m16 7 2 2"/><path d="m14 9 2 2"/></svg></span><span class="mln">{{ t.mInv }}</span></button></div>
-    <div class="mpl" role="group" aria-label="{{ t.langLabel }}"><sc-for list="{{ langs }}" as="l" hint-placeholder-count="3"><button type="button" class="{{ l.cls }}" onClick="{{ l.pick }}" aria-pressed="{{ l.on }}">{{ l.name }}</button></sc-for></div>
+    <div class="mbas"><div class="mpl" role="group" aria-label="{{ t.langLabel }}"><sc-for list="{{ langs }}" as="l" hint-placeholder-count="3"><button type="button" class="{{ l.cls }}" onClick="{{ l.pick }}" aria-pressed="{{ l.on }}" aria-label="{{ l.name }}">{{ l.code }}</button></sc-for></div><button type="button" class="mct" onClick="{{ mnav.ecrire }}"><span class="mctc" aria-hidden="true"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.6 7 8.4 6.4L20.4 7"/></svg></span>{{ t.cMenu }}</button></div>
   </nav>
   <button type="button" class="mmveil" tabindex="-1" aria-label="{{ t.menuClose }}" onClick="{{ mnav.close }}"></button>
 
@@ -1687,6 +1730,7 @@ opacity:0;visibility:hidden;transition:-webkit-clip-path .32s cubic-bezier(.5,0,
         <a href="#haut" style="min-height: 44px; display: inline-flex; align-items: center; color: #B7BCC5">{{ t.legal }}</a>
         <a href="#haut" style="min-height: 44px; display: inline-flex; align-items: center; color: #B7BCC5">{{ t.privacy }}</a>
         <a href="#securite" style="min-height: 44px; display: inline-flex; align-items: center; color: #B7BCC5">{{ t.commit }}</a>
+        <button type="button" class="footct" onClick="{{ inv.openCt }}">{{ t.cMenu }}</button>
       </nav>
       <p style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: .04em; color: #8A909B">{{ t.copy }}</p>
     </div>
@@ -1698,6 +1742,25 @@ opacity:0;visibility:hidden;transition:-webkit-clip-path .32s cubic-bezier(.5,0,
       <div class="mframe">
         <div class="mcard">
           <button type="button" class="mclose" onClick="{{ inv.close }}" aria-label="{{ t.close }}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+          <sc-if value="{{ inv.ct }}" hint-placeholder-val="{{ false }}">
+          <div class="mhero"><img src="i/hercule-bureau.webp" alt="{{ t.alt }}"><video id="ct-video" src="v/hercule-accueil.mp4?v=12" muted autoplay loop playsinline tabindex="-1" aria-hidden="true"></video><span class="mhshade" aria-hidden="true"></span></div>
+          <div class="mbody mct2">
+            <h2 id="inv-title" class="mtitle">{{ t.cT1 }}<em class="gtxt">{{ t.cT2 }}</em></h2>
+            <sc-if value="{{ inv.ctA }}" hint-placeholder-val="{{ true }}">
+              <p class="mtext">{{ t.cText }}</p>
+              <div class="mform">
+                <div class="ifield"><label for="ct-msg">{{ t.cMsg }}</label><textarea id="ct-msg" rows="2" maxlength="1500"></textarea></div>
+                <div class="ifield"><label for="ct-name">{{ t.fName }}</label><input id="ct-name" type="text" autocomplete="name"></div>
+                <div class="ifield"><label for="ct-contact">{{ t.fContact }}</label><input id="ct-contact" type="text" autocomplete="email"></div>
+                <div class="mctl"><button type="button" class="btn gold mgo" onClick="{{ inv.ctSend }}"><span class="bkey" aria-hidden="true"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.6 7 8.4 6.4L20.4 7"/></svg></span>{{ t.cSend }}</button><sc-if value="{{ inv.ctErr }}" hint-placeholder-val="{{ false }}"><p role="alert" class="ierr">{{ t.cMissing }}</p></sc-if></div>
+              </div>
+            </sc-if>
+            <sc-if value="{{ inv.ctOk }}" hint-placeholder-val="{{ false }}">
+              <p role="status" class="mok"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><span>{{ t.cSent }}</span></p>
+            </sc-if>
+          </div>
+          </sc-if>
+          <sc-if value="{{ inv.pasCt }}" hint-placeholder-val="{{ true }}">
           <div class="mhero"><img src="i/cartes-2.webp" alt="{{ t.cardAlt }}"><span class="mhshade" aria-hidden="true"></span></div>
           <div class="mbody">
             <p class="meyebrow">{{ t.iEyebrow }}</p>
@@ -1732,6 +1795,7 @@ opacity:0;visibility:hidden;transition:-webkit-clip-path .32s cubic-bezier(.5,0,
             </div>
             </sc-if>
           </div>
+          </sc-if>
         </div>
       </div>
     </div>
@@ -2493,6 +2557,7 @@ class Component extends DCLogic {
     ['fr', 'en', 'it'].forEach((l) => Object.assign(this._d[l], ADD3[l]));
     const ADD4 = {
       fr: {
+        cMenu: 'Contact', cT1: 'Une question ? ', cT2: 'Écrivez-moi.', cText: 'Nous vous répondons en personne. Vos coordonnées ne servent qu’à cela.', cMsg: 'Votre message', cSend: 'Envoyer', cMissing: 'Il manque votre message, ou de quoi vous répondre.', cSent: 'Merci. Votre message est entre de bonnes mains : nous vous répondons en personne.',
         close: 'Fermer', mT1: 'Activer ', mT2: 'votre invitation',
         mText: 'Saisissez le code gravé au dos de la carte qu’un membre vous a remise, ou scannez son QR code avec votre téléphone.',
         noCode: 'Pas de code' + N + '? Faire une demande',
@@ -2506,6 +2571,7 @@ class Component extends DCLogic {
         PILL: [['Toute la journée', 'Toujours en service'], ['À la voix', 'Dans votre langue'], ['Vos limites', 'Il ne les franchit jamais'], ['Secret absolu', 'Coffre à votre seule clé']]
       },
       en: {
+        cMenu: 'Contact', cT1: 'A question? ', cT2: 'Write to me.', cText: 'We reply to you in person. Your details are used for nothing else.', cMsg: 'Your message', cSend: 'Send', cMissing: 'Your message is missing, or a way to reply to you.', cSent: 'Thank you. Your message is in good hands: we will reply to you in person.',
         close: 'Close', mT1: 'Activate ', mT2: 'your invitation',
         mText: 'Enter the code engraved on the back of the card a member gave you, or scan its QR code with your phone.',
         noCode: 'No code? Make a request',
@@ -2519,6 +2585,7 @@ class Component extends DCLogic {
         PILL: [['All day long', 'Always on duty'], ['By voice', 'In your language'], ['Your limits', 'He never crosses them'], ['Absolute secrecy', 'A vault only your key opens']]
       },
       it: {
+        cMenu: 'Contatti', cT1: 'Una domanda? ', cT2: 'Mi scriva.', cText: 'Le rispondiamo di persona. I suoi recapiti servono solo a questo.', cMsg: 'Il suo messaggio', cSend: 'Inviare', cMissing: 'Manca il suo messaggio, o un recapito per risponderle.', cSent: 'Grazie. Il suo messaggio è in buone mani: le risponderemo di persona.',
         close: 'Chiudi', mT1: 'Attivare ', mT2: 'il suo invito',
         mText: 'Inserisca il codice inciso sul retro della carta che un membro le ha dato, o scansioni il suo QR code con il telefono.',
         noCode: 'Nessun codice? Fare una richiesta',
@@ -2699,14 +2766,14 @@ class Component extends DCLogic {
     if (e) e.scrollIntoView();
   }
 
-  openInv(e, withReq) {
+  openInv(e, withReq, ct) {
     let top = 120;
     try {
       const root = document.querySelector('.ha');
       const rr = root.getBoundingClientRect();
       const vh = window.innerHeight || 900;
       const tgt = e && e.currentTarget && e.currentTarget.getBoundingClientRect ? e.currentTarget.getBoundingClientRect() : null;
-      const mh = withReq ? 760 : 600;
+      const mh = ct ? 800 : withReq ? 760 : 600;
       if (vh < 1500) top = -rr.top + Math.max(16, (vh - mh) / 2);
       else if (tgt) top = tgt.top - rr.top - 160;
       const maxTop = root.scrollHeight - 780;
@@ -2714,9 +2781,12 @@ class Component extends DCLogic {
     } catch (x) { top = 120; }
     if (this._mt) clearTimeout(this._mt);
     if (typeof document !== 'undefined') document.documentElement.classList.add('invopen');
-    this.setState({ inv: true, invOut: false, invReq: !!withReq, invTop: Math.round(top), refErr: false, reqErr: false, sent: false, reqSent: false });
+    this.setState({ inv: true, invCt: !!ct, ctOk: false, ctErr: false, invOut: false, invReq: !!withReq, invTop: Math.round(top), refErr: false, reqErr: false, sent: false, reqSent: false });
     setTimeout(() => {
-      const el = typeof document !== 'undefined' ? document.getElementById(withReq ? 'req-name' : 'inv-code') : null;
+      const film = ct && document.getElementById('ct-video');
+      if (film) { film.muted = true; const pr = film.play(); if (pr && pr.catch) pr.catch(() => {}); }
+      if (ct && this.guide()) return; // au téléphone, on voit d'abord Hercule : le clavier attend un toucher
+      const el = typeof document !== 'undefined' ? document.getElementById(ct ? 'ct-msg' : withReq ? 'req-name' : 'inv-code') : null;
       if (el && el.focus) { try { el.focus({ preventScroll: true }); } catch (x) { el.focus(); } }
     }, 160);
   }
@@ -2750,7 +2820,7 @@ class Component extends DCLogic {
     this.setState({ invOut: true });
     if (typeof document !== 'undefined') document.documentElement.classList.remove('invopen');
     if (this._mt) clearTimeout(this._mt);
-    this._mt = setTimeout(() => this.setState({ inv: false, invOut: false, invReq: false }), 300);
+    this._mt = setTimeout(() => this.setState({ inv: false, invOut: false, invReq: false, invCt: false }), 300);
   }
 
   goWork(i, manual) {
@@ -2919,7 +2989,7 @@ class Component extends DCLogic {
     return {
       vw: vw, rot: rot, st: st, pl: pl, js: js, jcap: jcap, forms2: forms2, fr: fr, rn: rn, lv2: lv2, lvm: lvm,
       mnav: { open: !!s.mnav, hidden: !s.mnav, cls: s.mnav ? 'open' : '', code: (lang || 'fr').toUpperCase(), toggle: () => this.setMenu(!(this.state || {}).mnav), close: () => this.setMenu(false),
-        v0: () => this.aller('travaux'), v1: () => this.aller('securite'), v2: () => this.aller('engagements'), v3: () => this.aller('route'), v4: () => this.aller('formules'), voir: () => this.def.go('travaux', 0), prec: () => this.def.pas(-1), suiv: () => this.def.pas(1), invite: (e) => { this.setMenu(false); this.openInv(e, false); } },
+        v0: () => this.aller('travaux'), v1: () => this.aller('securite'), v2: () => this.aller('engagements'), v3: () => this.aller('route'), v4: () => this.aller('formules'), voir: () => this.def.go('travaux', 0), prec: () => this.def.pas(-1), suiv: () => this.def.pas(1), invite: (e) => { this.setMenu(false); this.openInv(e, false); }, ecrire: (e) => { this.setMenu(false); this.openInv(e, false, true); } },
       t: t, langs: langs, works: works, worksL: works.slice(0, 6), worksR: works.slice(6), wside: sel < 6 ? 'wsl' : 'wsr',
       wfocus: wpop ? 'focus' : '', wsel: String(sel), wlang: lang, wheure: times[sel][0] + ':' + (times[sel][1] < 10 ? '0' : '') + times[sel][1], scenes: scenes, ticker: ticker,
       lims2: lims2, src: src, jt: jt, cv: cv, mc: mc, vus: vus, ctexts: ctexts, chaps: chaps,
@@ -2928,7 +2998,16 @@ class Component extends DCLogic {
       cineNext: () => this.goCine((cine + 1) % 8, true),
       sent: !!s.sent, notSent: !s.sent, codeOpen: !s.sent && !s.reqSent,
       inv: {
-        open: !!s.inv, cls: (s.invOut ? 'out' : '') + (s.invReq ? ' req' : ''), top: typeof s.invTop === 'number' ? s.invTop : 120,
+        open: !!s.inv, cls: (s.invOut ? 'out' : '') + (s.invReq ? ' req' : '') + (s.invCt ? ' ct' : ''),
+        ct: !!s.invCt, pasCt: !s.invCt, ctA: !s.ctOk, ctOk: !!s.ctOk, ctErr: !!s.ctErr, openCt: (e) => this.openInv(e, false, true),
+        ctSend: () => {
+          const v = (id) => String((document.getElementById(id) || {}).value || '').trim();
+          const msg = v('ct-msg'), qui = v('ct-contact');
+          if (!msg || !qui) { this.setState({ ctErr: true }); return; }
+          // le courrier du site ne connaît que « code » et « demande » : le message voyage dans une demande
+          __envoyer({ type: 'demande', nom: v('ct-name') || qui, contact: qui, ref: 'MESSAGE DE LA PAGE CONTACT : ' + msg, lang: (this.state || {}).lang });
+          this.setState({ ctOk: true, ctErr: false });
+        }, top: typeof s.invTop === 'number' ? s.invTop : 120,
         req: !!s.invReq, reqCls: s.invReq ? 'open' : '',
         openBtn: (e) => this.openInv(e, false), openReq: (e) => this.openInv(e, true), close: () => this.closeInv(),
         toggle: () => this.toggleReq(),
