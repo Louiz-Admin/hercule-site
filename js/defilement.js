@@ -56,6 +56,13 @@ class Defilement {
     this.mob.addEventListener('touchend', this.lacher, { passive: true });
     this.mob.addEventListener('touchcancel', this.lacher, { passive: true });
     this.mob.addEventListener('wheel', this.rouler, { passive: false });
+    // menu ouvert : glisser à côté le referme, sans faire bouger la page
+    const voile = document.querySelector('.mmveil');
+    voile.addEventListener('touchmove', (ev) => {
+      if (!this.on) return;
+      if (ev.cancelable) ev.preventDefault();
+      if (this.html.classList.contains('mpopen')) this.app.setMenu(false);
+    }, { passive: false });
   }
 
   // le téléphone des douze travaux tient toujours en entier au-dessus de son titre
