@@ -1706,8 +1706,8 @@ html.scene.pied .ha .mob .ix h2{opacity:0}
 </template>
 <div id="__root"></div>
 <script src="js/morphdom.min.js"></script>
-<script src="js/defilement.js?v=9"></script>
-<script src="js/telephone.js?v=3"></script>
+<script src="js/defilement.js?v=10"></script>
+<script src="js/telephone.js?v=4"></script>
 <script>/* Petit moteur de rendu pour la maquette : gabarit {{ }}, <sc-for>, <sc-if>,
    etat (setState) et mise a jour du DOM par difference (morphdom), sans tout reconstruire. */
 (function () {
@@ -2816,7 +2816,7 @@ class Component extends DCLogic {
     }
     const mc = {};
     t.CINE.forEach((c, k) => { mc['t' + k] = c[0]; mc['l' + k] = c[1]; });
-    const vus = t.VUS.map((v, k) => ({ i: k, a: v[0], b: v[1], cpt: (2 * k + 1) + '-' + (2 * k + 2) + ' ' + t.sur + ' 12', be: v[4], h: v[5], v: v[2] + '-' + lang, mi: v[3], o: v[6], deb: 'v/' + v[2] + '-' + lang + '.webp?v=9', fin: 'v/' + v[2] + '-' + lang + '-fin.webp?v=9' }));
+    const vus = t.VUS.map((v, k) => ({ i: k, a: v[0], b: v[1], cpt: (2 * k + 1) + '-' + (2 * k + 2) + ' ' + t.sur + ' 12', be: v[4], h: v[5], v: v[2] + '-' + lang, mi: v[3], o: v[6], deb: 'v/' + v[2] + '-' + lang + '.webp?v=10', fin: 'v/' + v[2] + '-' + lang + '-fin.webp?v=10' }));
     const ctexts = t.CINE.map((c, i) => ({
       show: i === cine || i === cprev, cls: i === cine ? 'tin' : 'tout',
       num: '0' + (i + 1), tag: c[2], line: c[1],
