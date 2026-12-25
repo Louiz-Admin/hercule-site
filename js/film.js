@@ -20,11 +20,20 @@
   };
   const html = document.documentElement;
   let f = null;
+  /* Plusieurs formats par film, du plus récent au plus répandu : on prend le premier que l'appareil dit lire sans effort,
+     le H.264 sinon. La question est posée d'avance et ne télécharge rien : le film doit partir dans le geste même. */
+  const FORMATS = { telephone: [], ordinateur: [] }, bons = { telephone: [], ordinateur: [] };
+  Object.keys(FORMATS).forEach((k) => FORMATS[k].forEach((x, i) => {
+    const mc = navigator.mediaCapabilities;
+    if (!mc || !mc.decodingInfo) return;
+    mc.decodingInfo({ type: 'file', video: { contentType: x.type, width: x.l, height: x.h, bitrate: x.debit, framerate: 60 } })
+      .then((d) => { if (d.supported && d.smooth && d.powerEfficient) bons[k][i] = x.nom; }).catch(() => {});
+  }));
 
   function ouvrir(bouton) {
     if (f) return;
     const l = T[html.lang] ? html.lang : 'fr', t = T[l];
-    const debout = innerHeight > innerWidth, nom = 'v/film-' + (debout ? 'telephone' : 'ordinateur');
+    const debout = innerHeight > innerWidth, sorte = debout ? 'telephone' : 'ordinateur', nom = 'v/film-' + sorte;
     const inv = [...document.querySelectorAll('.ha .hst .btn.gold, .ha .hctas .btn.gold')].find((b) => b.offsetParent !== null);
     const r = document.createElement('div');
     r.className = 'flm' + (debout ? ' vt' : ' lg');
@@ -47,7 +56,7 @@
     f = { r, v, bouton, pauses, dejaBloque, t };
 
     const mn = (s) => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
-    let garde = 0, tire = false, vu = 0;
+    let garde = 0, tire = false, vu = 0, suite = bons[sorte].filter(Boolean).concat('');
     const montrer = (tenir) => { r.classList.add('com'); clearTimeout(garde); if (!tenir) garde = setTimeout(() => { if (!v.paused && !tire && !r.contains(document.activeElement && document.activeElement.matches(':focus-visible') ? document.activeElement : null)) r.classList.remove('com'); }, 2600); };
     const etat = () => {
       r.classList.toggle('arret', v.paused); r.classList.toggle('fin', v.ended);
@@ -67,7 +76,8 @@
     ['waiting', 'loadstart'].forEach((e) => v.addEventListener(e, () => r.classList.add('attend')));
     ['playing', 'canplay', 'ended'].forEach((e) => v.addEventListener(e, () => r.classList.remove('attend')));
     v.addEventListener('playing', () => { if (v.currentTime < 1) r.classList.remove('com'); });
-    v.addEventListener('error', () => { r.classList.remove('attend'); r.classList.add('rate'); q('.ferr').textContent = t.rate; montrer(true); });
+    v.addEventListener('error', () => {
+      if (suite.length > 1) { suite.shift(); v.src = nom + suite[0] + '.mp4' + V; jouer(); return; } r.classList.remove('attend'); r.classList.add('rate'); q('.ferr').textContent = t.rate; montrer(true); });
     // sous-titres : le navigateur lit le fichier, la page les écrit à sa façon
     const piste = v.textTracks[0]; let st = l !== 'fr';
     const ecrire = () => { const c = st && piste.activeCues && piste.activeCues[0]; const p = q('.fst'); p.textContent = c ? c.text : ''; p.classList.toggle('la', !!c); };
@@ -100,7 +110,7 @@
       }
     });
     etat(); avance(); r.classList.add('attend');
-    v.src = nom + '.mp4' + V;
+    v.src = nom + suite[0] + '.mp4' + V;
     jouer(); // dans le geste même : c'est ce qui donne droit au son
     r.getBoundingClientRect(); r.classList.add('la');
     q('.fx').focus({ preventScroll: true });
