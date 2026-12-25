@@ -22,7 +22,12 @@
   let f = null;
   /* Plusieurs formats par film, du plus récent au plus répandu : on prend le premier que l'appareil dit lire sans effort,
      le H.264 sinon. La question est posée d'avance et ne télécharge rien : le film doit partir dans le geste même. */
-  const FORMATS = { telephone: [], ordinateur: [] }, bons = { telephone: [], ordinateur: [] };
+  const AV1 = 'video/mp4; codecs="av01.0.09M.10"', HEVC = 'video/mp4; codecs="hvc1.2.4.L123.90"';
+  const FORMATS = {
+    telephone: [{ nom: '.av1', type: AV1, l: 1080, h: 1920, debit: 1668775 }, { nom: '.hevc', type: HEVC, l: 1080, h: 1920, debit: 1687857 }],
+    ordinateur: [{ nom: '.av1', type: AV1, l: 1920, h: 1080, debit: 1536892 }, { nom: '.hevc', type: HEVC, l: 1920, h: 1080, debit: 1680981 }]
+  };
+  const bons = { telephone: [], ordinateur: [] };
   Object.keys(FORMATS).forEach((k) => FORMATS[k].forEach((x, i) => {
     const mc = navigator.mediaCapabilities;
     if (!mc || !mc.decodingInfo) return;
@@ -63,8 +68,15 @@
       const p = q('.fpl'); p.innerHTML = v.paused ? I.lire : I.pause; p.setAttribute('aria-label', v.paused ? t.lire : t.pause);
       const s = q('.fsn'); s.innerHTML = v.muted ? I.muet : I.son; s.setAttribute('aria-label', v.muted ? t.muet : t.son);
     };
-    const jouer = () => { if (v.error) v.load(); r.classList.remove('rate'); const p = v.play(); if (p && p.catch) p.catch((e) => { if (e && e.name === 'NotAllowedError') r.classList.remove('attend'); etat(); montrer(true); }); };
+    const jouer = () => { if (v.error && v.error.code !== 4) v.load(); r.classList.remove('rate'); const p = v.play(); if (p && p.catch) p.catch((e) => { if (e && e.name === 'NotAllowedError') r.classList.remove('attend'); etat(); montrer(true); }); };
     const basculer = () => { if (v.paused) jouer(); else v.pause(); };
+    // format refusé, même en cours de route : le H.264 reprend au même instant
+    const autre = () => {
+      const la = v.currentTime; suite = [''];
+      v.src = nom + '.mp4' + V;
+      if (la > .3) v.addEventListener('loadedmetadata', () => { v.currentTime = la; }, { once: true });
+      jouer();
+    };
     const avance = () => {
       const d = v.duration || 69.4;
       if (!tire) jauge.value = Math.round(v.currentTime / d * 1000);
@@ -75,9 +87,9 @@
     v.addEventListener('timeupdate', () => { avance(); if (!v.seeking && v.currentTime > vu && v.currentTime - vu < 1) r.classList.remove('attend'); vu = v.currentTime; }); v.addEventListener('loadedmetadata', avance);
     ['waiting', 'loadstart'].forEach((e) => v.addEventListener(e, () => r.classList.add('attend')));
     ['playing', 'canplay', 'ended'].forEach((e) => v.addEventListener(e, () => r.classList.remove('attend')));
-    v.addEventListener('playing', () => { if (v.currentTime < 1) r.classList.remove('com'); });
+    v.addEventListener('playing', () => { if (!v.videoWidth && suite.length > 1) { autre(); return; } q('.fcad').style.backgroundImage = ''; if (v.currentTime < 1) r.classList.remove('com'); });
     v.addEventListener('error', () => {
-      if (suite.length > 1) { suite.shift(); v.src = nom + suite[0] + '.mp4' + V; jouer(); return; } r.classList.remove('attend'); r.classList.add('rate'); q('.ferr').textContent = t.rate; montrer(true); });
+      if (suite.length > 1) { autre(); return; } r.classList.remove('attend'); r.classList.add('rate'); q('.ferr').textContent = t.rate; montrer(true); });
     // sous-titres : le navigateur lit le fichier, la page les écrit à sa façon
     const piste = v.textTracks[0]; let st = l !== 'fr';
     const ecrire = () => { const c = st && piste.activeCues && piste.activeCues[0]; const p = q('.fst'); p.textContent = c ? c.text : ''; p.classList.toggle('la', !!c); };
