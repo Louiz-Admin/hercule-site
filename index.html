@@ -1382,6 +1382,87 @@ opacity:0;visibility:hidden;transition:-webkit-clip-path .32s cubic-bezier(.5,0,
 @media (max-width:820px) and (max-height:680px){.ha .mwrap.ct .mhero{height:184px}.ha .mwrap.ct .mbody{padding-bottom:18px}}
 @media (min-width:560px) and (max-width:820px){.ha .mwrap.ct .mhero{height:244px}}
 @media (max-width:345px){.ha .mbas .mpl button{width:42px}.ha .mct{padding-right:15px;gap:9px}}
+
+/* ===== Le film (gardé par le Maître le 25/12, 13 h 13). Une pastille de verre à l'accueil, un cadre plein écran.
+   Lecteur : js/film.js, posé hors du gabarit, sous <body>. ===== */
+.ha .fvoir{display:inline-flex;align-items:center;gap:11px;height:46px;margin:0 0 16px;padding:0 18px 0 5px;border:1px solid rgba(255,250,238,.38);border-radius:999px;color:#FBF7EE;background:linear-gradient(160deg,rgba(40,56,98,.62),rgba(14,22,42,.74));-webkit-backdrop-filter:blur(14px) saturate(1.3);backdrop-filter:blur(14px) saturate(1.3);box-shadow:inset 0 1px 0 rgba(255,255,255,.24),0 14px 28px -14px rgba(4,8,18,.9);font:500 15px/1 Geist,'Helvetica Neue',Arial,sans-serif;letter-spacing:.005em;cursor:pointer;transition:transform .18s}
+/* le titre qui alterne ne passe jamais à trois lignes : la pastille est juste au-dessus */
+.ha .mob .h1 .v>span{white-space:nowrap}
+html[lang=it] .ha .mob .h1 .vb{font-size:.94em}
+.ha .fvoir:active{transform:scale(.96)}
+.ha .fvoir small{font-size:13px;font-weight:400;color:#C9CDD4;font-variant-numeric:tabular-nums}
+.ha .fdq{position:relative;flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;color:#4A340C;background:radial-gradient(circle at 36% 26%,#FFF9E6,#EBCF8F 48%,#C49A4E 100%);box-shadow:inset 0 1px 1px rgba(255,255,255,.9),0 4px 10px -4px rgba(0,0,0,.6)}
+.ha .fdq svg{width:17px;height:17px}
+.ha .fdq::after{content:'';position:absolute;inset:0;border-radius:50%;border:1.5px solid #F2D696;opacity:0;animation:fond 3.2s cubic-bezier(.2,.6,.3,1) infinite}
+@keyframes fond{0%{transform:scale(1);opacity:.85}55%,100%{transform:scale(1.62);opacity:0}}
+.ha .btn.sec.fbur{gap:14px}
+.ha .btn.sec.fbur .bcoin svg{width:17px;height:17px}
+.ha .btn.sec.fbur:hover .bcoin{transform:scale(1.07)}
+.ha .fvoir:focus-visible{outline:2px solid #F2D696;outline-offset:3px}
+
+.flm{position:fixed;inset:0;z-index:400;display:grid;place-items:center;overflow:hidden;color:#FBF7EE;background:radial-gradient(ellipse 90% 60% at 50% 42%,#22345F,#0C1528 72%);font-family:Geist,'Helvetica Neue',Arial,sans-serif;clip-path:circle(0 at var(--ox) var(--oy));transition:clip-path .7s cubic-bezier(.3,.7,.1,1);-webkit-user-select:none;user-select:none;touch-action:none;-webkit-tap-highlight-color:transparent}
+.flm.la{clip-path:circle(150vmax at var(--ox) var(--oy))}
+.flm.part{transition:clip-path .44s cubic-bezier(.6,0,.7,.4)}
+.flm button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.flm button:focus{outline:0}
+.flm button:focus-visible,.flm input:focus-visible,.flm a:focus-visible{outline:2px solid #F2D696;outline-offset:3px}
+.fcad{--h:calc(100vh - 16px);position:relative;overflow:hidden;border-radius:26px;background:#0C1528 center/cover no-repeat;box-shadow:0 0 0 1px rgba(242,214,150,.42),0 40px 90px -30px #000;transform:scale(.94);transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+@supports (height:100dvh){.fcad{--h:calc(100dvh - 16px)}}
+.flm.la .fcad{transform:none}
+.vt .fcad{width:min(100vw - 12px,var(--h)*.5625);aspect-ratio:9/16}
+.lg .fcad{width:min(100vw - 16px,var(--h)*1.7778);aspect-ratio:16/9}
+.fcad video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fatt{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px;border-radius:50%;border:2px solid rgba(12,21,40,.28);border-top-color:#F2D696;opacity:0;pointer-events:none}
+.attend .fatt{opacity:1;animation:ftour 1s linear infinite;transition:opacity .3s .35s}
+@keyframes ftour{to{transform:rotate(1turn)}}
+.fx,.fgp{position:absolute;display:grid;place-items:center;padding:0;border:1px solid rgba(255,250,238,.4);border-radius:50%;background:linear-gradient(160deg,rgba(40,56,98,.66),rgba(14,22,42,.78));-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 10px 24px -10px rgba(0,0,0,.8)}
+.fx{top:12px;right:12px;width:44px;height:44px;opacity:.62;transition:opacity .3s,transform .15s}
+.fx:hover,.com .fx,.arret .fx,.fx:focus-visible{opacity:1}
+.fx:active,.fgp:active{transform:scale(.94)}
+.fx svg{width:20px;height:20px}
+.fgp{left:50%;top:50%;width:84px;height:84px;margin:-42px;border:0;color:#4A340C!important;background:radial-gradient(circle at 36% 26%,#FFF9E6,#EBCF8F 48%,#C49A4E 100%);opacity:0;visibility:hidden;transform:scale(.8);transition:opacity .25s,transform .4s cubic-bezier(.3,1.4,.4,1),visibility 0s .25s}
+.fgp svg{width:38px;height:38px}
+.arret:not(.fin):not(.attend):not(.rate) .fgp{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+.fbas{position:absolute;left:0;right:0;bottom:0;padding:64px 18px 14px;background:linear-gradient(0deg,rgba(8,14,28,.9) 0,rgba(8,14,28,.74) 48%,rgba(8,14,28,0) 100%);opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s}
+.com .fbas,.arret .fbas{opacity:1;visibility:visible;transition-delay:0s}
+.fcom input{--p:0%;display:block;width:100%;height:30px;margin:0;background:none;-webkit-appearance:none;appearance:none;cursor:pointer;touch-action:none}
+.fcom input::-webkit-slider-runnable-track{height:4px;border-radius:4px;background:linear-gradient(90deg,#F2D696,#E2C27F) 0/var(--p) 100% no-repeat,rgba(255,250,238,.3)}
+.fcom input::-moz-range-track{height:4px;border-radius:4px;background:linear-gradient(90deg,#F2D696,#E2C27F) 0/var(--p) 100% no-repeat,rgba(255,250,238,.3)}
+.fcom input::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;margin-top:-7px;border:0;border-radius:50%;background:radial-gradient(circle at 36% 26%,#FFF9E6,#EBCF8F 48%,#C49A4E 100%);box-shadow:0 2px 8px rgba(0,0,0,.6)}
+.fcom input::-moz-range-thumb{width:18px;height:18px;border:0;border-radius:50%;background:#EBCF8F}
+.frg{display:flex;align-items:center;gap:4px;margin:0 -10px}
+.frg i{flex:1}
+.frg button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none}
+.frg button:active{background:rgba(255,250,238,.14)}
+.frg svg{width:23px;height:23px}
+.ftp{font-size:14px;color:#D7DAE0;font-variant-numeric:tabular-nums}
+.fcc{position:relative;color:#C9CDD4}
+.fcc[aria-pressed=true]{color:#F2D696!important}
+.fcc[aria-pressed=true]::after{content:'';position:absolute;left:13px;right:13px;bottom:6px;height:2px;border-radius:2px;background:#F2D696}
+.fcr{margin:4px 0 0;font-size:12px;line-height:1.4;color:#C2C7D0;white-space:nowrap}
+.fcr svg{width:14px;height:14px;margin:0 6px 0 0;vertical-align:-2px}
+.fsr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.fin .fcr{color:#E3EBE4}
+.fcr a{color:inherit;text-underline-offset:2px}
+.ffin,.ferr{display:none}
+.rate .ferr{display:block;margin:0 0 14px;font-size:15px;line-height:1.45}
+.fin .ffin,.rate .ffin{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:12px}
+.fin .fcom,.rate .fcom,.rate .finv{display:none}
+.fin .fbas{background:linear-gradient(0deg,rgba(6,30,18,.72) 0,rgba(6,30,18,.42) 56%,rgba(6,30,18,0) 100%)}
+.fbis{display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:0 18px 0 14px;border:1px solid rgba(255,250,238,.5);border-radius:999px;background:rgba(255,250,238,.1);font-size:15px!important}
+.fbis svg{width:19px;height:19px}
+.flm .finv{position:relative;display:inline-flex;align-items:center;gap:11px;min-height:48px;padding:0 20px 0 6px;border:0;border-radius:999px;color:#11192B;background:linear-gradient(180deg,#F6E6BB,#DDBE7C);font-size:15px;font-weight:600;white-space:nowrap}
+.flm .finv .bkey{position:relative;overflow:hidden;display:grid;place-items:center;width:37px;height:37px;border-radius:50%;background:radial-gradient(circle at 36% 26%,#FFF9E6,#EBCF8F 48%,#C49A4E 100%)}
+.fst{position:absolute;left:50%;bottom:7%;max-width:86%;width:max-content;margin:0;padding:9px 16px 10px;border-radius:16px;text-align:center;text-wrap:balance;font-size:18px;line-height:1.32;font-weight:500;color:#FFFDF8;background:rgba(10,17,34,.8);transform:translate(-50%,6px);opacity:0;pointer-events:none;transition:opacity .16s,transform .3s,bottom .3s}
+.fst.la{opacity:1;transform:translate(-50%,0)}
+.com .fst,.arret .fst{bottom:152px}
+.fin .fst{display:none}
+@media (max-width:560px){.vt .ffin{flex-wrap:nowrap;gap:12px}.vt .fbis{flex:none;justify-content:center;width:48px;padding:0}.vt .fbis span{display:none}.vt.fin .fbas{padding:34px 16px 14px}.vt.rate .fbis{width:auto;padding:0 18px 0 14px}.vt.rate .fbis span{display:inline}}
+@media (min-width:900px){.fst{font-size:23px;padding:11px 22px 12px}.fbas{padding:80px 28px 18px}.fx{top:18px;right:18px;width:50px;height:50px}.lg .fcad{width:min(94vw,(100vh - 56px)*1.7778)}.fin .fbas{padding-bottom:26px}}
+@media (max-height:460px){.fbas{padding:30px 20px 8px}.flm .fgp{display:none}.com .fst,.arret .fst{bottom:112px}.fst{font-size:16px}.fcr{margin-top:0}.fcad{border-radius:18px}}
+@media (max-width:380px) and (orientation:portrait){.fcr{font-size:11px;letter-spacing:-.005em}}
+@media (max-width:345px){.ha .fvoir small{display:none}.vt .fcr svg{display:none}.vt .fcr{font-size:10.5px}.vt .fbas{padding-left:14px;padding-right:12px}.flm .finv{min-height:44px;padding-right:15px;gap:8px;font-size:14px}.vt .fbis{min-height:44px;width:44px}.vt .ffin{margin-bottom:8px}}
+@media (prefers-reduced-motion:reduce){.ha .fdq::after{animation:none}.flm,.fcad{transition:none}}
 </style>
 </head>
 <body>
@@ -1436,6 +1517,7 @@ opacity:0;visibility:hidden;transition:-webkit-clip-path .32s cubic-bezier(.5,0,
       <div class="rise r4 hctas">
         <button type="button" class="btn gold" onClick="{{ inv.openBtn }}"><span class="bkey" aria-hidden="true"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="7.5" cy="15.5" r="3.5"/><path d="m10 13 8-8"/><path d="m16 7 2 2"/><path d="m14 9 2 2"/></svg></span>{{ t.cta }}</button>
         <a href="#travaux" class="btn sec">{{ t.cta2 }}<span class="bcoin" aria-hidden="true"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span></a>
+        <button type="button" class="btn sec fbur" data-film>{{ t.film }}<span class="bcoin" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" style="flex: none"><path d="M8.2 5.3v13.4c0 .8.9 1.3 1.6.8l9.6-6.7c.6-.4.6-1.2 0-1.6L9.8 4.5c-.7-.5-1.6 0-1.6.8z"/></svg></span></button>
       </div>
       <p class="rise r4 hreco"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#CFC4AA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="7.5" cy="15.5" r="3.5"/><path d="m10 13 8-8"/><path d="m16 7 2 2"/><path d="m14 9 2 2"/></svg>{{ t.recoOnly }}</p>
       <ul class="rise r5 hpills">
@@ -1654,6 +1736,7 @@ opacity:0;visibility:hidden;transition:-webkit-clip-path .32s cubic-bezier(.5,0,
       <div class="st hst" data-live>
         <div class="hv" data-live><img src="i/hercule-bureau.webp" alt="{{ t.alt }}"><video data-v="hercule-accueil" data-boucle="1" data-live muted playsinline preload="none" tabindex="-1" aria-hidden="true"></video></div><div class="vh"></div>
         <div class="hx">
+          <button type="button" class="fvoir" data-film><span class="fdq" aria-hidden="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" style="flex: none"><path d="M8.2 5.3v13.4c0 .8.9 1.3 1.6.8l9.6-6.7c.6-.4.6-1.2 0-1.6L9.8 4.5c-.7-.5-1.6 0-1.6.8z"/></svg></span>{{ t.film }} <small>{{ t.filmD }}</small></button>
           <h1 class="h1"><span class="v va"><span>{{ t.h1b }}<em class="gtxt">{{ t.ia }}</em>{{ t.h1d }}</span><span>{{ t.h1c }}</span></span><span class="v vb" aria-hidden="true"><span>{{ t.h1b2 }}<em class="gtxt">{{ t.ia }}</em>{{ t.h1d2 }}</span><span>{{ t.h1c2 }}</span></span></h1>
           <p class="nu"><i aria-hidden="true"></i><span class="sr">{{ rot.all }}</span><span aria-hidden="true">{{ t.rotA }}</span><span class="nr" aria-hidden="true"><b style="animation-delay: 0s">{{ rot.p0 }}</b><b style="animation-delay: 3s">{{ rot.p1 }}</b><b style="animation-delay: 6s">{{ rot.p2 }}</b><b style="animation-delay: 9s">{{ rot.p3 }}</b><b style="animation-delay: 12s">{{ rot.p4 }}</b></span></p>
           <div class="ct"><button type="button" class="btn gold" onClick="{{ inv.openBtn }}"><span class="bkey" aria-hidden="true"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="7.5" cy="15.5" r="3.5"/><path d="m10 13 8-8"/><path d="m16 7 2 2"/><path d="m14 9 2 2"/></svg></span>{{ t.cta }}</button><button type="button" class="rond" aria-label="{{ t.cta2 }}" onClick="{{ mnav.voir }}"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button></div>
@@ -1806,6 +1889,7 @@ opacity:0;visibility:hidden;transition:-webkit-clip-path .32s cubic-bezier(.5,0,
 <script src="js/morphdom.min.js"></script>
 <script src="js/defilement.js?v=15"></script>
 <script src="js/telephone.js?v=7"></script>
+<script src="js/film.js?v=1"></script>
 <script>/* Petit moteur de rendu pour la maquette : gabarit {{ }}, <sc-for>, <sc-if>,
    etat (setState) et mise a jour du DOM par difference (morphdom), sans tout reconstruire. */
 (function () {
@@ -2558,6 +2642,7 @@ class Component extends DCLogic {
     const ADD4 = {
       fr: {
         cMenu: 'Contact', cT1: 'Une question ? ', cT2: 'Écrivez-moi.', cText: 'Nous vous répondons en personne. Vos coordonnées ne servent qu’à cela.', cMsg: 'Votre message', cSend: 'Envoyer', cMissing: 'Il manque votre message, ou de quoi vous répondre.', cSent: 'Merci. Votre message est entre de bonnes mains : nous vous répondons en personne.',
+        film: 'Voir le film', filmD: '1 min 09',
         close: 'Fermer', mT1: 'Activer ', mT2: 'votre invitation',
         mText: 'Saisissez le code gravé au dos de la carte qu’un membre vous a remise, ou scannez son QR code avec votre téléphone.',
         noCode: 'Pas de code' + N + '? Faire une demande',
@@ -2572,6 +2657,7 @@ class Component extends DCLogic {
       },
       en: {
         cMenu: 'Contact', cT1: 'A question? ', cT2: 'Write to me.', cText: 'We reply to you in person. Your details are used for nothing else.', cMsg: 'Your message', cSend: 'Send', cMissing: 'Your message is missing, or a way to reply to you.', cSent: 'Thank you. Your message is in good hands: we will reply to you in person.',
+        film: 'Watch the film', filmD: '1 min 09',
         close: 'Close', mT1: 'Activate ', mT2: 'your invitation',
         mText: 'Enter the code engraved on the back of the card a member gave you, or scan its QR code with your phone.',
         noCode: 'No code? Make a request',
@@ -2586,6 +2672,7 @@ class Component extends DCLogic {
       },
       it: {
         cMenu: 'Contatti', cT1: 'Una domanda? ', cT2: 'Mi scriva.', cText: 'Le rispondiamo di persona. I suoi recapiti servono solo a questo.', cMsg: 'Il suo messaggio', cSend: 'Inviare', cMissing: 'Manca il suo messaggio, o un recapito per risponderle.', cSent: 'Grazie. Il suo messaggio è in buone mani: le risponderemo di persona.',
+        film: 'Guardare il film', filmD: '1 min 09',
         close: 'Chiudi', mT1: 'Attivare ', mT2: 'il suo invito',
         mText: 'Inserisca il codice inciso sul retro della carta che un membro le ha dato, o scansioni il suo QR code con il telefono.',
         noCode: 'Nessun codice? Fare una richiesta',
