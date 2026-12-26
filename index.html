@@ -1464,10 +1464,7 @@ html[lang=it] .ha .mob .h1 .vb{font-size:.94em}
 @media (max-width:345px){.ha .fvoir small{display:none}.vt .fcr svg{display:none}.vt .fcr{font-size:10.5px}.vt .fbas{padding-left:14px;padding-right:12px}.flm .finv{min-height:44px;padding-right:15px;gap:8px;font-size:14px}.vt .fbis{min-height:44px;width:44px}.vt .ffin{margin-bottom:8px}}
 @media (prefers-reduced-motion:reduce){.ha .fdq::after{animation:none}.flm,.fcad{transition:none}}
 /* la phrase du bouton tient sur les petits téléphones */
-@media (max-width:399px){html.scene .ha .mob .hx .btn.gold:has(.bkey),html.scene .ha .mob .ix .btn.gold:has(.bkey){letter-spacing:.07em;padding:0 22px 0 64px}}
-@media (max-width:379px){html.scene .ha .mob .hx .btn.gold:has(.bkey),html.scene .ha .mob .ix .btn.gold:has(.bkey){letter-spacing:.02em;padding:0 18px 0 61px}}
-@media (max-width:345px){html.scene .ha .mob .hx .btn.gold:has(.bkey),html.scene .ha .mob .ix .btn.gold:has(.bkey){font-size:11px;letter-spacing:-.015em;padding:0 11px 0 56px}}
-@media (max-width:330px){html.scene .ha .mob .hx .btn.gold:has(.bkey){font-size:10.5px;padding:0 9px 0 55px}}
+@media (max-width:345px){html.scene .ha .mob .hx .btn.gold:has(.bkey),html.scene .ha .mob .ix .btn.gold:has(.bkey){letter-spacing:.03em;padding:0 16px 0 60px}}
 </style>
 </head>
 <body>
@@ -2040,7 +2037,7 @@ class Component extends DCLogic {
     this._d = {
       fr: {
         mPrec: 'Étape précédente', mSuiv: 'Étape suivante', mEng: 'Engagements', mInv: 'Adhésion', sur: 'sur', VUS: [['Ouvrir votre journée,', 'traquer chaque euro.', 'jour', 4.86, 'be n y', '9:10', '2.04 99'], ['Relancer sans relâche,', 'dompter la boîte mail.', 'syndic', 1.85, 'be n', '9:12', ''], ['Tenir votre agenda,', 'ne rien laisser expirer.', 'voyage', 4.52, 'be x', '9:14', ''], ['Préparer vos paiements,', 'veiller sur vos biens.', 'revue', 5.8, 'be n', '9:16', '1.54 5.26'], ['Garder votre secret,', 'retrouver chaque document.', 'coffre', 6.2, 'be n', '9:18', ''], ['Faire tourner la maison,', 'déjouer les fraudes.', 'pense', 4.88, 'be n', '9:21', '']], navLabel: 'Sections', menuOpen: 'Ouvrir le menu', menuClose: 'Fermer le menu', langLabel: 'Langue', footLabel: 'Informations', phoneLabel: 'L’application d’Hercule',
-        nav1: 'Ce qu’il fait', nav2: 'Sécurité', nav3: 'Adhésion', cta: 'J’ai une recommandation', cta2: 'Le voir travailler',
+        nav1: 'Ce qu’il fait', nav2: 'Sécurité', nav3: 'Adhésion', cta: 'J’ai une invitation', cta2: 'Le voir travailler',
         h1a: 'Hercule,', h1b: 'le chef de cabinet' + N, ia: 'IA', h1d: '', h1c: 'des grandes familles.',
         sub: 'Il lit vos mails, vos relevés et vos documents, relance ce qui traîne et prépare chaque décision. Vous fixez les limites' + N + '; il ne les franchit jamais.',
         trust: 'Hébergé en Europe · Votre clé, votre coffre · Sur recommandation',
@@ -2146,7 +2143,7 @@ class Component extends DCLogic {
       },
       en: {
         mPrec: 'Previous step', mSuiv: 'Next step', mEng: 'Commitments', mInv: 'Membership', sur: 'of', VUS: [['Opening your day,', 'tracking every euro.', 'jour', 4.86, 'be n y', '9:10', '2.04 99'], ['Chasing until they reply,', 'taming your inbox.', 'syndic', 1.85, 'be n', '9:12', ''], ['Keeping your diary,', 'letting nothing expire.', 'voyage', 4.52, 'be x', '9:14', ''], ['Preparing payments,', 'watching your homes.', 'revue', 5.8, 'be n', '9:16', '1.54 5.26'], ['Keeping your secrets,', 'finding every document.', 'coffre', 6.2, 'be n', '9:18', ''], ['Running the household,', 'stopping fraud.', 'pense', 4.88, 'be n', '9:21', '']], navLabel: 'Sections', menuOpen: 'Open the menu', menuClose: 'Close the menu', langLabel: 'Language', footLabel: 'Information', phoneLabel: 'Hercule’s app',
-        nav1: 'What he does', nav2: 'Security', nav3: 'Membership', cta: 'I was recommended', cta2: 'See him at work',
+        nav1: 'What he does', nav2: 'Security', nav3: 'Membership', cta: 'I have an invitation', cta2: 'See him at work',
         h1a: 'Hercule,', h1b: 'the' + N, ia: 'AI', h1d: ' chief of staff', h1c: 'to great families.',
         sub: 'He reads your email, your statements and your documents, chases what lingers and prepares every decision. You set the limits; he never oversteps them.',
         trust: 'Hosted in Europe · Your key, your vault · By recommendation',
@@ -2252,7 +2249,7 @@ class Component extends DCLogic {
       },
       it: {
         mPrec: 'Passo precedente', mSuiv: 'Passo successivo', mEng: 'Impegni', mInv: 'Adesione', sur: 'di', VUS: [['Aprire la sua giornata,', 'seguire ogni euro.', 'jour', 4.86, 'be n y', '9:10', '2.04 99'], ['Sollecitare sempre,', 'domare la posta.', 'syndic', 1.85, 'be n', '9:12', ''], ['Tenere la sua agenda,', 'non far scadere nulla.', 'voyage', 4.52, 'be x', '9:14', ''], ['Preparare i pagamenti,', 'vegliare sui suoi beni.', 'revue', 5.8, 'be n', '9:16', '1.54 5.26'], ['Custodire il segreto,', 'ritrovare ogni documento.', 'coffre', 6.2, 'be n', '9:18', ''], ['Far girare la casa,', 'sventare le frodi.', 'pense', 4.88, 'be n', '9:21', '']], navLabel: 'Sezioni', menuOpen: 'Apri il menu', menuClose: 'Chiudi il menu', langLabel: 'Lingua', footLabel: 'Informazioni', phoneLabel: 'L’app di Hercule',
-        nav1: 'Cosa fa', nav2: 'Sicurezza', nav3: 'Adesione', cta: 'Mi presenta un membro', cta2: 'Vederlo all’opera',
+        nav1: 'Cosa fa', nav2: 'Sicurezza', nav3: 'Adesione', cta: 'Ho un invito', cta2: 'Vederlo all’opera',
         h1a: 'Hercule,', h1b: 'il capo di gabinetto' + N, ia: 'IA', h1d: '', h1c: 'delle grandi famiglie.',
         sub: 'Legge le sue e-mail, i suoi estratti conto e i suoi documenti, sollecita ciò che ristagna e prepara ogni decisione. Lei fissa i limiti; lui non li oltrepassa mai.',
         trust: 'Ospitato in Europa · La sua chiave, la sua cassaforte · Su presentazione',
@@ -2604,7 +2601,7 @@ class Component extends DCLogic {
           ['Forteresse', 'Votre serveur dédié', 'Un serveur qui ne sert qu’à votre foyer, avec son propre modèle d’IA' + N + ': aucune donnée confiée à un fournisseur d’IA. Ses capacités sont fixées lors de l’étude.', 'Sur étude']
         ],
         PILL: [['Toute la journée', 'Toujours en service'], ['À la voix', 'Français · English · Italiano'], ['Vos limites', 'Il ne les franchit jamais'], ['Secret absolu', 'Coffre à votre seule clé']],
-        cta: 'J’ai une recommandation', fSend: 'Valider mon code',
+        cta: 'J’ai une invitation', fSend: 'Valider mon code',
         iSub: 'Chaque membre reçoit sa carte et son QR code personnels. Si l’un d’eux vous a remis la sienne, scannez le QR code au dos, ou saisissez le code gravé.',
         fCode: 'Code gravé',
         codeMissing: 'Saisissez le code gravé au dos de la carte' + N + ': Hercule ne rejoint une famille que sur recommandation.',
@@ -2619,7 +2616,7 @@ class Component extends DCLogic {
           ['Forteresse', 'Your dedicated server', 'A server that serves your household alone, with its own AI model: no data entrusted to an AI provider. Its capabilities are set during the assessment.', 'On request']
         ],
         PILL: [['All day long', 'Always on duty'], ['By voice', 'Français · English · Italiano'], ['Your limits', 'He never crosses them'], ['Absolute secrecy', 'A vault only your key opens']],
-        cta: 'I was recommended', fSend: 'Confirm my code',
+        cta: 'I have an invitation', fSend: 'Confirm my code',
         iSub: 'Every member receives a personal card and QR code. If one of them gave you theirs, scan the QR code on the back, or enter the engraved code.',
         fCode: 'Engraved code',
         codeMissing: 'Enter the code engraved on the back of the card: Hercule only joins a family on recommendation.',
@@ -2634,7 +2631,7 @@ class Component extends DCLogic {
           ['Forteresse', 'Il suo server dedicato', 'Un server al servizio della sola sua famiglia, con il proprio modello di IA: nessun dato affidato a un fornitore di IA. Le sue capacità sono definite durante lo studio.', 'Su richiesta']
         ],
         PILL: [['Tutto il giorno', 'Sempre in servizio'], ['A voce', 'Français · English · Italiano'], ['I suoi limiti', 'Non li supera mai'], ['Segreto assoluto', 'Solo la sua chiave apre la cassaforte']],
-        cta: 'Mi presenta un membro', fSend: 'Confermare il codice',
+        cta: 'Ho un invito', fSend: 'Confermare il codice',
         iSub: 'Ogni membro riceve la sua carta e il suo QR code personali. Se uno di loro le ha dato la sua, scansioni il QR code sul retro, o inserisca il codice inciso.',
         fCode: 'Codice inciso',
         codeMissing: 'Inserisca il codice inciso sul retro della carta: Hercule entra in una famiglia solo su presentazione.',
