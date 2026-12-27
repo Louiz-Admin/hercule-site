@@ -6,7 +6,7 @@
     en: { titre: 'The film of Monsieur Hercule', fermer: 'Close the film', lire: 'Play', pause: 'Pause', son: 'Mute', muet: 'Unmute', st: 'Subtitles', revoir: 'Watch again', avance: 'Film progress', musique: 'Music', adapte: 'adapted', rate: 'The film is not loading. Check the connection, then tap Watch again.' },
     it: { titre: 'Il film di Monsieur Hercule', fermer: 'Chiudere il film', lire: 'Riprodurre', pause: 'Mettere in pausa', son: 'Disattivare l’audio', muet: 'Riattivare l’audio', st: 'Sottotitoli', revoir: 'Rivedere', avance: 'Avanzamento del film', musique: 'Musica', adapte: 'adattata', rate: 'Il film non si carica. Verifichi la connessione, poi tocchi Rivedere.' }
   };
-  const V = '?v=1';
+  const V = '?v=2';
   const ic = (d, plein) => '<svg aria-hidden="true" viewBox="0 0 24 24" fill="' + (plein ? 'currentColor' : 'none') + '" stroke="' + (plein ? 'none' : 'currentColor') + '" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + d + '</svg>';
   const I = {
     lire: ic('<path d="M8.2 5.3v13.4c0 .8.9 1.3 1.6.8l9.6-6.7c.6-.4.6-1.2 0-1.6L9.8 4.500c-.7-.5-1.6 0-1.6.8z"/>', true),
@@ -24,8 +24,8 @@
      le H.264 sinon. La question est posée d'avance et ne télécharge rien : le film doit partir dans le geste même. */
   const AV1 = 'video/mp4; codecs="av01.0.09M.10"', HEVC = 'video/mp4; codecs="hvc1.2.4.L123.90"';
   const FORMATS = {
-    telephone: [{ nom: '.av1', type: AV1, l: 1080, h: 1920, debit: 1668775 }, { nom: '.hevc', type: HEVC, l: 1080, h: 1920, debit: 1687857 }],
-    ordinateur: [{ nom: '.av1', type: AV1, l: 1920, h: 1080, debit: 1536892 }, { nom: '.hevc', type: HEVC, l: 1920, h: 1080, debit: 1680981 }]
+    telephone: [{ nom: '.av1', type: AV1, l: 1080, h: 1920, debit: 1673290 }, { nom: '.hevc', type: HEVC, l: 1080, h: 1920, debit: 1678468 }],
+    ordinateur: [{ nom: '.av1', type: AV1, l: 1920, h: 1080, debit: 1540389 }, { nom: '.hevc', type: HEVC, l: 1920, h: 1080, debit: 1672719 }]
   };
   const bons = { telephone: [], ordinateur: [] };
   Object.keys(FORMATS).forEach((k) => FORMATS[k].forEach((x, i) => {
