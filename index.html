@@ -818,7 +818,7 @@ html.mpopen,html.mpopen body{overflow:hidden}
 .ha .hdecor,.ha .hbelt,.ha .spark,.ha .orb{display:none}
 .ha .band{background-image:linear-gradient(180deg,#101A30,#0C1424 50%,#101A30)}
 /* rythme et titres */
-.ha #travaux,.ha #adhesion,.ha .setup{padding:var(--gap) var(--mx) 0!important}
+.ha #travaux,.ha #formules,.ha .setup{padding:var(--gap) var(--mx) 0!important}
 .ha #invitation{padding:var(--gap) 0 0!important}
 .ha .band{margin-top:var(--gap)!important}
 .ha .band>section{padding:var(--gap) var(--mx)!important}
@@ -910,7 +910,7 @@ html.scrolled .ha .nav{background-color:rgba(12,20,37,.82);-webkit-backdrop-filt
 .ha .jdur{grid-column:3;grid-row:1;margin-top:0;font-size:20px;letter-spacing:-.01em;white-space:nowrap}
 .ha .jstep.on .jdur{color:#F2D696}
 .ha .jline{display:none}
-/* adhesion */
+/* formules */
 .ha .fmhead{display:block}
 .ha .fmsub{display:none}
 .ha .fmsubm{display:block;margin-top:14px;font-size:16px;line-height:1.5;color:#B7BCC5;text-wrap:balance}
@@ -1486,7 +1486,7 @@ html[lang=it] .ha .mob .h1 .vb{font-size:.94em}
     <nav class="navlinks" aria-label="{{ t.navLabel }}" style="display: flex; gap: 34px; font-size: 14px">
       <a href="#travaux" style="color: #C9CDD4">{{ t.nav1 }}</a>
       <a href="#securite" style="color: #C9CDD4">{{ t.nav2 }}</a>
-      <a href="#adhesion" style="color: #C9CDD4">{{ t.nav3 }}</a>
+      <a href="#formules" style="color: #C9CDD4">{{ t.nav3 }}</a>
       <button type="button" class="navct" onClick="{{ inv.openCt }}">{{ t.cMenu }}</button>
     </nav>
     <div style="display: flex; align-items: center; gap: 14px">
@@ -1668,7 +1668,7 @@ html[lang=it] .ha .mob .h1 .vb{font-size:.94em}
     <p style="position: relative; margin-top: 40px; text-align: center; font-size: 13px; letter-spacing: .02em; color: #8A909B">{{ t.pNote }}</p>
   </section>
 
-  <section id="adhesion" style="position: relative; z-index: 1; max-width: 1440px; margin: 0 auto; padding: clamp(96px, 10vw, 150px) clamp(20px, 4vw, 56px) 0">
+  <section id="formules" style="position: relative; z-index: 1; max-width: 1440px; margin: 0 auto; padding: clamp(96px, 10vw, 150px) clamp(20px, 4vw, 56px) 0">
     <div aria-hidden="true" style="position: absolute; right: 0; top: 10%; width: 900px; height: 900px; pointer-events: none; border-radius: 50%; background: radial-gradient(circle, rgba(60, 92, 160, .38), rgba(60, 92, 160, 0) 64%)"></div>
     <div class="fmhead">
       <div><p style="font-family: 'Geist Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: #CFC4AA">{{ t.mEyebrow }}</p><h2 style="margin-top: 22px; font-family: 'Bodoni Moda', Didot, Georgia, serif; font-weight: 400; font-size: clamp(38px, 4.6vw, 66px); line-height: 1.04; letter-spacing: -.02em; text-wrap: balance">{{ t.mTitleA }}<br><em class="gtxt">{{ t.mTitleEm }}</em></h2></div>
@@ -1706,7 +1706,7 @@ html[lang=it] .ha .mob .h1 .vb{font-size:.94em}
           </sc-if>
         </sc-for>
       </div>
-      <div class="lvright"><div class="dial {{ lvm.cls }}"><span class="dshadow" aria-hidden="true"></span><img class="dface" src="i/cadran-2.webp" alt="" decoding="async"><span class="dneedle" aria-hidden="true"><img src="i/fed45cf3bc8a435b6123733e3ff390d1.webp" alt="" decoding="async"></span><span class="dglass" aria-hidden="true"></span><button type="button" class="dlab l0" onClick="{{ lvm.p0 }}" aria-pressed="{{ lvm.o0 }}" style="left: 4.5%; top: 24.0%">{{ lvm.n0 }}</button><button type="button" class="dlab l1" onClick="{{ lvm.p1 }}" aria-pressed="{{ lvm.o1 }}" style="left: 50.0%; top: -1.5%">{{ lvm.n1 }}</button><button type="button" class="dlab l2" onClick="{{ lvm.p2 }}" aria-pressed="{{ lvm.o2 }}" style="left: 95.5%; top: 24.0%">{{ lvm.n2 }}</button></div></div>
+      <div class="lvright"><div class="dial {{ lvm.cls }}"><span class="dshadow" aria-hidden="true"></span><img class="dface" src="i/cadran-2.webp" alt="" decoding="async"><span class="dneedle" aria-hidden="true"><img data-live src="i/fed45cf3bc8a435b6123733e3ff390d1.webp" alt="" decoding="async"></span><span class="dglass" aria-hidden="true"></span><button type="button" class="dlab l0" onClick="{{ lvm.p0 }}" aria-pressed="{{ lvm.o0 }}" style="left: 4.5%; top: 24.0%">{{ lvm.n0 }}</button><button type="button" class="dlab l1" onClick="{{ lvm.p1 }}" aria-pressed="{{ lvm.o1 }}" style="left: 50.0%; top: -1.5%">{{ lvm.n1 }}</button><button type="button" class="dlab l2" onClick="{{ lvm.p2 }}" aria-pressed="{{ lvm.o2 }}" style="left: 95.5%; top: 24.0%">{{ lvm.n2 }}</button></div></div>
     </div>
   </section>
 
@@ -2851,7 +2851,7 @@ class Component extends DCLogic {
   aller(nom) {
     this.setMenu(false);
     if (this.guide()) { this.def.aller(nom === 'securite' ? 'cadran' : nom); return; }
-    const e = document.querySelector({ travaux: '#travaux', securite: '#securite', engagements: '.ha .engage', route: '.ha .setup', formules: '#adhesion' }[nom]);
+    const e = document.querySelector({ travaux: '#travaux', securite: '#securite', engagements: '.ha .engage', route: '.ha .setup', formules: '#formules' }[nom]);
     if (e) e.scrollIntoView();
   }
 
