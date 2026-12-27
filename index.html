@@ -1515,12 +1515,12 @@ html[lang=it] .ha .mob .h1 .vb{font-size:.94em}
 .ha .fmz .fmlab,.ha .mob .fz span{position:absolute;padding:0;background:none;box-shadow:none;border-radius:0;white-space:nowrap;font:italic 500 19px/1 'Bodoni Moda',Didot,Georgia,serif;letter-spacing:.01em;text-transform:none;color:var(--cT76,#FFF1CF);text-shadow:0 1px 3px var(--cX5,rgba(4,10,34,.9)),0 0 14px var(--cX6,rgba(4,10,34,.6));opacity:0;transform-origin:var(--ox,50%) 0;transform:translate(var(--tx,-50%),0) scale(calc(1/var(--z)))!important;transition:opacity .35s,transform 1.9s cubic-bezier(.45,.05,.12,1)}
 .ha .fmpic:not(.f1):not(.f2) .r1,.ha .fmpic.f1 .r1,.ha .fmpic.f1 .r2,.ha .fmpic.f2 .fmlab,.ha .mob .st:not([data-k="1"]):not([data-k="2"]) .fz .r1,.ha .mob .st[data-k="1"] .fz :is(.r1,.r2),.ha .mob .st[data-k="2"] .fz span{opacity:1;transition-delay:.75s,0s}
 @media (max-width:820px){
-.ha .mob .fo{--z:2.5;left:20px;right:20px;top:calc(var(--haut) + 132px);bottom:calc(env(safe-area-inset-bottom) + 192px);border-radius:28px;overflow:hidden;-webkit-mask-image:none;mask-image:none;background:var(--cB345,#0D1730);box-shadow:0 0 0 1px var(--cS75,rgba(226,194,127,.55)),0 34px 54px -34px var(--cS7,rgba(0,0,0,.9))}
-.ha .mob .fz{--q:max(calc(100vw - 40px),100svh - var(--haut) - env(safe-area-inset-bottom) - 324px);left:50%;top:50%;width:var(--q);height:var(--q);margin:calc(var(--q)*-.5) 0 0 calc(var(--q)*-.5)}
+.ha .mob .fo{--z:2.5;left:20px;right:20px;--hd:calc(100svh - var(--haut) - env(safe-area-inset-bottom) - 324px);--lg:calc(100vw - 40px);height:min(var(--hd),var(--lg));top:calc(var(--haut) + 132px + max(0px,(var(--hd) - var(--lg))/2));bottom:auto;border-radius:28px;overflow:hidden;-webkit-mask-image:none;mask-image:none;background:var(--cB345,#0D1730);box-shadow:0 0 0 1px var(--cS75,rgba(226,194,127,.55)),0 34px 54px -34px var(--cS7,rgba(0,0,0,.9))}
+.ha .mob .fz{--q:var(--lg);left:50%;top:50%;width:var(--q);height:var(--q);margin:calc(var(--q)*-.5) 0 0 calc(var(--q)*-.5)}
 .ha .mob .fz span{font-size:16px}
 .ha .mob .fz{transform-origin:50% 48.5%}
 }
-@media (max-width:820px) and (max-height:610px){.ha .mob .fo{top:calc(var(--haut) + 106px);bottom:calc(env(safe-area-inset-bottom) + 168px)}.ha .mob .fz span{font-size:14px}}
+@media (max-width:820px) and (max-height:610px){.ha .mob .fo{--hd:calc(100svh - var(--haut) - env(safe-area-inset-bottom) - 274px);top:calc(var(--haut) + 106px)}.ha .mob .fz span{font-size:14px}}
 @media (prefers-reduced-motion:reduce){.ha .fmz,.ha .mob .fz,.ha .fmz .fmlab,.ha .mob .fz span,.ha .cnl{transition-duration:.01s;transition-delay:0s}}
 /* ---------------- la sonnette d'Hercule : l'objet qui le représente, là où son portrait se répétait */
 .ha .hname~*{min-width:0}
