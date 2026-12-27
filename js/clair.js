@@ -5,7 +5,7 @@
   var estClair = function () { return R.classList.contains('clair'); };
   function teinte() {
     var m = document.querySelector('meta[name="theme-color"]');
-    if (m) m.setAttribute('content', estClair() ? '#F7F1E5' : '#0E172B');
+    if (m) m.setAttribute('content', estClair() ? '#FFFFFF' : '#0E172B');
   }
   // l'accueil clair sur ordinateur : rien n'est chargé tant que la version claire n'est pas affichée
   var guet = null, vu = true;
@@ -14,12 +14,12 @@
     if (!h) return;
     var i = h.querySelector('img'), v = h.querySelector('video');
     if (!estClair() || !matchMedia('(min-width: 821px)').matches) { v.pause(); return; }
-    if (!i.getAttribute('src')) i.src = 'i/hercule-jour.webp';
+    if (!i.getAttribute('src')) i.src = 'i/j-bureau.webp';
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     if (!v.getAttribute('src')) {
       v.muted = true;
       v.addEventListener('playing', function () { v.classList.add('vit'); });
-      v.src = 'v/hercule-jour.mp4?v=1';
+      v.src = 'v/j-bureau.mp4';
       if (window.IntersectionObserver && !guet) {
         guet = new IntersectionObserver(function (l) { vu = l[l.length - 1].isIntersecting; if (vu && estClair()) jouer(v); else v.pause(); });
         guet.observe(h);
