@@ -11,6 +11,11 @@
   const FIXES = ['jour', 'syndic-fin', 'voyage', 'syndic', 'jour-fin', 'revue', 'coffre-fin', 'voyage-fin', 'revue-fin', 'pense', 'coffre', 'pense-fin'];
   const CLAIRS = [0, 1, 3, 5, 6, 7, 8, 9, 10, 11]; // photo claire derrière l'heure
   const OMBRE = { 0: [2.04, 99], 5: [1.54, 9] }; // la photo claire s'en va, ou une feuille sombre passe devant : l'heure redevient claire
+  // version claire du site : l'app est filmée dans son mode Clair, seul le vol de nuit garde l'heure claire
+  const clair = () => document.documentElement.classList.contains('clair');
+  const adresse = (nom, lg, suite) => 'v/' + (clair() ? 'c-' : '') + nom + '-' + lg + suite + '?v=13';
+  const encre = (i) => (clair() ? i !== 2 : CLAIRS.includes(i));
+  const ombre = (i) => (clair() && i === 0 ? undefined : OMBRE[i]);
   const calme = matchMedia('(prefers-reduced-motion: reduce)');
 
   class Telephone {
@@ -26,6 +31,7 @@
       this.cle = '';
       new IntersectionObserver((e) => this.voir(e[e.length - 1].isIntersecting), { rootMargin: '120px' }).observe(boite);
       new MutationObserver(() => this.suivre()).observe(boite, { attributes: true, attributeFilter: ['data-w', 'data-lg'] });
+      document.addEventListener('lumiere', () => this.suivre());
     }
 
     voir(oui) {
@@ -38,27 +44,27 @@
 
     suivre() {
       const { w, lg } = this.boite.dataset;
-      const cle = w + lg;
+      const cle = w + lg + clair();
       if (!this.vu || cle === this.cle) return;
       this.cle = cle;
       this.montrer(Number(w), lg);
     }
 
     charger(v, i, lg) {
-      const u = 'v/' + PASSAGES[i][0] + '-' + lg + '.mp4?v=13';
+      const u = adresse(PASSAGES[i][0], lg, '.mp4');
       if (v.getAttribute('src') !== u) { v.muted = true; v.preload = 'auto'; v.src = u; }
     }
 
     // l'heure et l'encre de la barre d'état changent en même temps que l'écran
-    etat(i, clair = CLAIRS.includes(i)) {
+    etat(i) {
       this.barre.style.setProperty('--h', '"' + this.boite.dataset.h + '"');
-      this.barre.classList.toggle('n', clair);
+      this.barre.classList.toggle('n', encre(i));
     }
 
     figer(i, lg) {
       const [nom, bout] = FIXES[i].split('-');
       this.videos.forEach((v) => { v.pause(); v.classList.remove('on'); });
-      this.image.src = 'v/' + nom + '-' + lg + (bout ? '-fin' : '') + '.webp?v=13';
+      this.image.src = adresse(nom, lg, (bout ? '-fin' : '') + '.webp');
       this.etat(i);
     }
 
@@ -84,7 +90,7 @@
         try { await v.play(); } catch (e) {
           if (tour === this.tour && this.vu && e.name === 'NotAllowedError') { this.sans = true; this.figer(i, lg); return; }
         }
-        this.arreter(v, tour, OMBRE[i]);
+        this.arreter(v, tour, ombre(i));
       }
       setTimeout(() => {
         if (tour !== this.tour) return;
@@ -108,10 +114,10 @@
     }
 
     // le passage s'arrête sur sa dernière image et la laisse lire
-    arreter(v, tour, ombre) {
+    arreter(v, tour, o) {
       const pas = () => {
         if (tour !== this.tour) return;
-        if (ombre) this.barre.classList.toggle('n', v.currentTime < ombre[0] || v.currentTime >= ombre[1]);
+        if (o) this.barre.classList.toggle('n', v.currentTime < o[0] || v.currentTime >= o[1]);
         if (v.currentTime >= v.fin) { v.pause(); return; }
         requestAnimationFrame(pas);
       };
