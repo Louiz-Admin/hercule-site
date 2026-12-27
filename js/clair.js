@@ -5,7 +5,7 @@
   var estClair = function () { return R.classList.contains('clair'); };
   function teinte() {
     var m = document.querySelector('meta[name="theme-color"]');
-    if (m) m.setAttribute('content', estClair() ? '#FFFFFF' : '#0E172B');
+    if (m) m.setAttribute('content', estClair() ? '#F3EFE7' : '#0E172B');
   }
   // l'accueil clair sur ordinateur : rien n'est chargé tant que la version claire n'est pas affichée
   var guet = null, vu = true;

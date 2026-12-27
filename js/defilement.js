@@ -205,6 +205,7 @@ class Defilement {
     // l'image fixe ne s'efface que lorsque la vidéo avance vraiment
     v.addEventListener('timeupdate', () => { if (v.dataset.on && v.currentTime > .04) p.classList.add('joue'); });
     v.addEventListener('ended', () => {
+      if (v.dataset.retour) { this.depuis(v, Number(v.dataset.retour)); return; } // la fin du plan se rejoue seule
       v.reprise = setTimeout(() => {
         p.classList.remove('joue');
         v.reprise = setTimeout(() => this.depuis(v, 0), 480);
