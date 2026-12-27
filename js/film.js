@@ -53,7 +53,7 @@
     const q = (s) => r.querySelector(s), v = q('video'), jauge = q('input');
     const b = bouton.getBoundingClientRect();
     r.style.setProperty('--ox', b.left + b.width / 2 + 'px'); r.style.setProperty('--oy', b.top + b.height / 2 + 'px');
-    if (inv) { q('.finv').innerHTML = (inv.querySelector('.bkey') || { outerHTML: '' }).outerHTML + '<span>' + inv.textContent.trim() + '</span>'; } else q('.finv').remove();
+    if (inv) { q('.finv').innerHTML = (inv.querySelector('.bkey') || { outerHTML: '' }).outerHTML + '<span class="lbl">' + inv.textContent.trim() + '</span>'; } else q('.finv').remove();
     // les autres vidéos se taisent et laissent la place
     const pauses = [...document.querySelectorAll('video')].filter((x) => !x.paused); pauses.forEach((x) => x.pause());
     document.body.appendChild(r);
