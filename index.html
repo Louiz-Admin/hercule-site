@@ -684,7 +684,7 @@ a{color:var(--cT0,#EFEBE3)}a:hover{color:var(--cT1,#CFC4AA)}
 .ha .linkbtn:hover{color:var(--cT28,#F2D696);text-decoration-color:var(--cT28,#F2D696)}
 .ha .lvleft .lvtitle{max-width:520px}
 .ha .lvwhere{display:flex;align-items:center;gap:10px}
-.ha .lvname .lvst{color:var(--cT8,#9EA4AE)}
+.ha .lvname .lvst{color:var(--cT4,#E9E1CF);font-size:14px!important;letter-spacing:.06em!important}
 .ha .lvname .lvst.inc{color:var(--cT4,#E9E1CF)}
 .ha .lvright{display:flex;justify-content:center}
 .ha .dial{position:relative;width:min(360px,64%);aspect-ratio:1;margin:58px auto 8px}
@@ -1354,6 +1354,7 @@ html[lang=it] .ha .mob .h1 .vb{font-size:.94em}
 @media (max-width:380px) and (orientation:portrait){.fcr{font-size:11px;letter-spacing:-.005em}}
 @media (max-width:345px){.ha .fvoir small{display:none}.vt .fcr svg{display:none}.vt .fcr{font-size:10.5px}.vt .fbas{padding-left:14px;padding-right:12px}.vt .fbis{min-height:44px;width:44px}.vt .ffin{margin-bottom:8px}}
 @media (prefers-reduced-motion:reduce){.ha .fdq::after{animation:none}.flm,.fcad{transition:none}}
+@media (max-width:345px){.ha .mob .bl .dx b{font-size:17px}.ha .mob .bl .dx small{padding:6px 9px;font-size:11.5px}}
 .ha .nomh{display:block;width:150px;aspect-ratio:1080/384;background:url(i/nom-laiton.webp) 50% 50%/contain no-repeat}
 .ha .nlogo{flex:none}
 .ha .nomp{margin-top:14px}
@@ -2249,8 +2250,8 @@ class Component extends DCLogic {
         ],
         pNote: 'Une équipe joignable à tout moment · Installation à domicile en option',
         mEyebrow: 'Adhésion', mTitleA: 'Trois formules.', mTitleEm: 'Le même Hercule.',
-        mSubM: 'À partir de 199' + N + '€ par mois, sur recommandation.',
-        mSub: 'À partir de 199' + N + '€ par mois. Hercule n’arrive que sur recommandation' + N + '; le tarif de votre formule vous est remis lors de l’appel de présentation.',
+        mSubM: 'À partir de 249' + N + '€ par mois, sur recommandation.',
+        mSub: 'À partir de 249' + N + '€ par mois. Hercule n’arrive que sur recommandation' + N + '; le tarif de votre formule vous est remis lors de l’appel de présentation.',
         F: [
           ['Privé', 'Pour vous', 'Tout ce qu’Hercule sait faire, pour une personne.', ['Les douze travaux', 'Le point du matin, chaque jour', 'Votre nom remplacé par un code neutre']],
           ['Famille', 'Pour votre foyer', 'Chaque adulte a son espace et sa clé. Vous attribuez les rôles.', ['Une carte et une clé par adulte', 'Des rôles que vous attribuez', 'L’intendant ne voit que ses tâches']],
@@ -2259,8 +2260,8 @@ class Component extends DCLogic {
         lvTitle: 'Trois niveaux de protection, quelle que soit la formule', lvTA: 'Trois niveaux ', lvTEm: 'de protection.',
         LV: [
           ['Confiance', 'Votre coffre chiffré à votre clé, hébergé en Europe. L’IA ne reçoit que des textes pseudonymisés' + N + ': jamais votre nom, ni vos numéros.', 'Inclus'],
-          ['Souverain', 'Vos données et l’IA qui les lit restent chez un opérateur français qualifié SecNumCloud, dans un espace isolé pour vous seul.', 'Sur étude'],
-          ['Forteresse', 'Un serveur qui ne sert qu’à votre foyer, avec son propre modèle d’IA' + N + ': aucune donnée confiée à un fournisseur d’IA.', 'Sur étude']
+          ['Souverain', 'Vos données et l’IA qui les lit restent chez un opérateur français qualifié SecNumCloud, dans un espace isolé pour vous seul.', '+290 € par mois'],
+          ['Forteresse', 'Un serveur qui ne sert qu’à votre foyer, avec son propre modèle d’IA' + N + ': aucune donnée confiée à un fournisseur d’IA.', '6 900 € par mois']
         ],
         iEyebrow: 'Sur recommandation', iTitleA: 'Hercule rejoint de nouvelles familles,', iTitleEm: 'une à une.',
         iSub: 'Un membre vous recommande' + N + '; nous vous appelons pour faire connaissance.',
@@ -2355,8 +2356,8 @@ class Component extends DCLogic {
         ],
         pNote: 'A team you can reach at any time · Home installation as an option',
         mEyebrow: 'Membership', mTitleA: 'Three formulas.', mTitleEm: 'The same Hercule.',
-        mSubM: 'From €199 a month, by recommendation.',
-        mSub: 'From €199 a month. Hercule comes by recommendation only; the fee for your plan is given during the introductory call.',
+        mSubM: 'From €249 a month, by recommendation.',
+        mSub: 'From €249 a month. Hercule comes by recommendation only; the fee for your plan is given during the introductory call.',
         F: [
           ['Privé', 'For you', 'Everything Hercule can do, for one person.', ['The twelve labours', 'The morning brief, every day', 'Your name replaced by a neutral code']],
           ['Famille', 'For your household', 'Each adult has their own space and key. You assign the roles.', ['A card and a key per adult', 'Roles you assign', 'The house manager sees only their tasks']],
@@ -2365,8 +2366,8 @@ class Component extends DCLogic {
         lvTitle: 'Three levels of protection, whatever the formula', lvTA: 'Three levels ', lvTEm: 'of protection.',
         LV: [
           ['Confiance', 'Your vault, encrypted with your key, hosted in Europe. The AI only receives pseudonymised text: never your name, nor your numbers.', 'Included'],
-          ['Souverain', 'Your data and the AI that reads it stay with a qualified French SecNumCloud operator, in a space isolated for you alone.', 'On request'],
-          ['Forteresse', 'A server that serves your household alone, with its own AI model: no data entrusted to an AI provider.', 'On request']
+          ['Souverain', 'Your data and the AI that reads it stay with a qualified French SecNumCloud operator, in a space isolated for you alone.', '+€290 a month'],
+          ['Forteresse', 'A server that serves your household alone, with its own AI model: no data entrusted to an AI provider.', '€6,900 a month']
         ],
         iEyebrow: 'By recommendation', iTitleA: 'Hercule joins new families,', iTitleEm: 'one at a time.',
         iSub: 'A member recommends you; we call you to make your acquaintance.',
@@ -2461,8 +2462,8 @@ class Component extends DCLogic {
         ],
         pNote: 'Un team raggiungibile in qualsiasi momento · Installazione a domicilio come opzione',
         mEyebrow: 'Adesione', mTitleA: 'Tre formule.', mTitleEm: 'Lo stesso Hercule.',
-        mSubM: 'A partire da 199' + N + '€ al mese, su presentazione.',
-        mSub: 'A partire da 199' + N + '€ al mese. Hercule arriva solo su presentazione; la tariffa della sua formula le viene comunicata durante la chiamata di presentazione.',
+        mSubM: 'A partire da 249' + N + '€ al mese, su presentazione.',
+        mSub: 'A partire da 249' + N + '€ al mese. Hercule arriva solo su presentazione; la tariffa della sua formula le viene comunicata durante la chiamata di presentazione.',
         F: [
           ['Privé', 'Per lei', 'Tutto ciò che Hercule sa fare, per una persona.', ['Le dodici fatiche', 'Il punto del mattino, ogni giorno', 'Il suo nome sostituito da un codice neutro']],
           ['Famille', 'Per la sua famiglia', 'Ogni adulto ha il suo spazio e la sua chiave. Lei assegna i ruoli.', ['Una carta e una chiave per adulto', 'Ruoli che assegna lei', 'L’intendente vede solo i suoi compiti']],
@@ -2471,8 +2472,8 @@ class Component extends DCLogic {
         lvTitle: 'Tre livelli di protezione, qualunque sia la formula', lvTA: 'Tre livelli ', lvTEm: 'di protezione.',
         LV: [
           ['Confiance', 'La sua cassaforte cifrata con la sua chiave, ospitata in Europa. L’IA riceve solo testi pseudonimizzati: mai il suo nome, né i suoi numeri.', 'Incluso'],
-          ['Souverain', 'I suoi dati e l’IA che li legge restano presso un operatore francese qualificato SecNumCloud, in uno spazio isolato solo per lei.', 'Su richiesta'],
-          ['Forteresse', 'Un server al servizio della sola sua famiglia, con il proprio modello di IA: nessun dato affidato a un fornitore di IA.', 'Su richiesta']
+          ['Souverain', 'I suoi dati e l’IA che li legge restano presso un operatore francese qualificato SecNumCloud, in uno spazio isolato solo per lei.', '+290 € al mese'],
+          ['Forteresse', 'Un server al servizio della sola sua famiglia, con il proprio modello di IA: nessun dato affidato a un fornitore di IA.', '6.900 € al mese']
         ],
         iEyebrow: 'Su presentazione', iTitleA: 'Hercule entra in nuove famiglie,', iTitleEm: 'una alla volta.',
         iSub: 'Un membro la presenta; noi la chiamiamo per conoscerla.',
@@ -2731,8 +2732,8 @@ class Component extends DCLogic {
       fr: {
         LV2: [
           ['Confiance', 'Cloud européen', 'Votre coffre chiffré à votre clé, hébergé en Europe. L’IA ne reçoit que des textes pseudonymisés' + N + ': jamais votre nom, ni vos numéros.', 'Inclus'],
-          ['Souverain', 'Cloud qualifié SecNumCloud', 'Vos données et l’IA qui les lit restent chez un opérateur français qualifié, dans un espace isolé pour vous seul.', 'Sur étude'],
-          ['Forteresse', 'Votre serveur dédié', 'Un serveur qui ne sert qu’à votre foyer, avec son propre modèle d’IA' + N + ': aucune donnée confiée à un fournisseur d’IA. Ses capacités sont fixées lors de l’étude.', 'Sur étude']
+          ['Souverain', 'Cloud qualifié SecNumCloud', 'Vos données et l’IA qui les lit restent chez un opérateur français qualifié, dans un espace isolé pour vous seul.', '+290 € par mois'],
+          ['Forteresse', 'Votre serveur dédié', 'Un serveur qui ne sert qu’à votre foyer, avec son propre modèle d’IA' + N + ': aucune donnée confiée à un fournisseur d’IA. Tout compris, engagement de 12 mois.', '6 900 € par mois']
         ],
         PILL: [['Toute la journée', 'Toujours en service'], ['À la voix', 'Français · English · Italiano'], ['Vos limites', 'Il ne les franchit jamais'], ['Secret absolu', 'Coffre à votre seule clé']],
         cta: 'J’ai une invitation', fSend: 'Valider mon code',
@@ -2746,8 +2747,8 @@ class Component extends DCLogic {
       en: {
         LV2: [
           ['Confiance', 'European cloud', 'Your vault, encrypted with your key, hosted in Europe. The AI only receives pseudonymised text: never your name, nor your numbers.', 'Included'],
-          ['Souverain', 'SecNumCloud-qualified cloud', 'Your data and the AI that reads it stay with a qualified French operator, in a space isolated for you alone.', 'On request'],
-          ['Forteresse', 'Your dedicated server', 'A server that serves your household alone, with its own AI model: no data entrusted to an AI provider. Its capabilities are set during the assessment.', 'On request']
+          ['Souverain', 'SecNumCloud-qualified cloud', 'Your data and the AI that reads it stay with a qualified French operator, in a space isolated for you alone.', '+€290 a month'],
+          ['Forteresse', 'Your dedicated server', 'A server that serves your household alone, with its own AI model: no data entrusted to an AI provider. All included; 12 months minimum.', '€6,900 a month']
         ],
         PILL: [['All day long', 'Always on duty'], ['By voice', 'Français · English · Italiano'], ['Your limits', 'He never crosses them'], ['Absolute secrecy', 'A vault only your key opens']],
         cta: 'I have an invitation', fSend: 'Confirm my code',
@@ -2761,8 +2762,8 @@ class Component extends DCLogic {
       it: {
         LV2: [
           ['Confiance', 'Cloud europeo', 'La sua cassaforte cifrata con la sua chiave, ospitata in Europa. L’IA riceve solo testi pseudonimizzati: mai il suo nome, né i suoi numeri.', 'Incluso'],
-          ['Souverain', 'Cloud qualificato SecNumCloud', 'I suoi dati e l’IA che li legge restano presso un operatore francese qualificato, in uno spazio isolato solo per lei.', 'Su richiesta'],
-          ['Forteresse', 'Il suo server dedicato', 'Un server al servizio della sola sua famiglia, con il proprio modello di IA: nessun dato affidato a un fornitore di IA. Le sue capacità sono definite durante lo studio.', 'Su richiesta']
+          ['Souverain', 'Cloud qualificato SecNumCloud', 'I suoi dati e l’IA che li legge restano presso un operatore francese qualificato, in uno spazio isolato solo per lei.', '+290 € al mese'],
+          ['Forteresse', 'Il suo server dedicato', 'Un server al servizio della sola sua famiglia, con il proprio modello di IA: nessun dato affidato a un fornitore di IA. Tutto compreso, con impegno di 12 mesi.', '6.900 € al mese']
         ],
         PILL: [['Tutto il giorno', 'Sempre in servizio'], ['A voce', 'Français · English · Italiano'], ['I suoi limiti', 'Non li supera mai'], ['Segreto assoluto', 'Solo la sua chiave apre la cassaforte']],
         cta: 'Ho un invito', fSend: 'Confermare il codice',
