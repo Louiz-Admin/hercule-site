@@ -19,7 +19,7 @@
     if (!v.getAttribute('src')) {
       v.muted = true;
       v.addEventListener('playing', function () { v.classList.add('vit'); });
-      v.src = 'v/j-bureau.mp4';
+      v.src = 'v/j-bureau.mp4?v=2';
       if (window.IntersectionObserver && !guet) {
         guet = new IntersectionObserver(function (l) { vu = l[l.length - 1].isIntersecting; if (vu && estClair()) jouer(v); else v.pause(); });
         guet.observe(h);
